@@ -8,9 +8,9 @@
 - [x] **Phase 0: Scaffold, Tooling and Git** — Repository structure, `.venv` with CUDA PyTorch (`torch 2.14.1+cu126`), pinned `requirements.txt`, config/seed/logging utilities, pre-registered `docs/decisions.md`, `ruff` + `pytest` green (`667587e`).
 - [x] **Phase 1: Data Acquisition, Embeddings and Factor Structure** — Tier A (`4,096` objects, $F=4, V=8$), official CUB-200-2011 (`11,788` images, `200` species, `312` attributes across `28` groups), frozen ResNet-50 `float16` embeddings `(11788, 2048)`, 7-group approximate factor derivation (`0.606` within-species image agreement), disjoint species splits (`140/30/30`), `data/README.md`, and `results/audit/` plots & JSON (`45d9836`).
 - [x] **Phase 2: Environments, Splits and Sanity Baselines** — Vectorized Referential Game (Tier A & Tier B) with post-`<EOS>` masking and decomposed rewards, multi-walker Guide-and-Navigate Gridworld (`7x7`, 4 landmarks, continuous & initial comm modes), zero-leakage compositional & hard-pair splits, 13 unit tests green, and sanity baselines recorded in `results/baselines.csv` (`3d4759e`).
-- [x] **Phase 3: Language Metrics Library** — Implemented `topsim` (Numba-accelerated Levenshtein + Hamming/cosine), `posdis`, `bosdis`, Mutual Information matrix, entropy, vocabulary usage, Zipf diagnostics, synonymy/homonymy, cross-play matrix, unified `analyze_language` & Message-Meaning matrix builder, `docs/metrics_explained.md`, and verified on 6 hand-made languages in `results/synthetic_metrics_verification.csv`.
-- [ ] **Phase 4: Referential Game — REINFORCE and Gumbel-Softmax** *(next)*
-- [ ] **Phase 5: Guide-and-Navigate — MAPPO, IPPO and Attention Comms**
+- [x] **Phase 3: Language Metrics Library** — Implemented `topsim` (Numba-accelerated Levenshtein + Hamming/cosine), `posdis`, `bosdis`, Mutual Information matrix, entropy, vocabulary usage, Zipf diagnostics, synonymy/homonymy, cross-play matrix, unified `analyze_language` & Message-Meaning matrix builder, `docs/metrics_explained.md`, and verified on 6 hand-made languages in `results/synthetic_metrics_verification.csv` (`1e3ec6f`).
+- [x] **Phase 4: Referential Game — REINFORCE and Gumbel-Softmax** — Implemented Speaker/Listener GRU architectures + learned baselines, M1 (`REINFORCE`) and M2 (`Gumbel-Softmax ST`), 10-seed Tier A evaluation (`96.12%` vs `98.66%` held-out test accuracy; `TopSim` `0.1766` vs `0.1912`; `12.2%–12.3%` cross-play private dialects), periodic UI snapshots, figures, and `results/tierA_core.csv`.
+- [ ] **Phase 5: Guide-and-Navigate — MAPPO, IPPO and Attention Comms** *(next)*
 - [ ] **Phase 6: Populations and Iterated Learning**
 - [ ] **Phase 7: Real Images (Tier B — CUB-200-2011)**
 - [ ] **Phase 8: Tuning, Ablations and Model Selection**
@@ -32,11 +32,14 @@
   - **Tier A Sanity Baselines ($C=8$):** Chance `12.73%`, Best-Prior `12.37%`, Random Speaker `12.84%`, Oracle Listener `100.00%`, Supervised Upper Bound `100.00%` (holds on both `compositional` and `hard_pairs`).
   - **Tier B CUB Sanity Baselines ($C=8$, unseen species):** Chance `11.78%`, Best-Prior `11.81%`, Random Speaker `12.66%`, 7-Factor Oracle Listener `48.06%` (reflecting approximate species-level factor ambiguity), Supervised Continuous ResNet-50 Upper Bound `75.44%`.
   - **Game 2 Gridworld Baselines:** Random Walker `12.30%` (`-0.257` return), Blind No-Comm Landmark Navigator `25.29%` (`+0.035` return — exact $1/4$ non-comm ceiling), Goal-Visible Oracle `100.00%` (`+0.932` return in `4.0` steps).
-- **Phase 3:**
+- **Phase 3 (`1e3ec6f`):**
   - Verified synthetic languages (`F=4, V=6`, `1,296` objects): `perfectly_compositional` (`topsim=1.0000, posdis=1.0000, bosdis=1.0000`), `positional_shared_vocab` (`topsim=0.9015, posdis=1.0000, bosdis=0.0000`), `bag_of_symbols_scrambled` (`topsim=0.4849, posdis=0.0047, bosdis=1.0000`), `holistic_bijection` (`topsim=0.0005, posdis=0.0028, bosdis=0.0028`), `uniform_random` (`topsim=-0.0001`), `degenerate_single_message` (`topsim=0.0000, homonymy=1296.0`).
+- **Phase 4 (10 seeds, Tier A `F=4, V=8, C=8`):**
+  - **M1 (`REINFORCE + learned baseline`):** Held-out `test_acc = 0.9612` (`95% CI [0.9535, 0.9684]`), `hard_pairs = 0.9589`, `TopSim = 0.1766`, `PosDis = 0.0633`, `BosDis = 0.0822`, `Cross-Play = 0.1219`.
+  - **M2 (`Gumbel-Softmax ST`):** Held-out `test_acc = 0.9866` (`95% CI [0.9822, 0.9897]`), `hard_pairs = 0.9855`, `TopSim = 0.1912`, `PosDis = 0.0372`, `BosDis = 0.0847`, `Cross-Play = 0.1232`.
 
 ## Open Issues
 - None.
 
 ## Exact Next Step
-- Execute **Phase 4**: implement Speaker & Listener GRU architectures, **M1 (REINFORCE + learned baseline)** and **M2 (Gumbel-Softmax straight-through)** from scratch, run 10-seed Tier A training with periodic language-table snapshots and reward-component logs, and save `results/tierA_core.csv` + training dynamics figures.
+- Execute **Phase 5**: implement **M3 (`MAPPO` with centralised critic & `IPPO` decentralised baseline)** and **M4 (`TarMAC-style` signature-key attention targeted communication for `1 Guide + 2..3 Walkers`)** on Game 2 (`Guide-and-Navigate`), run 5 seeds per method with test-time channel ablations (normal vs zeroed vs shuffled messages), and save `results/game2.csv`, ablation figure, and trajectory replay samples.
