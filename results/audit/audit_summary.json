@@ -1,0 +1,215 @@
+{
+  "tier_a": {
+    "num_attributes": 4,
+    "num_values": 8,
+    "num_objects": 4096,
+    "one_hot_dim": 32,
+    "attribute_names": [
+      "shape",
+      "color",
+      "pattern",
+      "size"
+    ]
+  },
+  "tier_b_cub": {
+    "num_images": 11788,
+    "num_classes": 200,
+    "num_binary_attributes": 312,
+    "num_total_attribute_groups": 28,
+    "images_per_class_min": 41,
+    "images_per_class_median": 60.0,
+    "images_per_class_max": 60,
+    "embedding_backbone": "torchvision.models.resnet50(IMAGENET1K_V2, frozen)",
+    "embedding_shape": [
+      11788,
+      2048
+    ],
+    "embedding_dtype": "float16",
+    "embedding_nan_count": 0,
+    "class_splits": {
+      "train": {
+        "num_classes": 140,
+        "num_images": 8250
+      },
+      "val": {
+        "num_classes": 30,
+        "num_images": 1767
+      },
+      "test": {
+        "num_classes": 30,
+        "num_images": 1771
+      }
+    },
+    "derived_factor_structure": {
+      "num_selected_groups": 7,
+      "selected_groups": [
+        "has_wing_pattern",
+        "has_bill_shape",
+        "has_breast_pattern",
+        "has_back_pattern",
+        "has_belly_pattern",
+        "has_throat_color",
+        "has_breast_color"
+      ],
+      "group_cardinalities": [
+        4,
+        9,
+        4,
+        4,
+        4,
+        15,
+        15
+      ],
+      "unique_class_factor_combinations_out_of_200": 134,
+      "mean_within_class_image_agreement": 0.6061,
+      "groups": [
+        {
+          "group": "has_wing_pattern",
+          "num_values": 4,
+          "eligible_cardinality": true,
+          "mean_peak_certainty_pct": 58.834,
+          "mean_dominance_ratio": 0.5883,
+          "normalized_class_entropy": 0.9123,
+          "active_dominant_values": 4,
+          "quality_score": 0.3158,
+          "within_class_image_agreement": 0.5816,
+          "value_names": [
+            "solid",
+            "spotted",
+            "striped",
+            "multi-colored"
+          ]
+        },
+        {
+          "group": "has_bill_shape",
+          "num_values": 9,
+          "eligible_cardinality": true,
+          "mean_peak_certainty_pct": 67.631,
+          "mean_dominance_ratio": 0.6763,
+          "normalized_class_entropy": 0.6707,
+          "active_dominant_values": 8,
+          "quality_score": 0.3068,
+          "within_class_image_agreement": 0.6681,
+          "value_names": [
+            "curved_(up_or_down)",
+            "dagger",
+            "hooked",
+            "needle",
+            "hooked_seabird",
+            "spatulate",
+            "all-purpose",
+            "cone",
+            "specialized"
+          ]
+        },
+        {
+          "group": "has_breast_pattern",
+          "num_values": 4,
+          "eligible_cardinality": true,
+          "mean_peak_certainty_pct": 68.71,
+          "mean_dominance_ratio": 0.6871,
+          "normalized_class_entropy": 0.6003,
+          "active_dominant_values": 4,
+          "quality_score": 0.2834,
+          "within_class_image_agreement": 0.6803,
+          "value_names": [
+            "solid",
+            "spotted",
+            "striped",
+            "multi-colored"
+          ]
+        },
+        {
+          "group": "has_back_pattern",
+          "num_values": 4,
+          "eligible_cardinality": true,
+          "mean_peak_certainty_pct": 59.249,
+          "mean_dominance_ratio": 0.5925,
+          "normalized_class_entropy": 0.7371,
+          "active_dominant_values": 4,
+          "quality_score": 0.2587,
+          "within_class_image_agreement": 0.5871,
+          "value_names": [
+            "solid",
+            "spotted",
+            "striped",
+            "multi-colored"
+          ]
+        },
+        {
+          "group": "has_belly_pattern",
+          "num_values": 4,
+          "eligible_cardinality": true,
+          "mean_peak_certainty_pct": 70.604,
+          "mean_dominance_ratio": 0.706,
+          "normalized_class_entropy": 0.5125,
+          "active_dominant_values": 4,
+          "quality_score": 0.2555,
+          "within_class_image_agreement": 0.7039,
+          "value_names": [
+            "solid",
+            "spotted",
+            "striped",
+            "multi-colored"
+          ]
+        },
+        {
+          "group": "has_throat_color",
+          "num_values": 15,
+          "eligible_cardinality": true,
+          "mean_peak_certainty_pct": 69.204,
+          "mean_dominance_ratio": 0.5712,
+          "normalized_class_entropy": 0.6457,
+          "active_dominant_values": 10,
+          "quality_score": 0.2553,
+          "within_class_image_agreement": 0.539,
+          "value_names": [
+            "blue",
+            "brown",
+            "iridescent",
+            "purple",
+            "rufous",
+            "grey",
+            "yellow",
+            "olive",
+            "green",
+            "pink",
+            "orange",
+            "black",
+            "white",
+            "red",
+            "buff"
+          ]
+        },
+        {
+          "group": "has_breast_color",
+          "num_values": 15,
+          "eligible_cardinality": true,
+          "mean_peak_certainty_pct": 70.682,
+          "mean_dominance_ratio": 0.5183,
+          "normalized_class_entropy": 0.6626,
+          "active_dominant_values": 11,
+          "quality_score": 0.2427,
+          "within_class_image_agreement": 0.4829,
+          "value_names": [
+            "blue",
+            "brown",
+            "iridescent",
+            "purple",
+            "rufous",
+            "grey",
+            "yellow",
+            "olive",
+            "green",
+            "pink",
+            "orange",
+            "black",
+            "white",
+            "red",
+            "buff"
+          ]
+        }
+      ]
+    }
+  }
+}
