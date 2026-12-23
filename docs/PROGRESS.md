@@ -6,9 +6,9 @@
 
 - [x] **Implementation Plan** — Approved architecture covering Phases 0–14.
 - [x] **Phase 0: Scaffold, Tooling and Git** — Repository structure, `.venv` with CUDA PyTorch (`torch 2.14.1+cu126`), pinned `requirements.txt`, config/seed/logging utilities, pre-registered `docs/decisions.md`, `ruff` + `pytest` green (`667587e`).
-- [x] **Phase 1: Data Acquisition, Embeddings and Factor Structure** — Tier A (`4,096` objects, $F=4, V=8$), official CUB-200-2011 (`11,788` images, `200` species, `312` attributes across `28` groups), frozen ResNet-50 `float16` embeddings `(11788, 2048)`, 7-group approximate factor derivation (`0.606` within-species image agreement), disjoint species splits (`140/30/30`), `data/README.md`, and `results/audit/` plots & JSON.
-- [ ] **Phase 2: Environments, Splits and Sanity Baselines** *(next)*
-- [ ] **Phase 3: Language Metrics Library**
+- [x] **Phase 1: Data Acquisition, Embeddings and Factor Structure** — Tier A (`4,096` objects, $F=4, V=8$), official CUB-200-2011 (`11,788` images, `200` species, `312` attributes across `28` groups), frozen ResNet-50 `float16` embeddings `(11788, 2048)`, 7-group approximate factor derivation (`0.606` within-species image agreement), disjoint species splits (`140/30/30`), `data/README.md`, and `results/audit/` plots & JSON (`45d9836`).
+- [x] **Phase 2: Environments, Splits and Sanity Baselines** — Vectorized Referential Game (Tier A & Tier B) with post-`<EOS>` masking and decomposed rewards, multi-walker Guide-and-Navigate Gridworld (`7x7`, 4 landmarks, continuous & initial comm modes), zero-leakage compositional & hard-pair splits, 13 unit tests green, and sanity baselines recorded in `results/baselines.csv`.
+- [ ] **Phase 3: Language Metrics Library** *(next)*
 - [ ] **Phase 4: Referential Game — REINFORCE and Gumbel-Softmax**
 - [ ] **Phase 5: Guide-and-Navigate — MAPPO, IPPO and Attention Comms**
 - [ ] **Phase 6: Populations and Iterated Learning**
@@ -28,9 +28,13 @@
   - **Tier B (CUB-200-2011):** `11,788` images across `200` bird species (`312` attributes in `28` groups); cached frozen ResNet-50 `IMAGENET1K_V2` embeddings of shape `(11788, 2048)` in `float16` (`0` NaNs).
   - **Derived 7-Factor Table:** `['has_wing_pattern', 'has_bill_shape', 'has_breast_pattern', 'has_back_pattern', 'has_belly_pattern', 'has_throat_color', 'has_breast_color']` yielding `134/200` distinct species factor vectors and `0.606` mean within-species image-level agreement.
   - **Class-Disjoint Splits:** Train `140` species (`8,250` imgs), Val `30` species (`1,767` imgs), Test `30` unseen species (`1,771` imgs).
+- **Phase 2:**
+  - **Tier A Sanity Baselines ($C=8$):** Chance `12.73%`, Best-Prior `12.37%`, Random Speaker `12.84%`, Oracle Listener `100.00%`, Supervised Upper Bound `100.00%` (holds on both `compositional` and `hard_pairs`).
+  - **Tier B CUB Sanity Baselines ($C=8$, unseen species):** Chance `11.78%`, Best-Prior `11.81%`, Random Speaker `12.66%`, 7-Factor Oracle Listener `48.06%` (reflecting approximate species-level factor ambiguity), Supervised Continuous ResNet-50 Upper Bound `75.44%`.
+  - **Game 2 Gridworld Baselines:** Random Walker `12.30%` (`-0.257` return), Blind No-Comm Landmark Navigator `25.29%` (`+0.035` return — exact $1/4$ non-comm ceiling), Goal-Visible Oracle `100.00%` (`+0.932` return in `4.0` steps).
 
 ## Open Issues
-- None. Both Tier A and CUB-200-2011 (`data/processed/cub_resnet50_fp16.npz`) are verified and ready.
+- None.
 
 ## Exact Next Step
-- Execute **Phase 2**: implement Referential Game (Tier A & Tier B), Guide-and-Navigate Gridworld (Game 2), leakage-free compositional & hard-pair splits, unit tests, and sanity baselines (`random speaker`, `no-comm listener`, `oracle listener`, `supervised upper bound`).
+- Execute **Phase 3**: implement the complete Language Metrics Library (`topsim`, `posdis`, `bosdis`, Mutual Information matrix, entropy, vocabulary usage, Zipf diagnostics, synonymy/homonymy, cross-play matrix, unified language analyzer), unit-test on 4 hand-made synthetic languages, write `docs/metrics_explained.md`, and save verification table.
