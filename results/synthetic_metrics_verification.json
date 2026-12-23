@@ -1,0 +1,80 @@
+[
+  {
+    "language": "perfectly_compositional",
+    "topsim": 1.0,
+    "posdis": 1.0,
+    "bosdis": 1.0,
+    "composite_structure": 1.0,
+    "message_entropy_bits": 10.34,
+    "vocab_usage": 1.0,
+    "distinct_messages": 1296,
+    "synonymy": 1.0,
+    "homonymy": 1.0,
+    "collision_rate": 0.0
+  },
+  {
+    "language": "positional_shared_vocab",
+    "topsim": 0.9015,
+    "posdis": 1.0,
+    "bosdis": 0.0,
+    "composite_structure": 0.6338,
+    "message_entropy_bits": 10.34,
+    "vocab_usage": 0.25,
+    "distinct_messages": 1296,
+    "synonymy": 1.0,
+    "homonymy": 1.0,
+    "collision_rate": 0.0
+  },
+  {
+    "language": "bag_of_symbols_scrambled",
+    "topsim": 0.4849,
+    "posdis": 0.0047,
+    "bosdis": 1.0,
+    "composite_structure": 0.4965,
+    "message_entropy_bits": 10.34,
+    "vocab_usage": 1.0,
+    "distinct_messages": 1296,
+    "synonymy": 1.0,
+    "homonymy": 1.0,
+    "collision_rate": 0.0
+  },
+  {
+    "language": "holistic_bijection",
+    "topsim": 0.0005,
+    "posdis": 0.0028,
+    "bosdis": 0.0028,
+    "composite_structure": 0.002,
+    "message_entropy_bits": 10.34,
+    "vocab_usage": 1.0,
+    "distinct_messages": 1296,
+    "synonymy": 1.0,
+    "homonymy": 1.0,
+    "collision_rate": 0.0
+  },
+  {
+    "language": "uniform_random",
+    "topsim": -0.0001,
+    "posdis": 0.0004,
+    "bosdis": 0.0042,
+    "composite_structure": 0.0015,
+    "message_entropy_bits": 10.335,
+    "vocab_usage": 1.0,
+    "distinct_messages": 1293,
+    "synonymy": 1.0,
+    "homonymy": 1.002,
+    "collision_rate": 0.0023
+  },
+  {
+    "language": "degenerate_single_message",
+    "topsim": 0.0,
+    "posdis": 0.0,
+    "bosdis": 0.0,
+    "composite_structure": 0.0,
+    "message_entropy_bits": 0.0,
+    "vocab_usage": 0.0417,
+    "distinct_messages": 1,
+    "synonymy": 1.0,
+    "homonymy": 1296.0,
+    "collision_rate": 0.9992
+  }
+]

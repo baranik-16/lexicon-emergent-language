@@ -1,0 +1,7 @@
+language,topsim,posdis,bosdis,composite_structure,message_entropy_bits,vocab_usage,distinct_messages,synonymy,homonymy,collision_rate
+perfectly_compositional,1.0,1.0,1.0,1.0,10.34,1.0,1296,1.0,1.0,0.0
+positional_shared_vocab,0.9015,1.0,0.0,0.6338,10.34,0.25,1296,1.0,1.0,0.0
+bag_of_symbols_scrambled,0.4849,0.0047,1.0,0.4965,10.34,1.0,1296,1.0,1.0,0.0
+holistic_bijection,0.0005,0.0028,0.0028,0.002,10.34,1.0,1296,1.0,1.0,0.0
+uniform_random,-0.0001,0.0004,0.0042,0.0015,10.335,1.0,1293,1.0,1.002,0.0023
+degenerate_single_message,0.0,0.0,0.0,0.0,0.0,0.0417,1,1.0,1296.0,0.9992
