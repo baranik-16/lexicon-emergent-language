@@ -1,0 +1,65 @@
+{
+  "M3_IPPO_1W": {
+    "num_seeds": 5,
+    "normal_success_mean": 1.0,
+    "zeroed_success_mean": 0.1856,
+    "shuffled_success_mean": 0.1406,
+    "comm_gain_vs_shuffled_mean": 0.8594,
+    "normal_return_mean": 0.9323,
+    "topsim_mean": 0.5802
+  },
+  "M3_MAPPO_1W": {
+    "num_seeds": 5,
+    "normal_success_mean": 0.9976,
+    "zeroed_success_mean": 0.1992,
+    "shuffled_success_mean": 0.1504,
+    "comm_gain_vs_shuffled_mean": 0.8472,
+    "normal_return_mean": 0.9292,
+    "topsim_mean": 0.586
+  },
+  "M3_MAPPO_1W_InitialComm": {
+    "num_seeds": 5,
+    "normal_success_mean": 0.9812,
+    "zeroed_success_mean": 0.0738,
+    "shuffled_success_mean": 0.2637,
+    "comm_gain_vs_shuffled_mean": 0.7176,
+    "normal_return_mean": 0.906,
+    "topsim_mean": 0.6032
+  },
+  "M3_MAPPO_1W_ShapedAblation": {
+    "num_seeds": 5,
+    "normal_success_mean": 1.0,
+    "zeroed_success_mean": 0.1879,
+    "shuffled_success_mean": 0.1422,
+    "comm_gain_vs_shuffled_mean": 0.8578,
+    "normal_return_mean": 0.9323,
+    "topsim_mean": 0.5548
+  },
+  "MAPPO_2W_Untargeted": {
+    "num_seeds": 5,
+    "normal_success_mean": 0.9924,
+    "zeroed_success_mean": 0.2414,
+    "shuffled_success_mean": 0.2197,
+    "comm_gain_vs_shuffled_mean": 0.7726,
+    "normal_return_mean": 0.9204,
+    "topsim_mean": 0.453
+  },
+  "M4_TarMAC_2W": {
+    "num_seeds": 5,
+    "normal_success_mean": 0.9889,
+    "zeroed_success_mean": 0.224,
+    "shuffled_success_mean": 0.2285,
+    "comm_gain_vs_shuffled_mean": 0.7603,
+    "normal_return_mean": 0.9135,
+    "topsim_mean": 0.4871
+  },
+  "M4_TarMAC_3W": {
+    "num_seeds": 5,
+    "normal_success_mean": 0.8003,
+    "zeroed_success_mean": 0.213,
+    "shuffled_success_mean": 0.2251,
+    "comm_gain_vs_shuffled_mean": 0.5752,
+    "normal_return_mean": 0.6363,
+    "topsim_mean": 0.3749
+  }
+}
