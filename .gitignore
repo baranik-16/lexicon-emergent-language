@@ -1,0 +1,52 @@
+# Virtual environments & Python bytecode
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw & processed datasets (never commit raw images or large embedding caches)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Experiment tracking, tuning DBs, and heavy training checkpoints (>50 MB)
+mlruns/
+mlartifacts/
+*.db
+*.sqlite
+*.sqlite3
+checkpoints/
+logs/
+*.log
+
+# Testing & linting caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Frontend & Node
+node_modules/
+web/node_modules/
+web/dist/
+.playwright-mcp/
+test-results/
+playwright-report/
+
+# Environment & OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

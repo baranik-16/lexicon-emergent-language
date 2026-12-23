@@ -1,0 +1,47 @@
+project:
+  name: lexicon
+  seed: 42
+  device: auto  # "auto" selects cuda if available, else cpu
+
+tier_a:
+  num_attributes: 4
+  num_values: 8
+  train_ratio: 0.80
+  val_ratio: 0.10
+  test_ratio: 0.10
+  split_seed: 2026
+
+tier_b:
+  raw_dir: data/raw/CUB_200_2011
+  processed_dir: data/processed
+  backbone: resnet50
+  num_factor_groups: 7
+  train_classes: 140
+  val_classes: 30
+  test_classes: 30
+  split_seed: 2026
+
+referential_game:
+  vocab_size: 16
+  max_len: 4
+  num_candidates: 8
+  use_eos: true
+  hidden_dim: 128
+  embed_dim: 64
+  batch_size: 256
+  lr: 0.001
+  speaker_entropy_coef: 0.02
+  listener_entropy_coef: 0.005
+  length_penalty: 0.01
+  gumbel_tau_start: 2.0
+  gumbel_tau_end: 0.5
+
+navigation_game:
+  grid_size: 7
+  num_landmarks: 4
+  max_steps: 20
+  step_penalty: 0.02
+  goal_reward: 1.0
+  vocab_size: 12
+  msg_len: 2
+  comm_mode: continuous  # "continuous" or "initial"
