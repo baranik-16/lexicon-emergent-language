@@ -15,9 +15,9 @@
 - [x] **Phase 7: Real Images (Tier B — CUB-200-2011)** — Ran 5-seed evaluations of `M1`, `M2`, `M5`, and `M6` on frozen ResNet-50 CUB-200-2011 photographs across disjoint species (`140/30/30`): `M6 Iterated Learning` achieved **`69.18%` (`[68.7%, 69.9%]`)** zero-shot unseen-species accuracy (`91.7%` of the `75.44%` continuous ResNet-50 ceiling, beating `M2 Gumbel` `62.90%`, `M5 Pop+Reset` `60.38%` with `60.45%` community cross-play, and `M1 REINFORCE` `53.14%`), with `Visual Embedding TopSim` (`0.218–0.331`) exceeding noisy `7-Factor TopSim` (`0.166–0.221`) and Position 0 tracking `has_bill_shape` (`NMI = 0.5316`) (`e847691`).
 - [x] **Phase 8: Tuning, Ablations and Model Selection** — Completed 30-trial validation-only Optuna TPE + MedianPruner studies per method (`120` trials total), all 9 controlled ablation sweeps (`results/ablations/`), 10-seed locked Tier A evaluations (`M2_Gumbel` `99.28%`, `M5_Pop_N4_Reset` `98.64%` with `98.65%` cross-play, `M6_IteratedLearning` `98.35%` with `TopSim = 0.2907` & `BosDis = 0.3079`), bootstrap 95% CIs, IQM, paired Wilcoxon-Holm tests, and `reports/model_selection.md` (`95526c4`).
 - [x] **Phase 9: Language Analysis and Interpretability** — Built symbol-to-attribute MI & precision/lift legends (Tier A & Tier B CUB-200-2011), demonstrated hierarchical prefix-tree compositionality (`Position 0` additive $R^2 = 0.857\text{–}0.900$; `M6` lifting out-of-sample additive token predictability to `54.22%` vs `6.25%` chance), verified homonym semantic locality, Zipf diagnostics, and cross-seed RSA/Hungarian alignment, and wrote `reports/language_analysis.md` + `results/analysis/` (`1fd0bcf`).
-- [x] **Phase 10: Demo Pack and FastAPI Service** — Exported standalone `13.40 MB` licence-safe demo pack to `/artifacts` (`8` featured runs across Tier A, Tier B CUB-200-2011, and Game 2 Gridworld + `6` `fp16` live PyTorch weight checkpoints, `0` raw photographs), built typed FastAPI service (`api/`) with all 16 endpoints, `scripts/dev.ps1`, and isolated demo-pack API test suite (`tests/test_phase10_api.py`).
-- [ ] **Phase 11: Frontend Design System and Dark Mode Wipe** *(next)*
-- [ ] **Phase 12: Frontend Screens**
+- [x] **Phase 10: Demo Pack and FastAPI Service** — Exported standalone `13.40 MB` licence-safe demo pack to `/artifacts` (`8` featured runs across Tier A, Tier B CUB-200-2011, and Game 2 Gridworld + `6` `fp16` live PyTorch weight checkpoints, `0` raw photographs), built typed FastAPI service (`api/`) with all 16 endpoints, `scripts/dev.ps1`, and isolated demo-pack API test suite (`tests/test_phase10_api.py`) (`01e82b8`).
+- [x] **Phase 11: Frontend Design System and Dark Mode Wipe** — Scaffolded `/web` (`Vite + React 19 + TypeScript + Tailwind CSS v4`), native OKLCH warm-paper & obsidian-ink tokens with alpha-only borders, golden-angle 24-symbol hue/glyph wheel, circular `document.startViewTransition` Dark Mode Wipe + inline anti-FOUC script, all design primitives (`<Icon />` 1.75, `<SwapIcon />`, `DecodeText`, `MaskReveal`, `MaskedScroller`, `ProgressButton`, `HoldButton`, `RubberSlider`, `OriginPopover`, `PillGroup` handoff, `SymbolChip`, `MessageString`), and `/design` showcase route (`npm run lint` & `npm run build` green).
+- [ ] **Phase 12: Frontend Screens** *(next)*
 - [ ] **Phase 13: Motion Polish, UX Laws Audit, Accessibility, QA**
 - [ ] **Phase 14: Screenshots, README, Report and Release (`v1.0.0`)**
 
@@ -57,9 +57,11 @@
 - **Phase 10 (Demo Pack & FastAPI Service):**
   - Exported `/artifacts` (`13.398 MB` total `< 50 MB`, zero raw dataset images, `8` featured multi-checkpoint runs, `6` live `fp16` PyTorch models including 200-species CUB prototype matcher).
   - Verified all `16` FastAPI endpoints in isolated demo-pack-only mode (`TestClient` against temp copy of `/artifacts`).
+- **Phase 11 (Frontend Design System & Dark Mode Wipe):**
+  - Built complete OKLCH design system, circular View Transition dark-mode wipe, anti-FOUC `index.html` script, all required motion/UX primitives, and `/design` showcase route (`0` vulnerabilities, `npm run lint` & `npm run build` passing).
 
 ## Open Issues
 - None.
 
 ## Exact Next Step
-- Execute **Phase 11**: scaffold `/web` (`Vite + React + TypeScript + Tailwind CSS v4`), engineer native OKLCH colour & symbol-hue/glyph tokens with OKLCH alpha borders, implement the mandatory circular `document.startViewTransition` **Dark Mode Wipe** (plus inline anti-FOUC script in `index.html`), build all required design-system primitives (`<Icon />` stroke `1.75`, `<SwapIcon />`, `DecodeText`, `MaskReveal`, `ProgressButton`, `HoldButton`, `Slider` with rubber-band ends, origin-aware `Popover`, `SymbolChip`, `MessageString`, etc.), and expose the `/design` showcase route.
+- Execute **Phase 12**: implement all 9 interactive screens (`Overview`, `Language Lab`, `Conversation Replay`, `Method Arena`, `Population Lab`, `Playground`, `Reward Lens`, `Notebook`, `About / Method`) wired to FastAPI via TanStack Query, Canvas/SVG matrices, swipe actions, shared-layout card expansion, and mobile bottom tab bar.
