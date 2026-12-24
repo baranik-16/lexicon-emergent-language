@@ -28,6 +28,7 @@ mlartifacts/
 checkpoints/
 logs/
 *.log
+results/**/cache_*.json
 
 # Testing & linting caches
 .pytest_cache/

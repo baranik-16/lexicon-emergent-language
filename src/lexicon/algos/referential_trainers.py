@@ -156,6 +156,7 @@ def train_referential_pair(
     device: torch.device | str = "cpu",
     snapshot_epochs: tuple[int, ...] = (0, 5, 15, 30, 60, 90, 120),
     compute_test_at_end: bool = True,
+    track_val_structure: bool = True,
 ) -> dict[str, Any]:
     """Train a Speaker-Listener pair with M1 (REINFORCE + baseline) or M2 (Gumbel-Softmax ST).
 
@@ -371,35 +372,35 @@ def train_referential_pair(
                 length_penalty=cfg.length_penalty,
                 device=dev,
             )
-            val_tbl = extract_language_table(env, speaker, split="val", device=dev)
-            val_ana = analyze_language(
-                factors=val_tbl["factors"],
-                messages=val_tbl["messages"],
-                vocab_size=cfg.vocab_size,
-                use_eos=cfg.use_eos,
-                eos_token_id=cfg.eos_token_id,
-                topsim_max_samples=410,
-                seed=cfg.seed,
-            )["metrics"]
-
             log_row["val_acc"] = round(val_res["accuracy"], 4)
-            log_row["val_topsim"] = round(val_ana["topsim"], 4)
-            log_row["val_posdis"] = round(val_ana["posdis"], 4)
-            log_row["val_bosdis"] = round(val_ana["bosdis"], 4)
-            log_row["val_vocab_usage"] = round(val_ana["vocab_usage"], 4)
+            if track_val_structure or (epoch in snapshot_set):
+                val_tbl = extract_language_table(env, speaker, split="val", device=dev)
+                val_ana = analyze_language(
+                    factors=val_tbl["factors"],
+                    messages=val_tbl["messages"],
+                    vocab_size=cfg.vocab_size,
+                    use_eos=cfg.use_eos,
+                    eos_token_id=cfg.eos_token_id,
+                    topsim_max_samples=410,
+                    seed=cfg.seed,
+                )["metrics"]
+                log_row["val_topsim"] = round(val_ana["topsim"], 4)
+                log_row["val_posdis"] = round(val_ana["posdis"], 4)
+                log_row["val_bosdis"] = round(val_ana["bosdis"], 4)
+                log_row["val_vocab_usage"] = round(val_ana["vocab_usage"], 4)
 
-            if epoch in snapshot_set:
-                snapshots.append(
-                    {
-                        "epoch": epoch,
-                        "val_acc": log_row["val_acc"],
-                        "topsim": log_row["val_topsim"],
-                        "posdis": log_row["val_posdis"],
-                        "bosdis": log_row["val_bosdis"],
-                        "messages_sample": val_tbl["messages"][:128].tolist(),
-                        "factors_sample": val_tbl["factors"][:128].tolist(),
-                    }
-                )
+                if epoch in snapshot_set:
+                    snapshots.append(
+                        {
+                            "epoch": epoch,
+                            "val_acc": log_row["val_acc"],
+                            "topsim": log_row["val_topsim"],
+                            "posdis": log_row["val_posdis"],
+                            "bosdis": log_row["val_bosdis"],
+                            "messages_sample": val_tbl["messages"][:128].tolist(),
+                            "factors_sample": val_tbl["factors"][:128].tolist(),
+                        }
+                    )
 
             if val_res["accuracy"] > best_val_acc + 1e-5:
                 best_val_acc = val_res["accuracy"]

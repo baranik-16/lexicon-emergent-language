@@ -1,0 +1,802 @@
+[
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 300,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_gumbel_s300_spk0",
+    "x": 1.5423,
+    "y": 0.3459
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 300,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_gumbel_s300_spk1",
+    "x": 1.2032,
+    "y": 0.1575
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 300,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_gumbel_s300_spk2",
+    "x": 1.5163,
+    "y": -0.1369
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 300,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_gumbel_s300_spk3",
+    "x": 1.6233,
+    "y": -0.0769
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 301,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_gumbel_s301_spk0",
+    "x": 4.7931,
+    "y": 2.3532
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 301,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_gumbel_s301_spk1",
+    "x": 4.3634,
+    "y": 2.0618
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 301,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_gumbel_s301_spk2",
+    "x": 5.1025,
+    "y": 2.4584
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 301,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_gumbel_s301_spk3",
+    "x": 2.2575,
+    "y": -0.0356
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 302,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_gumbel_s302_spk0",
+    "x": 1.8153,
+    "y": 1.0644
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 302,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_gumbel_s302_spk1",
+    "x": 1.7437,
+    "y": 2.2716
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 302,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_gumbel_s302_spk2",
+    "x": 2.3365,
+    "y": 1.7826
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 302,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_gumbel_s302_spk3",
+    "x": 1.7857,
+    "y": 1.6076
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 303,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_gumbel_s303_spk0",
+    "x": 0.6583,
+    "y": 2.676
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 303,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_gumbel_s303_spk1",
+    "x": 1.5292,
+    "y": 2.3772
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 303,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_gumbel_s303_spk2",
+    "x": 0.9036,
+    "y": 2.4967
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 303,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_gumbel_s303_spk3",
+    "x": 0.9518,
+    "y": 2.7374
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 304,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_gumbel_s304_spk0",
+    "x": 0.8038,
+    "y": 0.9801
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 304,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_gumbel_s304_spk1",
+    "x": 0.4822,
+    "y": 0.7485
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 304,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_gumbel_s304_spk2",
+    "x": 0.7101,
+    "y": 0.6498
+  },
+  {
+    "condition": "pop_N4_gumbel",
+    "community_seed": 304,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_gumbel_s304_spk3",
+    "x": 1.2639,
+    "y": 0.8168
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 300,
+    "speaker_index": 0,
+    "agent_label": "pop_N8_gumbel_s300_spk0",
+    "x": 6.3584,
+    "y": 2.6228
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 300,
+    "speaker_index": 1,
+    "agent_label": "pop_N8_gumbel_s300_spk1",
+    "x": 6.1532,
+    "y": 2.6264
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 300,
+    "speaker_index": 2,
+    "agent_label": "pop_N8_gumbel_s300_spk2",
+    "x": 5.9659,
+    "y": 2.4477
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 300,
+    "speaker_index": 3,
+    "agent_label": "pop_N8_gumbel_s300_spk3",
+    "x": 6.6862,
+    "y": 2.6913
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 300,
+    "speaker_index": 4,
+    "agent_label": "pop_N8_gumbel_s300_spk4",
+    "x": 6.6697,
+    "y": 3.2249
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 300,
+    "speaker_index": 5,
+    "agent_label": "pop_N8_gumbel_s300_spk5",
+    "x": 6.6441,
+    "y": 2.2762
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 300,
+    "speaker_index": 6,
+    "agent_label": "pop_N8_gumbel_s300_spk6",
+    "x": 6.9202,
+    "y": 3.5357
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 300,
+    "speaker_index": 7,
+    "agent_label": "pop_N8_gumbel_s300_spk7",
+    "x": 6.0253,
+    "y": 2.2059
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 301,
+    "speaker_index": 0,
+    "agent_label": "pop_N8_gumbel_s301_spk0",
+    "x": 2.3508,
+    "y": 0.71
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 301,
+    "speaker_index": 1,
+    "agent_label": "pop_N8_gumbel_s301_spk1",
+    "x": 1.4806,
+    "y": 1.9727
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 301,
+    "speaker_index": 2,
+    "agent_label": "pop_N8_gumbel_s301_spk2",
+    "x": 2.2508,
+    "y": 1.0497
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 301,
+    "speaker_index": 3,
+    "agent_label": "pop_N8_gumbel_s301_spk3",
+    "x": 2.663,
+    "y": 0.6561
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 301,
+    "speaker_index": 4,
+    "agent_label": "pop_N8_gumbel_s301_spk4",
+    "x": 2.1178,
+    "y": 0.5134
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 301,
+    "speaker_index": 5,
+    "agent_label": "pop_N8_gumbel_s301_spk5",
+    "x": 2.53,
+    "y": 0.3563
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 301,
+    "speaker_index": 6,
+    "agent_label": "pop_N8_gumbel_s301_spk6",
+    "x": 1.4965,
+    "y": 1.4468
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 301,
+    "speaker_index": 7,
+    "agent_label": "pop_N8_gumbel_s301_spk7",
+    "x": 2.644,
+    "y": 0.5032
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 302,
+    "speaker_index": 0,
+    "agent_label": "pop_N8_gumbel_s302_spk0",
+    "x": 2.2398,
+    "y": -1.2643
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 302,
+    "speaker_index": 1,
+    "agent_label": "pop_N8_gumbel_s302_spk1",
+    "x": 1.8373,
+    "y": -1.1658
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 302,
+    "speaker_index": 2,
+    "agent_label": "pop_N8_gumbel_s302_spk2",
+    "x": 1.6202,
+    "y": -0.6785
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 302,
+    "speaker_index": 3,
+    "agent_label": "pop_N8_gumbel_s302_spk3",
+    "x": 1.4668,
+    "y": -1.3274
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 302,
+    "speaker_index": 4,
+    "agent_label": "pop_N8_gumbel_s302_spk4",
+    "x": 1.5874,
+    "y": -1.0567
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 302,
+    "speaker_index": 5,
+    "agent_label": "pop_N8_gumbel_s302_spk5",
+    "x": 2.0534,
+    "y": -1.3119
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 302,
+    "speaker_index": 6,
+    "agent_label": "pop_N8_gumbel_s302_spk6",
+    "x": 1.7729,
+    "y": -0.753
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 302,
+    "speaker_index": 7,
+    "agent_label": "pop_N8_gumbel_s302_spk7",
+    "x": 1.3641,
+    "y": -1.2009
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 303,
+    "speaker_index": 0,
+    "agent_label": "pop_N8_gumbel_s303_spk0",
+    "x": -0.8098,
+    "y": 1.217
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 303,
+    "speaker_index": 1,
+    "agent_label": "pop_N8_gumbel_s303_spk1",
+    "x": -0.3558,
+    "y": 1.282
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 303,
+    "speaker_index": 2,
+    "agent_label": "pop_N8_gumbel_s303_spk2",
+    "x": -0.5053,
+    "y": 1.5867
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 303,
+    "speaker_index": 3,
+    "agent_label": "pop_N8_gumbel_s303_spk3",
+    "x": -0.2785,
+    "y": 1.0359
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 303,
+    "speaker_index": 4,
+    "agent_label": "pop_N8_gumbel_s303_spk4",
+    "x": -0.4475,
+    "y": 1.3206
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 303,
+    "speaker_index": 5,
+    "agent_label": "pop_N8_gumbel_s303_spk5",
+    "x": -0.8798,
+    "y": 1.1436
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 303,
+    "speaker_index": 6,
+    "agent_label": "pop_N8_gumbel_s303_spk6",
+    "x": -0.6017,
+    "y": 0.9778
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 303,
+    "speaker_index": 7,
+    "agent_label": "pop_N8_gumbel_s303_spk7",
+    "x": -0.585,
+    "y": 0.6475
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 304,
+    "speaker_index": 0,
+    "agent_label": "pop_N8_gumbel_s304_spk0",
+    "x": 3.1079,
+    "y": -0.7887
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 304,
+    "speaker_index": 1,
+    "agent_label": "pop_N8_gumbel_s304_spk1",
+    "x": 3.26,
+    "y": -0.9162
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 304,
+    "speaker_index": 2,
+    "agent_label": "pop_N8_gumbel_s304_spk2",
+    "x": 2.8581,
+    "y": -0.5721
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 304,
+    "speaker_index": 3,
+    "agent_label": "pop_N8_gumbel_s304_spk3",
+    "x": 2.5438,
+    "y": -0.8773
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 304,
+    "speaker_index": 4,
+    "agent_label": "pop_N8_gumbel_s304_spk4",
+    "x": 2.7068,
+    "y": -0.3997
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 304,
+    "speaker_index": 5,
+    "agent_label": "pop_N8_gumbel_s304_spk5",
+    "x": 2.8735,
+    "y": -1.136
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 304,
+    "speaker_index": 6,
+    "agent_label": "pop_N8_gumbel_s304_spk6",
+    "x": 3.4718,
+    "y": -1.0906
+  },
+  {
+    "condition": "pop_N8_gumbel",
+    "community_seed": 304,
+    "speaker_index": 7,
+    "agent_label": "pop_N8_gumbel_s304_spk7",
+    "x": 3.2157,
+    "y": -0.5347
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 300,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_gumbel_reset_s300_spk0",
+    "x": 0.1139,
+    "y": 0.0327
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 300,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_gumbel_reset_s300_spk1",
+    "x": -0.0173,
+    "y": 0.3914
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 300,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_gumbel_reset_s300_spk2",
+    "x": 0.3433,
+    "y": -0.1756
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 300,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_gumbel_reset_s300_spk3",
+    "x": 0.9208,
+    "y": -0.4154
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 301,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_gumbel_reset_s301_spk0",
+    "x": 3.8539,
+    "y": 1.9213
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 301,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_gumbel_reset_s301_spk1",
+    "x": 3.7619,
+    "y": 1.8561
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 301,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_gumbel_reset_s301_spk2",
+    "x": 3.5837,
+    "y": 1.9999
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 301,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_gumbel_reset_s301_spk3",
+    "x": 3.6052,
+    "y": 1.6466
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 302,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_gumbel_reset_s302_spk0",
+    "x": 3.0043,
+    "y": 1.2806
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 302,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_gumbel_reset_s302_spk1",
+    "x": 2.8795,
+    "y": 1.1583
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 302,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_gumbel_reset_s302_spk2",
+    "x": 3.1328,
+    "y": 0.962
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 302,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_gumbel_reset_s302_spk3",
+    "x": 2.435,
+    "y": 1.6504
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 303,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_gumbel_reset_s303_spk0",
+    "x": 0.4157,
+    "y": 1.9479
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 303,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_gumbel_reset_s303_spk1",
+    "x": 0.4068,
+    "y": 2.4676
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 303,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_gumbel_reset_s303_spk2",
+    "x": 0.665,
+    "y": 2.3924
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 303,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_gumbel_reset_s303_spk3",
+    "x": 1.0236,
+    "y": 2.3459
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 304,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_gumbel_reset_s304_spk0",
+    "x": 0.91,
+    "y": 0.0475
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 304,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_gumbel_reset_s304_spk1",
+    "x": 0.7066,
+    "y": 0.7225
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 304,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_gumbel_reset_s304_spk2",
+    "x": 0.9956,
+    "y": 0.2888
+  },
+  {
+    "condition": "pop_N4_gumbel_reset",
+    "community_seed": 304,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_gumbel_reset_s304_spk3",
+    "x": 1.6886,
+    "y": 0.0962
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 300,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_reinforce_reset_s300_spk0",
+    "x": 5.8736,
+    "y": 3.2581
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 300,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_reinforce_reset_s300_spk1",
+    "x": 5.5413,
+    "y": 3.0005
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 300,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_reinforce_reset_s300_spk2",
+    "x": 5.4246,
+    "y": 3.2313
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 300,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_reinforce_reset_s300_spk3",
+    "x": 5.8509,
+    "y": 3.2171
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 301,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_reinforce_reset_s301_spk0",
+    "x": 7.2233,
+    "y": 3.4231
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 301,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_reinforce_reset_s301_spk1",
+    "x": 7.5126,
+    "y": 3.7955
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 301,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_reinforce_reset_s301_spk2",
+    "x": 7.582,
+    "y": 3.7175
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 301,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_reinforce_reset_s301_spk3",
+    "x": 7.6167,
+    "y": 3.6604
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 302,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_reinforce_reset_s302_spk0",
+    "x": 6.96,
+    "y": 3.0322
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 302,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_reinforce_reset_s302_spk1",
+    "x": 6.8699,
+    "y": 2.3295
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 302,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_reinforce_reset_s302_spk2",
+    "x": 6.7643,
+    "y": 2.465
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 302,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_reinforce_reset_s302_spk3",
+    "x": 6.9322,
+    "y": 2.1849
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 303,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_reinforce_reset_s303_spk0",
+    "x": 8.178,
+    "y": 4.3881
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 303,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_reinforce_reset_s303_spk1",
+    "x": 8.0634,
+    "y": 4.261
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 303,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_reinforce_reset_s303_spk2",
+    "x": 8.0158,
+    "y": 4.1543
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 303,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_reinforce_reset_s303_spk3",
+    "x": 8.147,
+    "y": 3.9565
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 304,
+    "speaker_index": 0,
+    "agent_label": "pop_N4_reinforce_reset_s304_spk0",
+    "x": 7.9877,
+    "y": 4.2025
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 304,
+    "speaker_index": 1,
+    "agent_label": "pop_N4_reinforce_reset_s304_spk1",
+    "x": 8.4502,
+    "y": 4.3729
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 304,
+    "speaker_index": 2,
+    "agent_label": "pop_N4_reinforce_reset_s304_spk2",
+    "x": 8.4284,
+    "y": 4.5702
+  },
+  {
+    "condition": "pop_N4_reinforce_reset",
+    "community_seed": 304,
+    "speaker_index": 3,
+    "agent_label": "pop_N4_reinforce_reset_s304_spk3",
+    "x": 8.4133,
+    "y": 4.4585
+  }
+]

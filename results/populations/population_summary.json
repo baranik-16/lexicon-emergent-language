@@ -1,0 +1,56 @@
+{
+  "pop_N1_gumbel": {
+    "num_seeds": 5,
+    "test_acc_mean": 0.9808,
+    "intra_pop_cross_play_mean": 0.1224,
+    "inter_seed_cross_play_mean": 0.1224,
+    "topsim_mean": 0.2076,
+    "posdis_mean": 0.04,
+    "bosdis_mean": 0.0953
+  },
+  "pop_N2_gumbel": {
+    "num_seeds": 5,
+    "test_acc_mean": 0.9753,
+    "intra_pop_cross_play_mean": 0.9746,
+    "inter_seed_cross_play_mean": 0.1287,
+    "topsim_mean": 0.201,
+    "posdis_mean": 0.025,
+    "bosdis_mean": 0.0803
+  },
+  "pop_N4_gumbel": {
+    "num_seeds": 5,
+    "test_acc_mean": 0.9809,
+    "intra_pop_cross_play_mean": 0.9811,
+    "inter_seed_cross_play_mean": 0.1308,
+    "topsim_mean": 0.2176,
+    "posdis_mean": 0.0367,
+    "bosdis_mean": 0.0828
+  },
+  "pop_N8_gumbel": {
+    "num_seeds": 5,
+    "test_acc_mean": 0.9765,
+    "intra_pop_cross_play_mean": 0.9765,
+    "inter_seed_cross_play_mean": 0.122,
+    "topsim_mean": 0.2072,
+    "posdis_mean": 0.065,
+    "bosdis_mean": 0.0904
+  },
+  "pop_N4_gumbel_reset": {
+    "num_seeds": 5,
+    "test_acc_mean": 0.9802,
+    "intra_pop_cross_play_mean": 0.9804,
+    "inter_seed_cross_play_mean": 0.1275,
+    "topsim_mean": 0.2258,
+    "posdis_mean": 0.0509,
+    "bosdis_mean": 0.109
+  },
+  "pop_N4_reinforce_reset": {
+    "num_seeds": 5,
+    "test_acc_mean": 0.8501,
+    "intra_pop_cross_play_mean": 0.8492,
+    "inter_seed_cross_play_mean": 0.1241,
+    "topsim_mean": 0.201,
+    "posdis_mean": 0.1585,
+    "bosdis_mean": 0.1203
+  }
+}

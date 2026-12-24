@@ -10,9 +10,9 @@
 - [x] **Phase 2: Environments, Splits and Sanity Baselines** — Vectorized Referential Game (Tier A & Tier B) with post-`<EOS>` masking and decomposed rewards, multi-walker Guide-and-Navigate Gridworld (`7x7`, 4 landmarks, continuous & initial comm modes), zero-leakage compositional & hard-pair splits, 13 unit tests green, and sanity baselines recorded in `results/baselines.csv` (`3d4759e`).
 - [x] **Phase 3: Language Metrics Library** — Implemented `topsim` (Numba-accelerated Levenshtein + Hamming/cosine), `posdis`, `bosdis`, Mutual Information matrix, entropy, vocabulary usage, Zipf diagnostics, synonymy/homonymy, cross-play matrix, unified `analyze_language` & Message-Meaning matrix builder, `docs/metrics_explained.md`, and verified on 6 hand-made languages in `results/synthetic_metrics_verification.csv` (`1e3ec6f`).
 - [x] **Phase 4: Referential Game — REINFORCE and Gumbel-Softmax** — Implemented Speaker/Listener GRU architectures + learned baselines, M1 (`REINFORCE`) and M2 (`Gumbel-Softmax ST`), 10-seed Tier A evaluation (`96.12%` vs `98.66%` held-out test accuracy; `TopSim` `0.1766` vs `0.1912`; `12.2%–12.3%` cross-play private dialects), periodic UI snapshots, figures, and `results/tierA_core.csv` (`faf068b`).
-- [x] **Phase 5: Guide-and-Navigate — MAPPO, IPPO and Attention Comms** — Implemented M3 (`IPPO` & `MAPPO` with GAE + FiLM conditioning) and M4 (`TarMAC` discrete signature-key attention for 2 & 3 walkers), 5-seed evaluations across 7 conditions (`98.1%–100%` 1W, `98.9%` 2W TarMAC, `80.0%` 3W TarMAC; dropping to `14%–26%` under channel zero/shuffle ablations; `TopSim` up to `0.6032` in `InitialComm`), saved `results/game2.csv`, ablation/curve figures, and `results/game2_replays.json`.
-- [ ] **Phase 6: Populations and Iterated Learning** *(next)*
-- [ ] **Phase 7: Real Images (Tier B — CUB-200-2011)**
+- [x] **Phase 5: Guide-and-Navigate — MAPPO, IPPO and Attention Comms** — Implemented M3 (`IPPO` & `MAPPO` with GAE + FiLM conditioning) and M4 (`TarMAC` discrete signature-key attention for 2 & 3 walkers), 5-seed evaluations across 7 conditions (`98.1%–100%` 1W, `98.9%` 2W TarMAC, `80.0%` 3W TarMAC; dropping to `14%–26%` under channel zero/shuffle ablations; `TopSim` up to `0.6032` in `InitialComm`), saved `results/game2.csv`, ablation/curve figures, and `results/game2_replays.json` (`a90c597`).
+- [x] **Phase 6: Populations and Iterated Learning** — Implemented M5 (`Population Training` $N \in \{1,2,4,8\}$ + periodic partner resets) and M6 (`Neural Iterated Learning` across $G=8$ generations & bottlenecks $B \in \{64,192,512,1500\}$), computed intra-community (`97.5%–98.1%`) vs inter-community (`12.2%–13.1%`) cross-play & UMAP dialect maps, demonstrated the inverted-U cultural bottleneck (`reinforce_B192` lifting `TopSim` to `0.2789` and `BosDis` to `0.2653` at `96.39%` test accuracy), and saved `results/populations/` + `results/iterated/`.
+- [ ] **Phase 7: Real Images (Tier B — CUB-200-2011)** *(next)*
 - [ ] **Phase 8: Tuning, Ablations and Model Selection**
 - [ ] **Phase 9: Language Analysis and Interpretability**
 - [ ] **Phase 10: Demo Pack and FastAPI Service**
@@ -40,9 +40,12 @@
 - **Phase 5 (5 seeds, Game 2 `7x7` Multi-Landmark Guide-and-Navigate):**
   - **1-Walker (`M3`):** `MAPPO` `99.76%` (`shuffled = 15.04%`, `TopSim = 0.5860`), `IPPO` `100.00%` (`shuffled = 14.06%`, `TopSim = 0.5802`), `MAPPO InitialComm` `98.12%` (`shuffled = 26.37%`, highest `TopSim = 0.6032`), `MAPPO ShapedAblation` `100.00%` (`TopSim = 0.5548`).
   - **Multi-Walker (`M4 TarMAC`):** `TarMAC 2-Walkers` `98.89%` (`shuffled = 22.85%`, `TopSim = 0.4871` vs untargeted `0.4530`), `TarMAC 3-Walkers` `80.03%` (`shuffled = 22.51%`, `+57.5%` communication gain).
+- **Phase 6 (5 seeds, Tier A Cultural & Social Pressures):**
+  - **M5 Populations:** Community pairing raises stranger interoperability from `12.24%` ($N=1$) to `98.11%` ($N=4$) within communities (while cross-community dialects remain `13.08%`); periodic listener resets lift `TopSim` to `0.2258` (Gumbel) and `PosDis` to `0.1585` (REINFORCE).
+  - **M6 Iterated Learning (8 generations):** Revealed classic inverted-U bottleneck curve — `reinforce_B192` reaches **`TopSim = 0.2789`** (`+0.0895` over Gen 0), **`BosDis = 0.2653`**, and `96.39%` held-out accuracy; `gumbel_B512` reaches `98.54%` held-out accuracy with `TopSim = 0.2453` and `95.12%` inter-generational comprehension.
 
 ## Open Issues
 - None.
 
 ## Exact Next Step
-- Execute **Phase 6**: implement **M5 (`Population Training` with $N \times N$ random pairing and periodic partner resets)** and **M6 (`Iterated Learning` cultural transmission across generations with a supervised data bottleneck)**, compute intra-population and cross-run interoperability matrices, sweep population size $N$ and bottleneck size $B$, and save `results/populations/` and `results/iterated/`.
+- Execute **Phase 7**: train and evaluate M1 (`REINFORCE`), M2 (`Gumbel-Softmax`), M5 (`Population + Resets`), and M6 (`Iterated Learning`) across 5 seeds on the **Tier B CUB-200-2011** frozen ResNet-50 game (`140/30/30` disjoint bird species), analyze unseen-species generalisation and biological trait MI against the approximate 7-group factor table, and save `results/tierB.csv` + figures.
