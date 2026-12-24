@@ -93,6 +93,7 @@ class TierAReferentialEnv:
         self.splits = splits
         self.dataset = splits.dataset
         self.num_candidates = num_candidates
+        self._tensor_cache: dict[torch.device, tuple[torch.Tensor, torch.Tensor]] = {}
 
         for name in ("train", "val", "test"):
             pool = splits.get_indices(name)
@@ -134,14 +135,23 @@ class TierAReferentialEnv:
         target_obj_indices = cand_obj_indices[row_arange, target_pos_np]  # (B,)
 
         dev = torch.device(device)
+        if dev not in self._tensor_cache:
+            self._tensor_cache[dev] = (
+                torch.from_numpy(self.dataset.one_hot).to(dev),
+                torch.from_numpy(self.dataset.factors).to(dev),
+            )
+        oh_dev, fac_dev = self._tensor_cache[dev]
+        t_idx_t = torch.from_numpy(target_obj_indices).to(dev)
+        c_idx_t = torch.from_numpy(cand_obj_indices).to(dev)
+
         return ReferentialBatch(
-            target_inputs=torch.from_numpy(self.dataset.one_hot[target_obj_indices]).to(dev),
-            candidates=torch.from_numpy(self.dataset.one_hot[cand_obj_indices]).to(dev),
+            target_inputs=oh_dev[t_idx_t],
+            candidates=oh_dev[c_idx_t],
             target_pos=torch.from_numpy(target_pos_np).to(dev),
-            target_factors=torch.from_numpy(self.dataset.factors[target_obj_indices]).to(dev),
-            candidate_factors=torch.from_numpy(self.dataset.factors[cand_obj_indices]).to(dev),
-            target_ids=torch.from_numpy(target_obj_indices).to(dev),
-            candidate_ids=torch.from_numpy(cand_obj_indices).to(dev),
+            target_factors=fac_dev[t_idx_t],
+            candidate_factors=fac_dev[c_idx_t],
+            target_ids=t_idx_t,
+            candidate_ids=c_idx_t,
             split=split,
         )
 
@@ -183,6 +193,7 @@ class TierBReferentialEnv:
         self.splits = splits
         self.num_candidates = num_candidates
         self.same_image_target = same_image_target
+        self._tensor_cache: dict[torch.device, tuple[torch.Tensor, torch.Tensor]] = {}
 
         for name in ("train", "val", "test"):
             cls_pool = splits.get_classes(name)
@@ -240,14 +251,25 @@ class TierBReferentialEnv:
         else:
             speaker_img_idxs = cand_img_idxs[rows, target_pos_np]
         dev = torch.device(device)
+        if dev not in self._tensor_cache:
+            self._tensor_cache[dev] = (
+                torch.from_numpy(self.splits.embeddings).to(dev),
+                torch.from_numpy(self.splits.class_factors).to(dev),
+            )
+        emb_dev, cfac_dev = self._tensor_cache[dev]
+        spk_img_t = torch.from_numpy(speaker_img_idxs).to(dev)
+        cand_img_t = torch.from_numpy(cand_img_idxs).to(dev)
+        t_cls_t = torch.from_numpy(target_classes).to(dev)
+        c_cls_t = torch.from_numpy(cand_classes).to(dev)
+
         return ReferentialBatch(
-            target_inputs=torch.from_numpy(self.splits.embeddings[speaker_img_idxs]).to(dev),
-            candidates=torch.from_numpy(self.splits.embeddings[cand_img_idxs]).to(dev),
+            target_inputs=emb_dev[spk_img_t],
+            candidates=emb_dev[cand_img_t],
             target_pos=torch.from_numpy(target_pos_np).to(dev),
-            target_factors=torch.from_numpy(self.splits.class_factors[target_classes]).to(dev),
-            candidate_factors=torch.from_numpy(self.splits.class_factors[cand_classes]).to(dev),
-            target_ids=torch.from_numpy(target_classes).to(dev),
-            candidate_ids=torch.from_numpy(cand_classes).to(dev),
+            target_factors=cfac_dev[t_cls_t],
+            candidate_factors=cfac_dev[c_cls_t],
+            target_ids=t_cls_t,
+            candidate_ids=c_cls_t,
             split=split,
         )
 

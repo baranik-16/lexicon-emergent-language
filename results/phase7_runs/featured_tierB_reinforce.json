@@ -1,0 +1,4056 @@
+{
+  "run_id": "tierB_reinforce_s500",
+  "config": {
+    "method": "reinforce",
+    "vocab_size": 20,
+    "max_len": 4,
+    "num_candidates": 8,
+    "use_eos": true,
+    "eos_token_id": 0,
+    "hidden_dim": 192,
+    "embed_dim": 64,
+    "lr": 0.0012,
+    "batch_size": 256,
+    "epochs": 95,
+    "batches_per_epoch": 25,
+    "eval_batches": 20,
+    "eval_every": 5,
+    "patience": 35,
+    "speaker_entropy_coef": 0.035,
+    "listener_entropy_coef": 0.008,
+    "length_penalty": 0.003,
+    "gumbel_tau_start": 2.0,
+    "gumbel_tau_end": 0.5,
+    "grad_clip": 1.0,
+    "reinforce_hybrid_listener": false,
+    "seed": 500
+  },
+  "summary": {
+    "method_label": "M1_REINFORCE",
+    "method": "reinforce",
+    "seed": 500,
+    "best_epoch": 75,
+    "train_acc": 0.4475,
+    "val_acc": 0.4242,
+    "test_acc": 0.3764,
+    "mean_emitted_length": 3.2,
+    "mean_content_length": 2.53,
+    "topsim": 0.1568,
+    "embedding_topsim": 0.2767,
+    "posdis": 0.021,
+    "bosdis": 0.0518,
+    "composite_structure": 0.0765,
+    "message_entropy_bits": 2.8524,
+    "mutual_info_bits": 2.8524,
+    "vocab_usage": 0.3158,
+    "distinct_messages": 11,
+    "homonymy": 18.1818,
+    "collision_rate": 0.945,
+    "zipf_slope": 1.8908
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_acc": 0.1316,
+      "task_reward": 0.1316,
+      "length_penalty_term": -0.01107,
+      "entropy_bonus": 0.39379,
+      "speaker_entropy": 10.8347,
+      "listener_entropy": 1.822,
+      "mean_length": 3.691,
+      "loss": -0.1349,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 2,
+      "train_acc": 0.1975,
+      "task_reward": 0.1975,
+      "length_penalty_term": -0.00952,
+      "entropy_bonus": 0.30546,
+      "speaker_entropy": 8.4875,
+      "listener_entropy": 1.05,
+      "mean_length": 3.174,
+      "loss": -0.3561,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 3,
+      "train_acc": 0.2259,
+      "task_reward": 0.2259,
+      "length_penalty_term": -0.00921,
+      "entropy_bonus": 0.27745,
+      "speaker_entropy": 7.728,
+      "listener_entropy": 0.8711,
+      "mean_length": 3.069,
+      "loss": -0.1768,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 4,
+      "train_acc": 0.2188,
+      "task_reward": 0.2188,
+      "length_penalty_term": -0.00959,
+      "entropy_bonus": 0.30743,
+      "speaker_entropy": 8.5598,
+      "listener_entropy": 0.9792,
+      "mean_length": 3.196,
+      "loss": -0.419,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 5,
+      "train_acc": 0.2309,
+      "task_reward": 0.2309,
+      "length_penalty_term": -0.0094,
+      "entropy_bonus": 0.28695,
+      "speaker_entropy": 8.0151,
+      "listener_entropy": 0.8031,
+      "mean_length": 3.132,
+      "loss": -0.0506,
+      "gumbel_tau": null,
+      "val_acc": 0.2518,
+      "val_topsim": -0.0255,
+      "val_posdis": 0.0981,
+      "val_bosdis": 0.057,
+      "val_vocab_usage": 0.2632
+    },
+    {
+      "epoch": 6,
+      "train_acc": 0.2297,
+      "task_reward": 0.2297,
+      "length_penalty_term": -0.00914,
+      "entropy_bonus": 0.2758,
+      "speaker_entropy": 7.694,
+      "listener_entropy": 0.8141,
+      "mean_length": 3.046,
+      "loss": -0.1642,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 7,
+      "train_acc": 0.2359,
+      "task_reward": 0.2359,
+      "length_penalty_term": -0.00895,
+      "entropy_bonus": 0.27212,
+      "speaker_entropy": 7.594,
+      "listener_entropy": 0.7917,
+      "mean_length": 2.984,
+      "loss": -0.2191,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 8,
+      "train_acc": 0.24,
+      "task_reward": 0.24,
+      "length_penalty_term": -0.00884,
+      "entropy_bonus": 0.26669,
+      "speaker_entropy": 7.4011,
+      "listener_entropy": 0.9564,
+      "mean_length": 2.945,
+      "loss": -0.1951,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 9,
+      "train_acc": 0.2314,
+      "task_reward": 0.2314,
+      "length_penalty_term": -0.00882,
+      "entropy_bonus": 0.26711,
+      "speaker_entropy": 7.4216,
+      "listener_entropy": 0.9193,
+      "mean_length": 2.941,
+      "loss": -0.0465,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 10,
+      "train_acc": 0.2341,
+      "task_reward": 0.2341,
+      "length_penalty_term": -0.0087,
+      "entropy_bonus": 0.26476,
+      "speaker_entropy": 7.3873,
+      "listener_entropy": 0.776,
+      "mean_length": 2.9,
+      "loss": -0.4122,
+      "gumbel_tau": null,
+      "val_acc": 0.2539,
+      "val_topsim": 0.1104,
+      "val_posdis": 0.0839,
+      "val_bosdis": 0.1105,
+      "val_vocab_usage": 0.1579
+    },
+    {
+      "epoch": 11,
+      "train_acc": 0.2605,
+      "task_reward": 0.2605,
+      "length_penalty_term": -0.00861,
+      "entropy_bonus": 0.25968,
+      "speaker_entropy": 7.1896,
+      "listener_entropy": 1.0058,
+      "mean_length": 2.871,
+      "loss": -0.1929,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 12,
+      "train_acc": 0.3273,
+      "task_reward": 0.3273,
+      "length_penalty_term": -0.00885,
+      "entropy_bonus": 0.25392,
+      "speaker_entropy": 7.0667,
+      "listener_entropy": 0.8229,
+      "mean_length": 2.95,
+      "loss": -0.1954,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 13,
+      "train_acc": 0.3148,
+      "task_reward": 0.3148,
+      "length_penalty_term": -0.00943,
+      "entropy_bonus": 0.25986,
+      "speaker_entropy": 7.2342,
+      "listener_entropy": 0.8327,
+      "mean_length": 3.144,
+      "loss": -0.3377,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 14,
+      "train_acc": 0.3173,
+      "task_reward": 0.3173,
+      "length_penalty_term": -0.00884,
+      "entropy_bonus": 0.23532,
+      "speaker_entropy": 6.587,
+      "listener_entropy": 0.5976,
+      "mean_length": 2.948,
+      "loss": -0.1828,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 15,
+      "train_acc": 0.3241,
+      "task_reward": 0.3241,
+      "length_penalty_term": -0.009,
+      "entropy_bonus": 0.24798,
+      "speaker_entropy": 6.9603,
+      "listener_entropy": 0.5463,
+      "mean_length": 3.002,
+      "loss": -0.1789,
+      "gumbel_tau": null,
+      "val_acc": 0.3199,
+      "val_topsim": 0.1131,
+      "val_posdis": 0.0427,
+      "val_bosdis": 0.0136,
+      "val_vocab_usage": 0.3684
+    },
+    {
+      "epoch": 16,
+      "train_acc": 0.3244,
+      "task_reward": 0.3244,
+      "length_penalty_term": -0.00914,
+      "entropy_bonus": 0.2499,
+      "speaker_entropy": 6.9966,
+      "listener_entropy": 0.6277,
+      "mean_length": 3.046,
+      "loss": -0.156,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 17,
+      "train_acc": 0.3209,
+      "task_reward": 0.3209,
+      "length_penalty_term": -0.00876,
+      "entropy_bonus": 0.23697,
+      "speaker_entropy": 6.6562,
+      "listener_entropy": 0.4999,
+      "mean_length": 2.92,
+      "loss": -0.1423,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 18,
+      "train_acc": 0.3292,
+      "task_reward": 0.3292,
+      "length_penalty_term": -0.00932,
+      "entropy_bonus": 0.25728,
+      "speaker_entropy": 7.2318,
+      "listener_entropy": 0.5207,
+      "mean_length": 3.106,
+      "loss": -0.2192,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 19,
+      "train_acc": 0.3323,
+      "task_reward": 0.3323,
+      "length_penalty_term": -0.00946,
+      "entropy_bonus": 0.26079,
+      "speaker_entropy": 7.3231,
+      "listener_entropy": 0.5596,
+      "mean_length": 3.155,
+      "loss": -0.1929,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 20,
+      "train_acc": 0.3319,
+      "task_reward": 0.3319,
+      "length_penalty_term": -0.00993,
+      "entropy_bonus": 0.26884,
+      "speaker_entropy": 7.5595,
+      "listener_entropy": 0.5323,
+      "mean_length": 3.311,
+      "loss": -0.0933,
+      "gumbel_tau": null,
+      "val_acc": 0.351,
+      "val_topsim": 0.0996,
+      "val_posdis": 0.0481,
+      "val_bosdis": 0.0297,
+      "val_vocab_usage": 0.4737
+    },
+    {
+      "epoch": 21,
+      "train_acc": 0.3475,
+      "task_reward": 0.3475,
+      "length_penalty_term": -0.00964,
+      "entropy_bonus": 0.26099,
+      "speaker_entropy": 7.3255,
+      "listener_entropy": 0.5745,
+      "mean_length": 3.214,
+      "loss": -0.1413,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 22,
+      "train_acc": 0.3423,
+      "task_reward": 0.3423,
+      "length_penalty_term": -0.00954,
+      "entropy_bonus": 0.25497,
+      "speaker_entropy": 7.1346,
+      "listener_entropy": 0.6579,
+      "mean_length": 3.181,
+      "loss": -0.1319,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 23,
+      "train_acc": 0.3361,
+      "task_reward": 0.3361,
+      "length_penalty_term": -0.0099,
+      "entropy_bonus": 0.28219,
+      "speaker_entropy": 7.9075,
+      "listener_entropy": 0.678,
+      "mean_length": 3.3,
+      "loss": -0.1831,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 24,
+      "train_acc": 0.3353,
+      "task_reward": 0.3353,
+      "length_penalty_term": -0.00995,
+      "entropy_bonus": 0.28663,
+      "speaker_entropy": 8.0641,
+      "listener_entropy": 0.5485,
+      "mean_length": 3.316,
+      "loss": -0.3312,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 25,
+      "train_acc": 0.3541,
+      "task_reward": 0.3541,
+      "length_penalty_term": -0.0099,
+      "entropy_bonus": 0.27562,
+      "speaker_entropy": 7.7388,
+      "listener_entropy": 0.595,
+      "mean_length": 3.299,
+      "loss": 0.0474,
+      "gumbel_tau": null,
+      "val_acc": 0.3346,
+      "val_topsim": 0.077,
+      "val_posdis": 0.0511,
+      "val_bosdis": 0.1168,
+      "val_vocab_usage": 0.4211
+    },
+    {
+      "epoch": 26,
+      "train_acc": 0.3658,
+      "task_reward": 0.3658,
+      "length_penalty_term": -0.00988,
+      "entropy_bonus": 0.27105,
+      "speaker_entropy": 7.6085,
+      "listener_entropy": 0.594,
+      "mean_length": 3.295,
+      "loss": -0.1445,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 27,
+      "train_acc": 0.3717,
+      "task_reward": 0.3717,
+      "length_penalty_term": -0.01,
+      "entropy_bonus": 0.28146,
+      "speaker_entropy": 7.9052,
+      "listener_entropy": 0.5979,
+      "mean_length": 3.333,
+      "loss": -0.3015,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 28,
+      "train_acc": 0.3741,
+      "task_reward": 0.3741,
+      "length_penalty_term": -0.01,
+      "entropy_bonus": 0.27649,
+      "speaker_entropy": 7.7717,
+      "listener_entropy": 0.5597,
+      "mean_length": 3.332,
+      "loss": -0.1637,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 29,
+      "train_acc": 0.3817,
+      "task_reward": 0.3817,
+      "length_penalty_term": -0.00983,
+      "entropy_bonus": 0.27489,
+      "speaker_entropy": 7.7197,
+      "listener_entropy": 0.5873,
+      "mean_length": 3.278,
+      "loss": -0.378,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 30,
+      "train_acc": 0.4044,
+      "task_reward": 0.4044,
+      "length_penalty_term": -0.00971,
+      "entropy_bonus": 0.26266,
+      "speaker_entropy": 7.3772,
+      "listener_entropy": 0.5572,
+      "mean_length": 3.238,
+      "loss": -0.1801,
+      "gumbel_tau": null,
+      "val_acc": 0.4123,
+      "val_topsim": 0.0439,
+      "val_posdis": 0.0699,
+      "val_bosdis": 0.0695,
+      "val_vocab_usage": 0.2632
+    },
+    {
+      "epoch": 31,
+      "train_acc": 0.4045,
+      "task_reward": 0.4045,
+      "length_penalty_term": -0.00974,
+      "entropy_bonus": 0.264,
+      "speaker_entropy": 7.4132,
+      "listener_entropy": 0.5672,
+      "mean_length": 3.247,
+      "loss": -0.2718,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 32,
+      "train_acc": 0.3898,
+      "task_reward": 0.3898,
+      "length_penalty_term": -0.00989,
+      "entropy_bonus": 0.26438,
+      "speaker_entropy": 7.4372,
+      "listener_entropy": 0.5099,
+      "mean_length": 3.297,
+      "loss": -0.1056,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 33,
+      "train_acc": 0.3848,
+      "task_reward": 0.3848,
+      "length_penalty_term": -0.00983,
+      "entropy_bonus": 0.26827,
+      "speaker_entropy": 7.5432,
+      "listener_entropy": 0.5324,
+      "mean_length": 3.278,
+      "loss": -0.2903,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 34,
+      "train_acc": 0.4048,
+      "task_reward": 0.4048,
+      "length_penalty_term": -0.00981,
+      "entropy_bonus": 0.26482,
+      "speaker_entropy": 7.4417,
+      "listener_entropy": 0.5452,
+      "mean_length": 3.27,
+      "loss": -0.1673,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 35,
+      "train_acc": 0.4083,
+      "task_reward": 0.4083,
+      "length_penalty_term": -0.0097,
+      "entropy_bonus": 0.26255,
+      "speaker_entropy": 7.3745,
+      "listener_entropy": 0.5555,
+      "mean_length": 3.233,
+      "loss": -0.1819,
+      "gumbel_tau": null,
+      "val_acc": 0.4062,
+      "val_topsim": 0.1576,
+      "val_posdis": 0.0176,
+      "val_bosdis": 0.0225,
+      "val_vocab_usage": 0.3684
+    },
+    {
+      "epoch": 36,
+      "train_acc": 0.4003,
+      "task_reward": 0.4003,
+      "length_penalty_term": -0.00978,
+      "entropy_bonus": 0.2656,
+      "speaker_entropy": 7.4702,
+      "listener_entropy": 0.5184,
+      "mean_length": 3.261,
+      "loss": -0.2339,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 37,
+      "train_acc": 0.3969,
+      "task_reward": 0.3969,
+      "length_penalty_term": -0.00985,
+      "entropy_bonus": 0.27278,
+      "speaker_entropy": 7.6772,
+      "listener_entropy": 0.5096,
+      "mean_length": 3.282,
+      "loss": -0.2828,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 38,
+      "train_acc": 0.4094,
+      "task_reward": 0.4094,
+      "length_penalty_term": -0.00968,
+      "entropy_bonus": 0.27175,
+      "speaker_entropy": 7.6327,
+      "listener_entropy": 0.5758,
+      "mean_length": 3.228,
+      "loss": -0.2235,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 39,
+      "train_acc": 0.4117,
+      "task_reward": 0.4117,
+      "length_penalty_term": -0.00991,
+      "entropy_bonus": 0.27158,
+      "speaker_entropy": 7.6464,
+      "listener_entropy": 0.4951,
+      "mean_length": 3.303,
+      "loss": -0.257,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 40,
+      "train_acc": 0.4116,
+      "task_reward": 0.4116,
+      "length_penalty_term": -0.00989,
+      "entropy_bonus": 0.27675,
+      "speaker_entropy": 7.7956,
+      "listener_entropy": 0.4884,
+      "mean_length": 3.297,
+      "loss": -0.2761,
+      "gumbel_tau": null,
+      "val_acc": 0.4172,
+      "val_topsim": 0.0948,
+      "val_posdis": 0.02,
+      "val_bosdis": 0.0791,
+      "val_vocab_usage": 0.6316
+    },
+    {
+      "epoch": 41,
+      "train_acc": 0.4105,
+      "task_reward": 0.4105,
+      "length_penalty_term": -0.00986,
+      "entropy_bonus": 0.26593,
+      "speaker_entropy": 7.4893,
+      "listener_entropy": 0.4759,
+      "mean_length": 3.288,
+      "loss": -0.1212,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 42,
+      "train_acc": 0.4181,
+      "task_reward": 0.4181,
+      "length_penalty_term": -0.00977,
+      "entropy_bonus": 0.27352,
+      "speaker_entropy": 7.6956,
+      "listener_entropy": 0.5216,
+      "mean_length": 3.258,
+      "loss": -0.2089,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 43,
+      "train_acc": 0.4125,
+      "task_reward": 0.4125,
+      "length_penalty_term": -0.00968,
+      "entropy_bonus": 0.2578,
+      "speaker_entropy": 7.2597,
+      "listener_entropy": 0.4643,
+      "mean_length": 3.228,
+      "loss": -0.298,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 44,
+      "train_acc": 0.4219,
+      "task_reward": 0.4219,
+      "length_penalty_term": -0.00975,
+      "entropy_bonus": 0.26084,
+      "speaker_entropy": 7.3439,
+      "listener_entropy": 0.4754,
+      "mean_length": 3.25,
+      "loss": -0.1968,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 45,
+      "train_acc": 0.4214,
+      "task_reward": 0.4214,
+      "length_penalty_term": -0.00978,
+      "entropy_bonus": 0.26216,
+      "speaker_entropy": 7.3797,
+      "listener_entropy": 0.4837,
+      "mean_length": 3.261,
+      "loss": -0.0908,
+      "gumbel_tau": null,
+      "val_acc": 0.4188,
+      "val_topsim": 0.1272,
+      "val_posdis": 0.0563,
+      "val_bosdis": 0.0925,
+      "val_vocab_usage": 0.2632
+    },
+    {
+      "epoch": 46,
+      "train_acc": 0.4398,
+      "task_reward": 0.4398,
+      "length_penalty_term": -0.00959,
+      "entropy_bonus": 0.25395,
+      "speaker_entropy": 7.1508,
+      "listener_entropy": 0.4587,
+      "mean_length": 3.197,
+      "loss": -0.1896,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 47,
+      "train_acc": 0.4216,
+      "task_reward": 0.4216,
+      "length_penalty_term": -0.00979,
+      "entropy_bonus": 0.26534,
+      "speaker_entropy": 7.4673,
+      "listener_entropy": 0.4981,
+      "mean_length": 3.264,
+      "loss": -0.0095,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 48,
+      "train_acc": 0.4373,
+      "task_reward": 0.4373,
+      "length_penalty_term": -0.00978,
+      "entropy_bonus": 0.26284,
+      "speaker_entropy": 7.3991,
+      "listener_entropy": 0.4838,
+      "mean_length": 3.259,
+      "loss": -0.2017,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 49,
+      "train_acc": 0.438,
+      "task_reward": 0.438,
+      "length_penalty_term": -0.00957,
+      "entropy_bonus": 0.25696,
+      "speaker_entropy": 7.2499,
+      "listener_entropy": 0.402,
+      "mean_length": 3.189,
+      "loss": -0.1386,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 50,
+      "train_acc": 0.4338,
+      "task_reward": 0.4338,
+      "length_penalty_term": -0.00968,
+      "entropy_bonus": 0.25718,
+      "speaker_entropy": 7.2447,
+      "listener_entropy": 0.4519,
+      "mean_length": 3.227,
+      "loss": -0.1996,
+      "gumbel_tau": null,
+      "val_acc": 0.4266,
+      "val_topsim": 0.1274,
+      "val_posdis": 0.0193,
+      "val_bosdis": 0.0746,
+      "val_vocab_usage": 0.4211
+    },
+    {
+      "epoch": 51,
+      "train_acc": 0.4417,
+      "task_reward": 0.4417,
+      "length_penalty_term": -0.00972,
+      "entropy_bonus": 0.25914,
+      "speaker_entropy": 7.2955,
+      "listener_entropy": 0.4751,
+      "mean_length": 3.24,
+      "loss": -0.1061,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 52,
+      "train_acc": 0.4192,
+      "task_reward": 0.4192,
+      "length_penalty_term": -0.00967,
+      "entropy_bonus": 0.25405,
+      "speaker_entropy": 7.1657,
+      "listener_entropy": 0.4071,
+      "mean_length": 3.223,
+      "loss": -0.2367,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 53,
+      "train_acc": 0.4252,
+      "task_reward": 0.4252,
+      "length_penalty_term": -0.00956,
+      "entropy_bonus": 0.24703,
+      "speaker_entropy": 6.978,
+      "listener_entropy": 0.3493,
+      "mean_length": 3.186,
+      "loss": 0.0538,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 54,
+      "train_acc": 0.4311,
+      "task_reward": 0.4311,
+      "length_penalty_term": -0.00962,
+      "entropy_bonus": 0.25327,
+      "speaker_entropy": 7.1554,
+      "listener_entropy": 0.3538,
+      "mean_length": 3.206,
+      "loss": -0.2942,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 55,
+      "train_acc": 0.4272,
+      "task_reward": 0.4272,
+      "length_penalty_term": -0.00989,
+      "entropy_bonus": 0.2674,
+      "speaker_entropy": 7.5628,
+      "listener_entropy": 0.3381,
+      "mean_length": 3.296,
+      "loss": -0.1845,
+      "gumbel_tau": null,
+      "val_acc": 0.4236,
+      "val_topsim": 0.1095,
+      "val_posdis": 0.0406,
+      "val_bosdis": 0.0632,
+      "val_vocab_usage": 0.3158
+    },
+    {
+      "epoch": 56,
+      "train_acc": 0.4298,
+      "task_reward": 0.4298,
+      "length_penalty_term": -0.00976,
+      "entropy_bonus": 0.26524,
+      "speaker_entropy": 7.4898,
+      "listener_entropy": 0.3877,
+      "mean_length": 3.253,
+      "loss": -0.1306,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 57,
+      "train_acc": 0.4142,
+      "task_reward": 0.4142,
+      "length_penalty_term": -0.00979,
+      "entropy_bonus": 0.26359,
+      "speaker_entropy": 7.4256,
+      "listener_entropy": 0.4618,
+      "mean_length": 3.263,
+      "loss": -0.2141,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 58,
+      "train_acc": 0.427,
+      "task_reward": 0.427,
+      "length_penalty_term": -0.00974,
+      "entropy_bonus": 0.2606,
+      "speaker_entropy": 7.3272,
+      "listener_entropy": 0.5187,
+      "mean_length": 3.246,
+      "loss": -0.1077,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 59,
+      "train_acc": 0.4452,
+      "task_reward": 0.4452,
+      "length_penalty_term": -0.00954,
+      "entropy_bonus": 0.24528,
+      "speaker_entropy": 6.9188,
+      "listener_entropy": 0.39,
+      "mean_length": 3.181,
+      "loss": -0.1258,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 60,
+      "train_acc": 0.4116,
+      "task_reward": 0.4116,
+      "length_penalty_term": -0.00978,
+      "entropy_bonus": 0.26673,
+      "speaker_entropy": 7.5352,
+      "listener_entropy": 0.3742,
+      "mean_length": 3.26,
+      "loss": -0.2341,
+      "gumbel_tau": null,
+      "val_acc": 0.3996,
+      "val_topsim": 0.146,
+      "val_posdis": 0.0294,
+      "val_bosdis": 0.0638,
+      "val_vocab_usage": 0.4211
+    },
+    {
+      "epoch": 61,
+      "train_acc": 0.4359,
+      "task_reward": 0.4359,
+      "length_penalty_term": -0.0096,
+      "entropy_bonus": 0.25249,
+      "speaker_entropy": 7.13,
+      "listener_entropy": 0.368,
+      "mean_length": 3.201,
+      "loss": -0.1091,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 62,
+      "train_acc": 0.4263,
+      "task_reward": 0.4263,
+      "length_penalty_term": -0.00977,
+      "entropy_bonus": 0.2653,
+      "speaker_entropy": 7.4896,
+      "listener_entropy": 0.3953,
+      "mean_length": 3.256,
+      "loss": 0.0536,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 63,
+      "train_acc": 0.4198,
+      "task_reward": 0.4198,
+      "length_penalty_term": -0.00967,
+      "entropy_bonus": 0.26651,
+      "speaker_entropy": 7.5225,
+      "listener_entropy": 0.4034,
+      "mean_length": 3.224,
+      "loss": -0.1141,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 64,
+      "train_acc": 0.4338,
+      "task_reward": 0.4338,
+      "length_penalty_term": -0.00976,
+      "entropy_bonus": 0.26631,
+      "speaker_entropy": 7.5268,
+      "listener_entropy": 0.3591,
+      "mean_length": 3.254,
+      "loss": -0.1023,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 65,
+      "train_acc": 0.4338,
+      "task_reward": 0.4338,
+      "length_penalty_term": -0.00973,
+      "entropy_bonus": 0.26894,
+      "speaker_entropy": 7.6068,
+      "listener_entropy": 0.338,
+      "mean_length": 3.242,
+      "loss": -0.1641,
+      "gumbel_tau": null,
+      "val_acc": 0.4191,
+      "val_topsim": 0.1217,
+      "val_posdis": 0.0274,
+      "val_bosdis": 0.0568,
+      "val_vocab_usage": 0.4737
+    },
+    {
+      "epoch": 66,
+      "train_acc": 0.4327,
+      "task_reward": 0.4327,
+      "length_penalty_term": -0.00964,
+      "entropy_bonus": 0.26052,
+      "speaker_entropy": 7.3656,
+      "listener_entropy": 0.3407,
+      "mean_length": 3.214,
+      "loss": -0.0195,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 67,
+      "train_acc": 0.4323,
+      "task_reward": 0.4323,
+      "length_penalty_term": -0.00951,
+      "entropy_bonus": 0.25004,
+      "speaker_entropy": 7.0737,
+      "listener_entropy": 0.3079,
+      "mean_length": 3.171,
+      "loss": -0.0417,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 68,
+      "train_acc": 0.4634,
+      "task_reward": 0.4634,
+      "length_penalty_term": -0.00954,
+      "entropy_bonus": 0.24526,
+      "speaker_entropy": 6.9411,
+      "listener_entropy": 0.29,
+      "mean_length": 3.179,
+      "loss": -0.1538,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 69,
+      "train_acc": 0.4414,
+      "task_reward": 0.4414,
+      "length_penalty_term": -0.00971,
+      "entropy_bonus": 0.26267,
+      "speaker_entropy": 7.4259,
+      "listener_entropy": 0.3448,
+      "mean_length": 3.237,
+      "loss": -0.0586,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 70,
+      "train_acc": 0.4383,
+      "task_reward": 0.4383,
+      "length_penalty_term": -0.00959,
+      "entropy_bonus": 0.24601,
+      "speaker_entropy": 6.9479,
+      "listener_entropy": 0.3543,
+      "mean_length": 3.198,
+      "loss": 0.1786,
+      "gumbel_tau": null,
+      "val_acc": 0.4197,
+      "val_topsim": 0.0305,
+      "val_posdis": 0.0451,
+      "val_bosdis": 0.0657,
+      "val_vocab_usage": 0.4211
+    },
+    {
+      "epoch": 71,
+      "train_acc": 0.4359,
+      "task_reward": 0.4359,
+      "length_penalty_term": -0.00976,
+      "entropy_bonus": 0.24718,
+      "speaker_entropy": 6.9949,
+      "listener_entropy": 0.2946,
+      "mean_length": 3.254,
+      "loss": -0.1787,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 72,
+      "train_acc": 0.4445,
+      "task_reward": 0.4445,
+      "length_penalty_term": -0.00963,
+      "entropy_bonus": 0.24806,
+      "speaker_entropy": 7.0233,
+      "listener_entropy": 0.2799,
+      "mean_length": 3.21,
+      "loss": -0.2504,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 73,
+      "train_acc": 0.4434,
+      "task_reward": 0.4434,
+      "length_penalty_term": -0.00956,
+      "entropy_bonus": 0.23817,
+      "speaker_entropy": 6.7422,
+      "listener_entropy": 0.2744,
+      "mean_length": 3.185,
+      "loss": -0.2024,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 74,
+      "train_acc": 0.453,
+      "task_reward": 0.453,
+      "length_penalty_term": -0.00974,
+      "entropy_bonus": 0.23762,
+      "speaker_entropy": 6.7312,
+      "listener_entropy": 0.2536,
+      "mean_length": 3.247,
+      "loss": -0.2244,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 75,
+      "train_acc": 0.4491,
+      "task_reward": 0.4491,
+      "length_penalty_term": -0.00959,
+      "entropy_bonus": 0.24008,
+      "speaker_entropy": 6.802,
+      "listener_entropy": 0.251,
+      "mean_length": 3.196,
+      "loss": -0.1478,
+      "gumbel_tau": null,
+      "val_acc": 0.4391,
+      "val_topsim": 0.1977,
+      "val_posdis": 0.0392,
+      "val_bosdis": 0.0833,
+      "val_vocab_usage": 0.2632
+    },
+    {
+      "epoch": 76,
+      "train_acc": 0.4462,
+      "task_reward": 0.4462,
+      "length_penalty_term": -0.00961,
+      "entropy_bonus": 0.24636,
+      "speaker_entropy": 6.9792,
+      "listener_entropy": 0.2605,
+      "mean_length": 3.204,
+      "loss": -0.0866,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 77,
+      "train_acc": 0.4333,
+      "task_reward": 0.4333,
+      "length_penalty_term": -0.00961,
+      "entropy_bonus": 0.25072,
+      "speaker_entropy": 7.107,
+      "listener_entropy": 0.2466,
+      "mean_length": 3.203,
+      "loss": -0.1165,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 78,
+      "train_acc": 0.4467,
+      "task_reward": 0.4467,
+      "length_penalty_term": -0.00959,
+      "entropy_bonus": 0.24608,
+      "speaker_entropy": 6.9709,
+      "listener_entropy": 0.2621,
+      "mean_length": 3.195,
+      "loss": -0.1662,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 79,
+      "train_acc": 0.445,
+      "task_reward": 0.445,
+      "length_penalty_term": -0.00961,
+      "entropy_bonus": 0.24766,
+      "speaker_entropy": 7.0155,
+      "listener_entropy": 0.2644,
+      "mean_length": 3.202,
+      "loss": 0.0786,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 80,
+      "train_acc": 0.4408,
+      "task_reward": 0.4408,
+      "length_penalty_term": -0.0095,
+      "entropy_bonus": 0.24609,
+      "speaker_entropy": 6.9707,
+      "listener_entropy": 0.2647,
+      "mean_length": 3.167,
+      "loss": 0.0174,
+      "gumbel_tau": null,
+      "val_acc": 0.4373,
+      "val_topsim": 0.1158,
+      "val_posdis": 0.048,
+      "val_bosdis": 0.0964,
+      "val_vocab_usage": 0.5263
+    },
+    {
+      "epoch": 81,
+      "train_acc": 0.4459,
+      "task_reward": 0.4459,
+      "length_penalty_term": -0.00954,
+      "entropy_bonus": 0.25441,
+      "speaker_entropy": 7.2028,
+      "listener_entropy": 0.289,
+      "mean_length": 3.181,
+      "loss": -0.1312,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 82,
+      "train_acc": 0.428,
+      "task_reward": 0.428,
+      "length_penalty_term": -0.00976,
+      "entropy_bonus": 0.27138,
+      "speaker_entropy": 7.6822,
+      "listener_entropy": 0.3123,
+      "mean_length": 3.252,
+      "loss": -0.4041,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 83,
+      "train_acc": 0.4336,
+      "task_reward": 0.4336,
+      "length_penalty_term": -0.00964,
+      "entropy_bonus": 0.26373,
+      "speaker_entropy": 7.4705,
+      "listener_entropy": 0.2827,
+      "mean_length": 3.213,
+      "loss": -0.1017,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 84,
+      "train_acc": 0.4436,
+      "task_reward": 0.4436,
+      "length_penalty_term": -0.00974,
+      "entropy_bonus": 0.26376,
+      "speaker_entropy": 7.4714,
+      "listener_entropy": 0.2831,
+      "mean_length": 3.246,
+      "loss": -0.268,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 85,
+      "train_acc": 0.4281,
+      "task_reward": 0.4281,
+      "length_penalty_term": -0.00986,
+      "entropy_bonus": 0.2649,
+      "speaker_entropy": 7.5057,
+      "listener_entropy": 0.2754,
+      "mean_length": 3.285,
+      "loss": -0.084,
+      "gumbel_tau": null,
+      "val_acc": 0.4357,
+      "val_topsim": 0.1426,
+      "val_posdis": 0.0469,
+      "val_bosdis": 0.0941,
+      "val_vocab_usage": 0.5789
+    },
+    {
+      "epoch": 86,
+      "train_acc": 0.4447,
+      "task_reward": 0.4447,
+      "length_penalty_term": -0.00967,
+      "entropy_bonus": 0.26026,
+      "speaker_entropy": 7.3775,
+      "listener_entropy": 0.2558,
+      "mean_length": 3.222,
+      "loss": -0.1172,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 87,
+      "train_acc": 0.4298,
+      "task_reward": 0.4298,
+      "length_penalty_term": -0.00968,
+      "entropy_bonus": 0.26358,
+      "speaker_entropy": 7.4687,
+      "listener_entropy": 0.2715,
+      "mean_length": 3.228,
+      "loss": -0.085,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 88,
+      "train_acc": 0.4341,
+      "task_reward": 0.4341,
+      "length_penalty_term": -0.00978,
+      "entropy_bonus": 0.26643,
+      "speaker_entropy": 7.5452,
+      "listener_entropy": 0.2939,
+      "mean_length": 3.259,
+      "loss": -0.1174,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 89,
+      "train_acc": 0.4267,
+      "task_reward": 0.4267,
+      "length_penalty_term": -0.00999,
+      "entropy_bonus": 0.27282,
+      "speaker_entropy": 7.7103,
+      "listener_entropy": 0.3697,
+      "mean_length": 3.329,
+      "loss": -0.0736,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 90,
+      "train_acc": 0.4308,
+      "task_reward": 0.4308,
+      "length_penalty_term": -0.00989,
+      "entropy_bonus": 0.27017,
+      "speaker_entropy": 7.6219,
+      "listener_entropy": 0.4248,
+      "mean_length": 3.297,
+      "loss": -0.1582,
+      "gumbel_tau": null,
+      "val_acc": 0.4217,
+      "val_topsim": 0.1535,
+      "val_posdis": 0.1178,
+      "val_bosdis": 0.1467,
+      "val_vocab_usage": 0.5263
+    },
+    {
+      "epoch": 91,
+      "train_acc": 0.4411,
+      "task_reward": 0.4411,
+      "length_penalty_term": -0.00986,
+      "entropy_bonus": 0.27342,
+      "speaker_entropy": 7.727,
+      "listener_entropy": 0.3726,
+      "mean_length": 3.287,
+      "loss": -0.1562,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 92,
+      "train_acc": 0.4348,
+      "task_reward": 0.4348,
+      "length_penalty_term": -0.00977,
+      "entropy_bonus": 0.26578,
+      "speaker_entropy": 7.4956,
+      "listener_entropy": 0.4294,
+      "mean_length": 3.258,
+      "loss": -0.0292,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 93,
+      "train_acc": 0.4466,
+      "task_reward": 0.4466,
+      "length_penalty_term": -0.00957,
+      "entropy_bonus": 0.25206,
+      "speaker_entropy": 7.1251,
+      "listener_entropy": 0.335,
+      "mean_length": 3.192,
+      "loss": -0.1231,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 94,
+      "train_acc": 0.4587,
+      "task_reward": 0.4587,
+      "length_penalty_term": -0.00972,
+      "entropy_bonus": 0.26125,
+      "speaker_entropy": 7.4023,
+      "listener_entropy": 0.2707,
+      "mean_length": 3.239,
+      "loss": -0.2609,
+      "gumbel_tau": null
+    },
+    {
+      "epoch": 95,
+      "train_acc": 0.4414,
+      "task_reward": 0.4414,
+      "length_penalty_term": -0.00969,
+      "entropy_bonus": 0.25917,
+      "speaker_entropy": 7.3413,
+      "listener_entropy": 0.2776,
+      "mean_length": 3.229,
+      "loss": -0.0892,
+      "gumbel_tau": null,
+      "val_acc": 0.4381,
+      "val_topsim": 0.1356,
+      "val_posdis": 0.0984,
+      "val_bosdis": 0.1203,
+      "val_vocab_usage": 0.4737
+    }
+  ],
+  "snapshots": [
+    {
+      "epoch": 0,
+      "val_acc": 0.1390625,
+      "topsim": 0.0852754313348952,
+      "posdis": 0.042857880981170014,
+      "bosdis": 0.1387678198542002,
+      "messages_sample": [
+        [
+          10,
+          2,
+          2,
+          2
+        ],
+        [
+          11,
+          14,
+          14,
+          14
+        ],
+        [
+          4,
+          3,
+          9,
+          16
+        ],
+        [
+          10,
+          13,
+          5,
+          5
+        ],
+        [
+          4,
+          9,
+          16,
+          4
+        ],
+        [
+          4,
+          9,
+          16,
+          2
+        ],
+        [
+          10,
+          13,
+          5,
+          14
+        ],
+        [
+          10,
+          2,
+          2,
+          2
+        ],
+        [
+          10,
+          2,
+          2,
+          2
+        ],
+        [
+          10,
+          13,
+          5,
+          5
+        ],
+        [
+          14,
+          14,
+          14,
+          14
+        ],
+        [
+          11,
+          14,
+          14,
+          14
+        ],
+        [
+          11,
+          3,
+          9,
+          16
+        ],
+        [
+          10,
+          2,
+          2,
+          2
+        ],
+        [
+          11,
+          14,
+          14,
+          14
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          11,
+          14,
+          14,
+          14
+        ],
+        [
+          10,
+          2,
+          2,
+          2
+        ],
+        [
+          10,
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          9,
+          16
+        ],
+        [
+          4,
+          3,
+          9,
+          16
+        ],
+        [
+          4,
+          3,
+          9,
+          16
+        ],
+        [
+          11,
+          14,
+          14,
+          14
+        ],
+        [
+          10,
+          13,
+          5,
+          5
+        ],
+        [
+          11,
+          14,
+          14,
+          14
+        ],
+        [
+          4,
+          3,
+          9,
+          16
+        ],
+        [
+          4,
+          3,
+          4,
+          9
+        ],
+        [
+          10,
+          2,
+          2,
+          2
+        ],
+        [
+          11,
+          3,
+          4,
+          9
+        ],
+        [
+          10,
+          13,
+          5,
+          5
+        ]
+      ],
+      "factors_sample": [
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          11,
+          12
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          3,
+          6,
+          3,
+          3,
+          3,
+          12,
+          12
+        ],
+        [
+          0,
+          5,
+          1,
+          2,
+          0,
+          14,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          7,
+          3,
+          0,
+          3,
+          11,
+          13
+        ],
+        [
+          3,
+          4,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          4,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          3,
+          2,
+          2,
+          2,
+          0,
+          8
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          3,
+          5,
+          3,
+          0,
+          0,
+          11,
+          12
+        ],
+        [
+          1,
+          7,
+          2,
+          1,
+          2,
+          12,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          11,
+          11
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          11,
+          11
+        ],
+        [
+          3,
+          6,
+          3,
+          0,
+          3,
+          11,
+          11
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          14,
+          14
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          14,
+          14
+        ],
+        [
+          2,
+          6,
+          2,
+          2,
+          2,
+          5,
+          5
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          5,
+          12
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          12,
+          5
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          10,
+          14
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          13,
+          13
+        ],
+        [
+          3,
+          6,
+          0,
+          3,
+          0,
+          6,
+          6
+        ],
+        [
+          2,
+          6,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          6,
+          6
+        ],
+        [
+          0,
+          6,
+          2,
+          0,
+          2,
+          12,
+          12
+        ],
+        [
+          1,
+          6,
+          1,
+          1,
+          1,
+          12,
+          11
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "epoch": 10,
+      "val_acc": 0.2539,
+      "topsim": 0.1104,
+      "posdis": 0.0839,
+      "bosdis": 0.1105,
+      "messages_sample": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          14,
+          1
+        ]
+      ],
+      "factors_sample": [
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          11,
+          12
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          3,
+          6,
+          3,
+          3,
+          3,
+          12,
+          12
+        ],
+        [
+          0,
+          5,
+          1,
+          2,
+          0,
+          14,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          7,
+          3,
+          0,
+          3,
+          11,
+          13
+        ],
+        [
+          3,
+          4,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          4,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          3,
+          2,
+          2,
+          2,
+          0,
+          8
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          3,
+          5,
+          3,
+          0,
+          0,
+          11,
+          12
+        ],
+        [
+          1,
+          7,
+          2,
+          1,
+          2,
+          12,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          11,
+          11
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          11,
+          11
+        ],
+        [
+          3,
+          6,
+          3,
+          0,
+          3,
+          11,
+          11
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          14,
+          14
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          14,
+          14
+        ],
+        [
+          2,
+          6,
+          2,
+          2,
+          2,
+          5,
+          5
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          5,
+          12
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          12,
+          5
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          10,
+          14
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          13,
+          13
+        ],
+        [
+          3,
+          6,
+          0,
+          3,
+          0,
+          6,
+          6
+        ],
+        [
+          2,
+          6,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          6,
+          6
+        ],
+        [
+          0,
+          6,
+          2,
+          0,
+          2,
+          12,
+          12
+        ],
+        [
+          1,
+          6,
+          1,
+          1,
+          1,
+          12,
+          11
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "epoch": 25,
+      "val_acc": 0.3346,
+      "topsim": 0.077,
+      "posdis": 0.0511,
+      "bosdis": 0.1168,
+      "messages_sample": [
+        [
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          17,
+          0,
+          0
+        ],
+        [
+          9,
+          16,
+          16,
+          0
+        ],
+        [
+          9,
+          9,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          9,
+          16,
+          8
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          17,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          17,
+          0,
+          0
+        ],
+        [
+          5,
+          17,
+          0,
+          0
+        ],
+        [
+          9,
+          9,
+          0,
+          0
+        ],
+        [
+          1,
+          13,
+          9,
+          16
+        ],
+        [
+          1,
+          13,
+          9,
+          16
+        ],
+        [
+          1,
+          9,
+          16,
+          8
+        ],
+        [
+          1,
+          13,
+          9,
+          16
+        ],
+        [
+          1,
+          13,
+          9,
+          16
+        ],
+        [
+          9,
+          17,
+          0,
+          0
+        ],
+        [
+          9,
+          9,
+          0,
+          0
+        ],
+        [
+          1,
+          13,
+          9,
+          16
+        ],
+        [
+          9,
+          16,
+          16,
+          8
+        ],
+        [
+          1,
+          13,
+          9,
+          16
+        ],
+        [
+          9,
+          16,
+          16,
+          0
+        ],
+        [
+          9,
+          9,
+          0,
+          0
+        ],
+        [
+          9,
+          16,
+          16,
+          0
+        ]
+      ],
+      "factors_sample": [
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          11,
+          12
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          3,
+          6,
+          3,
+          3,
+          3,
+          12,
+          12
+        ],
+        [
+          0,
+          5,
+          1,
+          2,
+          0,
+          14,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          7,
+          3,
+          0,
+          3,
+          11,
+          13
+        ],
+        [
+          3,
+          4,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          4,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          3,
+          2,
+          2,
+          2,
+          0,
+          8
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          3,
+          5,
+          3,
+          0,
+          0,
+          11,
+          12
+        ],
+        [
+          1,
+          7,
+          2,
+          1,
+          2,
+          12,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          11,
+          11
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          11,
+          11
+        ],
+        [
+          3,
+          6,
+          3,
+          0,
+          3,
+          11,
+          11
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          14,
+          14
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          14,
+          14
+        ],
+        [
+          2,
+          6,
+          2,
+          2,
+          2,
+          5,
+          5
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          5,
+          12
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          12,
+          5
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          10,
+          14
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          13,
+          13
+        ],
+        [
+          3,
+          6,
+          0,
+          3,
+          0,
+          6,
+          6
+        ],
+        [
+          2,
+          6,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          6,
+          6
+        ],
+        [
+          0,
+          6,
+          2,
+          0,
+          2,
+          12,
+          12
+        ],
+        [
+          1,
+          6,
+          1,
+          1,
+          1,
+          12,
+          11
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "epoch": 50,
+      "val_acc": 0.4266,
+      "topsim": 0.1274,
+      "posdis": 0.0193,
+      "bosdis": 0.0746,
+      "messages_sample": [
+        [
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          17,
+          17,
+          0
+        ],
+        [
+          4,
+          4,
+          6,
+          5
+        ],
+        [
+          4,
+          14,
+          17,
+          6
+        ],
+        [
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          17,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          17,
+          17,
+          0
+        ],
+        [
+          4,
+          4,
+          14,
+          19
+        ],
+        [
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          17,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          17,
+          0,
+          0
+        ],
+        [
+          14,
+          17,
+          0,
+          0
+        ],
+        [
+          14,
+          17,
+          17,
+          0
+        ],
+        [
+          4,
+          4,
+          14,
+          19
+        ],
+        [
+          4,
+          4,
+          14,
+          19
+        ],
+        [
+          4,
+          4,
+          14,
+          19
+        ],
+        [
+          4,
+          4,
+          14,
+          19
+        ],
+        [
+          4,
+          4,
+          14,
+          19
+        ],
+        [
+          14,
+          17,
+          17,
+          0
+        ],
+        [
+          14,
+          17,
+          17,
+          0
+        ],
+        [
+          4,
+          4,
+          6,
+          5
+        ],
+        [
+          4,
+          4,
+          6,
+          5
+        ],
+        [
+          4,
+          4,
+          6,
+          5
+        ],
+        [
+          4,
+          6,
+          5,
+          10
+        ],
+        [
+          14,
+          17,
+          17,
+          0
+        ],
+        [
+          4,
+          14,
+          19,
+          14
+        ]
+      ],
+      "factors_sample": [
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          11,
+          12
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          3,
+          6,
+          3,
+          3,
+          3,
+          12,
+          12
+        ],
+        [
+          0,
+          5,
+          1,
+          2,
+          0,
+          14,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          7,
+          3,
+          0,
+          3,
+          11,
+          13
+        ],
+        [
+          3,
+          4,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          4,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          3,
+          2,
+          2,
+          2,
+          0,
+          8
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          3,
+          5,
+          3,
+          0,
+          0,
+          11,
+          12
+        ],
+        [
+          1,
+          7,
+          2,
+          1,
+          2,
+          12,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          11,
+          11
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          11,
+          11
+        ],
+        [
+          3,
+          6,
+          3,
+          0,
+          3,
+          11,
+          11
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          14,
+          14
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          14,
+          14
+        ],
+        [
+          2,
+          6,
+          2,
+          2,
+          2,
+          5,
+          5
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          5,
+          12
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          12,
+          5
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          10,
+          14
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          13,
+          13
+        ],
+        [
+          3,
+          6,
+          0,
+          3,
+          0,
+          6,
+          6
+        ],
+        [
+          2,
+          6,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          6,
+          6
+        ],
+        [
+          0,
+          6,
+          2,
+          0,
+          2,
+          12,
+          12
+        ],
+        [
+          1,
+          6,
+          1,
+          1,
+          1,
+          12,
+          11
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "epoch": 75,
+      "val_acc": 0.4391,
+      "topsim": 0.1977,
+      "posdis": 0.0392,
+      "bosdis": 0.0833,
+      "messages_sample": [
+        [
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          14,
+          0,
+          0
+        ],
+        [
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          14,
+          14,
+          0,
+          0
+        ],
+        [
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          14,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          11,
+          14,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          13,
+          0,
+          0
+        ],
+        [
+          3,
+          13,
+          0,
+          0
+        ],
+        [
+          14,
+          14,
+          0,
+          0
+        ],
+        [
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          14,
+          14,
+          0,
+          0
+        ],
+        [
+          3,
+          11,
+          14,
+          0
+        ],
+        [
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          11,
+          14,
+          14,
+          0
+        ],
+        [
+          3,
+          11,
+          14,
+          0
+        ],
+        [
+          14,
+          14,
+          0,
+          0
+        ]
+      ],
+      "factors_sample": [
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          11,
+          12
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          3,
+          6,
+          3,
+          3,
+          3,
+          12,
+          12
+        ],
+        [
+          0,
+          5,
+          1,
+          2,
+          0,
+          14,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          7,
+          3,
+          0,
+          3,
+          11,
+          13
+        ],
+        [
+          3,
+          4,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          4,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          3,
+          2,
+          2,
+          2,
+          0,
+          8
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          3,
+          5,
+          3,
+          0,
+          0,
+          11,
+          12
+        ],
+        [
+          1,
+          7,
+          2,
+          1,
+          2,
+          12,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          11,
+          11
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          11,
+          11
+        ],
+        [
+          3,
+          6,
+          3,
+          0,
+          3,
+          11,
+          11
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          14,
+          14
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          14,
+          14
+        ],
+        [
+          2,
+          6,
+          2,
+          2,
+          2,
+          5,
+          5
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          5,
+          12
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          12,
+          5
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          10,
+          14
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          13,
+          13
+        ],
+        [
+          3,
+          6,
+          0,
+          3,
+          0,
+          6,
+          6
+        ],
+        [
+          2,
+          6,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          6,
+          6
+        ],
+        [
+          0,
+          6,
+          2,
+          0,
+          2,
+          12,
+          12
+        ],
+        [
+          1,
+          6,
+          1,
+          1,
+          1,
+          12,
+          11
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "epoch": 95,
+      "val_acc": 0.4381,
+      "topsim": 0.1356,
+      "posdis": 0.0984,
+      "bosdis": 0.1203,
+      "messages_sample": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          5,
+          0,
+          0
+        ],
+        [
+          3,
+          13,
+          3,
+          13
+        ],
+        [
+          3,
+          5,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          15,
+          0,
+          0
+        ],
+        [
+          3,
+          13,
+          3,
+          13
+        ],
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          18,
+          4,
+          0,
+          0
+        ],
+        [
+          18,
+          4,
+          0,
+          0
+        ],
+        [
+          3,
+          5,
+          1,
+          4
+        ],
+        [
+          3,
+          13,
+          3,
+          13
+        ],
+        [
+          3,
+          13,
+          3,
+          13
+        ],
+        [
+          3,
+          13,
+          3,
+          13
+        ],
+        [
+          3,
+          13,
+          3,
+          13
+        ],
+        [
+          3,
+          13,
+          3,
+          13
+        ],
+        [
+          3,
+          4,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          5,
+          0
+        ],
+        [
+          3,
+          13,
+          3,
+          13
+        ],
+        [
+          3,
+          13,
+          3,
+          13
+        ],
+        [
+          3,
+          13,
+          3,
+          13
+        ],
+        [
+          3,
+          13,
+          3,
+          13
+        ],
+        [
+          3,
+          3,
+          5,
+          0
+        ],
+        [
+          3,
+          5,
+          0,
+          0
+        ]
+      ],
+      "factors_sample": [
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          11,
+          12
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          3,
+          6,
+          3,
+          3,
+          3,
+          12,
+          12
+        ],
+        [
+          0,
+          5,
+          1,
+          2,
+          0,
+          14,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          7,
+          3,
+          0,
+          3,
+          11,
+          13
+        ],
+        [
+          3,
+          4,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          4,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          3,
+          3,
+          2,
+          2,
+          2,
+          0,
+          8
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          3,
+          5,
+          3,
+          0,
+          0,
+          11,
+          12
+        ],
+        [
+          1,
+          7,
+          2,
+          1,
+          2,
+          12,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          11,
+          11
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          11,
+          11
+        ],
+        [
+          3,
+          6,
+          3,
+          0,
+          3,
+          11,
+          11
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          14,
+          14
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          14,
+          14
+        ],
+        [
+          2,
+          6,
+          2,
+          2,
+          2,
+          5,
+          5
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          5,
+          12
+        ],
+        [
+          2,
+          7,
+          0,
+          2,
+          0,
+          12,
+          5
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          10,
+          14
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          13,
+          13
+        ],
+        [
+          3,
+          6,
+          0,
+          3,
+          0,
+          6,
+          6
+        ],
+        [
+          2,
+          6,
+          0,
+          3,
+          0,
+          12,
+          12
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          6,
+          6
+        ],
+        [
+          0,
+          6,
+          2,
+          0,
+          2,
+          12,
+          12
+        ],
+        [
+          1,
+          6,
+          1,
+          1,
+          1,
+          12,
+          11
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          0,
+          14,
+          14
+        ]
+      ]
+    }
+  ]
+}
