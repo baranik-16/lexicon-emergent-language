@@ -17,8 +17,8 @@
 - [x] **Phase 9: Language Analysis and Interpretability** — Built symbol-to-attribute MI & precision/lift legends (Tier A & Tier B CUB-200-2011), demonstrated hierarchical prefix-tree compositionality (`Position 0` additive $R^2 = 0.857\text{–}0.900$; `M6` lifting out-of-sample additive token predictability to `54.22%` vs `6.25%` chance), verified homonym semantic locality, Zipf diagnostics, and cross-seed RSA/Hungarian alignment, and wrote `reports/language_analysis.md` + `results/analysis/` (`1fd0bcf`).
 - [x] **Phase 10: Demo Pack and FastAPI Service** — Exported standalone `13.40 MB` licence-safe demo pack to `/artifacts` (`8` featured runs across Tier A, Tier B CUB-200-2011, and Game 2 Gridworld + `6` `fp16` live PyTorch weight checkpoints, `0` raw photographs), built typed FastAPI service (`api/`) with all 16 endpoints, `scripts/dev.ps1`, and isolated demo-pack API test suite (`tests/test_phase10_api.py`) (`01e82b8`).
 - [x] **Phase 11: Frontend Design System and Dark Mode Wipe** — Scaffolded `/web` (`Vite + React 19 + TypeScript + Tailwind CSS v4`), native OKLCH warm-paper & obsidian-ink tokens with alpha-only borders, golden-angle 24-symbol hue/glyph wheel, circular `document.startViewTransition` Dark Mode Wipe + inline anti-FOUC script, all design primitives (`<Icon />` 1.75, `<SwapIcon />`, `DecodeText`, `MaskReveal`, `MaskedScroller`, `ProgressButton`, `HoldButton`, `RubberSlider`, `OriginPopover`, `PillGroup` handoff, `SymbolChip`, `MessageString`), and `/design` showcase route (`npm run lint` & `npm run build` green).
-- [ ] **Phase 12: Frontend Screens** *(next)*
-- [ ] **Phase 13: Motion Polish, UX Laws Audit, Accessibility, QA**
+- [x] **Phase 12: Frontend Screens** — Built all 9 interactive screens (`Overview`, `Language Lab`, `Conversation Replay`, `Method Arena`, `Population Lab`, `Playground`, `Reward Lens`, `Notebook`, `About / Method`) wired to FastAPI via TanStack Query (`web/src/lib/api.ts`), HiDPI Canvas Message-Meaning matrix with Stage-the-Focus, shared-layout expandable episodes & animated `7×7` Gridworld trajectories, live PyTorch `fp16` Playground inference, and responsive Fitts's-Law mobile bottom tab bar; verified `60/60` (`10 routes × 2 themes × 3 viewports`) with zero console errors or overflow.
+- [ ] **Phase 13: Motion Polish, UX Laws Audit, Accessibility, QA** *(next)*
 - [ ] **Phase 14: Screenshots, README, Report and Release (`v1.0.0`)**
 
 ## Latest Key Results
@@ -60,8 +60,11 @@
 - **Phase 11 (Frontend Design System & Dark Mode Wipe):**
   - Built complete OKLCH design system, circular View Transition dark-mode wipe, anti-FOUC `index.html` script, all required motion/UX primitives, and `/design` showcase route (`0` vulnerabilities, `npm run lint` & `npm run build` passing).
 
+- **Phase 12 (Frontend Screens):**
+  - Implemented all 9 screens + `/design` route against live FastAPI `/artifacts` endpoints; verified `eslint`, `tsc -b && vite build`, and automated Playwright QA (`10 routes × 2 themes × 3 viewports = 60/60 passed` with `0` console errors and `0px` horizontal overflow).
+
 ## Open Issues
 - None.
 
 ## Exact Next Step
-- Execute **Phase 12**: implement all 9 interactive screens (`Overview`, `Language Lab`, `Conversation Replay`, `Method Arena`, `Population Lab`, `Playground`, `Reward Lens`, `Notebook`, `About / Method`) wired to FastAPI via TanStack Query, Canvas/SVG matrices, swipe actions, shared-layout card expansion, and mobile bottom tab bar.
+- Execute **Phase 13**: deep motion polish, interactive flow QA (Dark Mode Wipe, Stage the Focus, shared-layout Replay expansion, Playground live inference, Notebook hold-to-clear, keyboard accessibility & contrast audit), and write `docs/ux_decisions.md`.

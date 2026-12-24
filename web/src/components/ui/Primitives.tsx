@@ -227,7 +227,7 @@ export function Card({ children, className = '', hero = false }: CardProps) {
         border: '1px solid var(--border-subtle)',
         boxShadow: 'var(--shadow-card)',
       }}
-      className={`rounded-2xl p-5 ${className}`}
+      className={`min-w-0 rounded-2xl p-5 ${className}`}
     >
       {children}
     </div>
