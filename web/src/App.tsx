@@ -150,7 +150,7 @@ export default function App() {
                       type="button"
                       aria-current={active ? 'page' : undefined}
                       onClick={() => setActiveSection(n.id)}
-                      className="inline-flex min-h-10 cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-xl px-2.5 py-1.5 text-xs font-medium transition-colors lg:text-sm"
+                      className="inline-flex min-h-10 cursor-pointer items-center gap-1 whitespace-nowrap rounded-xl px-2 py-1.5 text-xs font-medium transition-colors"
                       style={{
                         backgroundColor: active ? 'var(--accent-soft)' : 'transparent',
                         color: active ? 'var(--accent-primary)' : 'var(--text-secondary)',
