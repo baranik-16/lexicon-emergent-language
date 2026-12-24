@@ -1,0 +1,16 @@
+{
+  "generated_at_utc": "2026-12-24T13:58:12.978226+00:00",
+  "demo_pack_complete": true,
+  "contains_raw_dataset_photos": false,
+  "total_size_mb": 13.398,
+  "max_allowed_size_mb": 50.0,
+  "num_featured_runs": 8,
+  "live_weight_models_mb": {
+    "tierA_M6_iterated": 0.824,
+    "tierA_M2_gumbel": 1.376,
+    "tierA_M1_reinforce": 1.376,
+    "tierA_M5_population": 0.825,
+    "tierB_M6_iterated_cub": 2.304,
+    "tierB_M2_gumbel_cub": 2.304
+  }
+}

@@ -136,6 +136,7 @@ def train_population(
     ]
 
     reset_events: list[dict[str, Any]] = []
+    history: list[dict[str, Any]] = []
     reset_counter = 0
     last_allowed_reset = int(cfg.epochs * 0.78)
 
@@ -172,6 +173,7 @@ def train_population(
         tau = cfg.gumbel_tau_start + (cfg.gumbel_tau_end - cfg.gumbel_tau_start) * progress
 
         total_pair_steps = n * cfg.batches_per_agent_per_epoch
+        ep_acc, ep_len, ep_s_ent, ep_l_ent, ep_loss = 0.0, 0.0, 0.0, 0.0, 0.0
         for _ in range(total_pair_steps):
             i = int(rng.integers(0, n))
             j = int(rng.integers(0, n))
@@ -211,6 +213,8 @@ def train_population(
                     - cfg.speaker_entropy_coef * spk_out.entropy.mean()
                     - cfg.listener_entropy_coef * lst_dist.entropy().mean()
                 )
+                step_acc = float(rew["accuracy"].item())
+                step_lent = float(lst_dist.entropy().mean().item())
             else:
                 spk_out = spk.forward_gumbel(batch.target_inputs, tau=tau)
                 logits, _ = lst(batch.candidates, messages_onehot=spk_out.onehot)
@@ -223,6 +227,8 @@ def train_population(
                     - cfg.speaker_entropy_coef * spk_out.entropy.mean()
                     - cfg.listener_entropy_coef * lst_ent.mean()
                 )
+                step_acc = float((logits.argmax(dim=-1) == batch.target_pos).to(torch.float32).mean().item())
+                step_lent = float(lst_ent.mean().item())
 
             loss.backward()
             if cfg.grad_clip > 0:
@@ -230,6 +236,38 @@ def train_population(
                 torch.nn.utils.clip_grad_norm_(listeners[j].parameters(), cfg.grad_clip)
             spk_opts[i].step()
             lst_opts[j].step()
+
+            ep_acc += step_acc
+            ep_len += float(spk_out.effective_lengths.mean().item())
+            ep_s_ent += float(spk_out.entropy.mean().item())
+            ep_l_ent += step_lent
+            ep_loss += float(loss.item())
+
+        denom_p = float(max(total_pair_steps, 1))
+        val_ep = None
+        if epoch % 6 == 0 or epoch == cfg.epochs:
+            val_ep = round(
+                evaluate_referential_pair(env, speakers[0], listeners[0], "val", 8, cfg.batch_size, cfg.seed + epoch, device=dev)["accuracy"],
+                4,
+            )
+        history.append(
+            {
+                "step": epoch,
+                "train_acc": round(ep_acc / denom_p, 4),
+                "val_acc": val_ep,
+                "task_reward": round(ep_acc / denom_p, 4),
+                "length_penalty": round(-cfg.length_penalty * (ep_len / denom_p), 5),
+                "entropy_bonus": round(
+                    cfg.speaker_entropy_coef * (ep_s_ent / denom_p)
+                    + cfg.listener_entropy_coef * (ep_l_ent / denom_p),
+                    5,
+                ),
+                "speaker_entropy": round(ep_s_ent / denom_p, 4),
+                "listener_entropy": round(ep_l_ent / denom_p, 4),
+                "mean_length": round(ep_len / denom_p, 3),
+                "loss": round(ep_loss / denom_p, 4),
+            }
+        )
 
     # Evaluate intra-population cross-play on validation and locked held-out test sets
     val_cp = evaluate_crossplay_pairs(
@@ -303,6 +341,7 @@ def train_population(
         "intra_pop_crossplay": test_cp,
         "fingerprints": fingerprints,
         "reset_events": reset_events,
+        "history": history,
         "speakers": speakers,
         "listeners": listeners,
     }

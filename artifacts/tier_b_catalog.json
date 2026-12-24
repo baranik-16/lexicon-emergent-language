@@ -1,0 +1,4948 @@
+{
+  "selected_groups": [
+    "wing_pattern",
+    "bill_shape",
+    "breast_pattern",
+    "back_pattern",
+    "belly_pattern",
+    "throat_color",
+    "breast_color"
+  ],
+  "group_value_names": [
+    [
+      "solid",
+      "spotted",
+      "striped",
+      "multi-colored"
+    ],
+    [
+      "curved_(up_or_down)",
+      "dagger",
+      "hooked",
+      "needle",
+      "hooked_seabird",
+      "spatulate",
+      "all-purpose",
+      "cone",
+      "specialized"
+    ],
+    [
+      "solid",
+      "spotted",
+      "striped",
+      "multi-colored"
+    ],
+    [
+      "solid",
+      "spotted",
+      "striped",
+      "multi-colored"
+    ],
+    [
+      "solid",
+      "spotted",
+      "striped",
+      "multi-colored"
+    ],
+    [
+      "blue",
+      "brown",
+      "iridescent",
+      "purple",
+      "rufous",
+      "grey",
+      "yellow",
+      "olive",
+      "green",
+      "pink",
+      "orange",
+      "black",
+      "white",
+      "red",
+      "buff"
+    ],
+    [
+      "blue",
+      "brown",
+      "iridescent",
+      "purple",
+      "rufous",
+      "grey",
+      "yellow",
+      "olive",
+      "green",
+      "pink",
+      "orange",
+      "black",
+      "white",
+      "red",
+      "buff"
+    ]
+  ],
+  "species_cards": [
+    {
+      "item_id": 0,
+      "class_id": 0,
+      "species_name": "Black footed Albatross",
+      "factors": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "brown",
+        "breast_color": "brown"
+      },
+      "label": "Black footed Albatross"
+    },
+    {
+      "item_id": 1,
+      "class_id": 1,
+      "species_name": "Laysan Albatross",
+      "factors": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Laysan Albatross"
+    },
+    {
+      "item_id": 2,
+      "class_id": 2,
+      "species_name": "Sooty Albatross",
+      "factors": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        11,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "grey"
+      },
+      "label": "Sooty Albatross"
+    },
+    {
+      "item_id": 3,
+      "class_id": 3,
+      "species_name": "Groove billed Ani",
+      "factors": [
+        0,
+        8,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "specialized",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Groove billed Ani"
+    },
+    {
+      "item_id": 4,
+      "class_id": 4,
+      "species_name": "Crested Auklet",
+      "factors": [
+        0,
+        8,
+        0,
+        0,
+        0,
+        11,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "specialized",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "grey"
+      },
+      "label": "Crested Auklet"
+    },
+    {
+      "item_id": 5,
+      "class_id": 5,
+      "species_name": "Least Auklet",
+      "factors": [
+        2,
+        7,
+        2,
+        0,
+        2,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "striped",
+        "back_pattern": "solid",
+        "belly_pattern": "striped",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Least Auklet"
+    },
+    {
+      "item_id": 6,
+      "class_id": 6,
+      "species_name": "Parakeet Auklet",
+      "factors": [
+        0,
+        8,
+        0,
+        0,
+        0,
+        11,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "specialized",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "white"
+      },
+      "label": "Parakeet Auklet"
+    },
+    {
+      "item_id": 7,
+      "class_id": 7,
+      "species_name": "Rhinoceros Auklet",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        5,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "grey"
+      },
+      "label": "Rhinoceros Auklet"
+    },
+    {
+      "item_id": 8,
+      "class_id": 8,
+      "species_name": "Brewer Blackbird",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Brewer Blackbird"
+    },
+    {
+      "item_id": 9,
+      "class_id": 9,
+      "species_name": "Red winged Blackbird",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Red winged Blackbird"
+    },
+    {
+      "item_id": 10,
+      "class_id": 10,
+      "species_name": "Rusty Blackbird",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Rusty Blackbird"
+    },
+    {
+      "item_id": 11,
+      "class_id": 11,
+      "species_name": "Yellow headed Blackbird",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Yellow headed Blackbird"
+    },
+    {
+      "item_id": 12,
+      "class_id": 12,
+      "species_name": "Bobolink",
+      "factors": [
+        3,
+        7,
+        0,
+        3,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Bobolink"
+    },
+    {
+      "item_id": 13,
+      "class_id": 13,
+      "species_name": "Indigo Bunting",
+      "factors": [
+        3,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "blue",
+        "breast_color": "blue"
+      },
+      "label": "Indigo Bunting"
+    },
+    {
+      "item_id": 14,
+      "class_id": 14,
+      "species_name": "Lazuli Bunting",
+      "factors": [
+        3,
+        7,
+        0,
+        3,
+        0,
+        0,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "blue",
+        "breast_color": "buff"
+      },
+      "label": "Lazuli Bunting"
+    },
+    {
+      "item_id": 15,
+      "class_id": 15,
+      "species_name": "Painted Bunting",
+      "factors": [
+        3,
+        7,
+        0,
+        3,
+        0,
+        13,
+        13
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "red",
+        "breast_color": "red"
+      },
+      "label": "Painted Bunting"
+    },
+    {
+      "item_id": 16,
+      "class_id": 16,
+      "species_name": "Cardinal",
+      "factors": [
+        3,
+        7,
+        0,
+        3,
+        0,
+        11,
+        13
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "red"
+      },
+      "label": "Cardinal"
+    },
+    {
+      "item_id": 17,
+      "class_id": 17,
+      "species_name": "Spotted Catbird",
+      "factors": [
+        3,
+        7,
+        1,
+        2,
+        1,
+        11,
+        7
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "spotted",
+        "back_pattern": "striped",
+        "belly_pattern": "spotted",
+        "throat_color": "black",
+        "breast_color": "olive"
+      },
+      "label": "Spotted Catbird"
+    },
+    {
+      "item_id": 18,
+      "class_id": 18,
+      "species_name": "Gray Catbird",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        5,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "grey"
+      },
+      "label": "Gray Catbird"
+    },
+    {
+      "item_id": 19,
+      "class_id": 19,
+      "species_name": "Yellow breasted Chat",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        3,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "multi-colored",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Yellow breasted Chat"
+    },
+    {
+      "item_id": 20,
+      "class_id": 20,
+      "species_name": "Eastern Towhee",
+      "factors": [
+        3,
+        7,
+        3,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Eastern Towhee"
+    },
+    {
+      "item_id": 21,
+      "class_id": 21,
+      "species_name": "Chuck will Widow",
+      "factors": [
+        1,
+        7,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "cone",
+        "breast_pattern": "spotted",
+        "back_pattern": "spotted",
+        "belly_pattern": "spotted",
+        "throat_color": "brown",
+        "breast_color": "brown"
+      },
+      "label": "Chuck will Widow"
+    },
+    {
+      "item_id": 22,
+      "class_id": 22,
+      "species_name": "Brandt Cormorant",
+      "factors": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Brandt Cormorant"
+    },
+    {
+      "item_id": 23,
+      "class_id": 23,
+      "species_name": "Red faced Cormorant",
+      "factors": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Red faced Cormorant"
+    },
+    {
+      "item_id": 24,
+      "class_id": 24,
+      "species_name": "Pelagic Cormorant",
+      "factors": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Pelagic Cormorant"
+    },
+    {
+      "item_id": 25,
+      "class_id": 25,
+      "species_name": "Bronzed Cowbird",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Bronzed Cowbird"
+    },
+    {
+      "item_id": 26,
+      "class_id": 26,
+      "species_name": "Shiny Cowbird",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Shiny Cowbird"
+    },
+    {
+      "item_id": 27,
+      "class_id": 27,
+      "species_name": "Brown Creeper",
+      "factors": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "curved_(up_or_down)",
+        "breast_pattern": "solid",
+        "back_pattern": "spotted",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Brown Creeper"
+    },
+    {
+      "item_id": 28,
+      "class_id": 28,
+      "species_name": "American Crow",
+      "factors": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "American Crow"
+    },
+    {
+      "item_id": 29,
+      "class_id": 29,
+      "species_name": "Fish Crow",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Fish Crow"
+    },
+    {
+      "item_id": 30,
+      "class_id": 30,
+      "species_name": "Black billed Cuckoo",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Black billed Cuckoo"
+    },
+    {
+      "item_id": 31,
+      "class_id": 31,
+      "species_name": "Mangrove Cuckoo",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        12,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "buff"
+      },
+      "label": "Mangrove Cuckoo"
+    },
+    {
+      "item_id": 32,
+      "class_id": 32,
+      "species_name": "Yellow billed Cuckoo",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Yellow billed Cuckoo"
+    },
+    {
+      "item_id": 33,
+      "class_id": 33,
+      "species_name": "Gray crowned Rosy Finch",
+      "factors": [
+        2,
+        7,
+        0,
+        2,
+        2,
+        1,
+        1
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "striped",
+        "throat_color": "brown",
+        "breast_color": "brown"
+      },
+      "label": "Gray crowned Rosy Finch"
+    },
+    {
+      "item_id": 34,
+      "class_id": 34,
+      "species_name": "Purple Finch",
+      "factors": [
+        3,
+        7,
+        0,
+        2,
+        3,
+        13,
+        13
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "multi-colored",
+        "throat_color": "red",
+        "breast_color": "red"
+      },
+      "label": "Purple Finch"
+    },
+    {
+      "item_id": 35,
+      "class_id": 35,
+      "species_name": "Northern Flicker",
+      "factors": [
+        1,
+        6,
+        1,
+        1,
+        1,
+        5,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "spotted",
+        "back_pattern": "spotted",
+        "belly_pattern": "spotted",
+        "throat_color": "grey",
+        "breast_color": "black"
+      },
+      "label": "Northern Flicker"
+    },
+    {
+      "item_id": 36,
+      "class_id": 36,
+      "species_name": "Acadian Flycatcher",
+      "factors": [
+        2,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Acadian Flycatcher"
+    },
+    {
+      "item_id": 37,
+      "class_id": 37,
+      "species_name": "Great Crested Flycatcher",
+      "factors": [
+        2,
+        6,
+        0,
+        0,
+        0,
+        5,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "grey"
+      },
+      "label": "Great Crested Flycatcher"
+    },
+    {
+      "item_id": 38,
+      "class_id": 38,
+      "species_name": "Least Flycatcher",
+      "factors": [
+        2,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Least Flycatcher"
+    },
+    {
+      "item_id": 39,
+      "class_id": 39,
+      "species_name": "Olive sided Flycatcher",
+      "factors": [
+        3,
+        6,
+        3,
+        3,
+        3,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "multi-colored",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Olive sided Flycatcher"
+    },
+    {
+      "item_id": 40,
+      "class_id": 40,
+      "species_name": "Scissor tailed Flycatcher",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Scissor tailed Flycatcher"
+    },
+    {
+      "item_id": 41,
+      "class_id": 41,
+      "species_name": "Vermilion Flycatcher",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        13,
+        13
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "red",
+        "breast_color": "red"
+      },
+      "label": "Vermilion Flycatcher"
+    },
+    {
+      "item_id": 42,
+      "class_id": 42,
+      "species_name": "Yellow bellied Flycatcher",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Yellow bellied Flycatcher"
+    },
+    {
+      "item_id": 43,
+      "class_id": 43,
+      "species_name": "Frigatebird",
+      "factors": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        11,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "white"
+      },
+      "label": "Frigatebird"
+    },
+    {
+      "item_id": 44,
+      "class_id": 44,
+      "species_name": "Northern Fulmar",
+      "factors": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Northern Fulmar"
+    },
+    {
+      "item_id": 45,
+      "class_id": 45,
+      "species_name": "Gadwall",
+      "factors": [
+        0,
+        5,
+        1,
+        2,
+        0,
+        14,
+        1
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "spatulate",
+        "breast_pattern": "spotted",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "buff",
+        "breast_color": "brown"
+      },
+      "label": "Gadwall"
+    },
+    {
+      "item_id": 46,
+      "class_id": 46,
+      "species_name": "American Goldfinch",
+      "factors": [
+        3,
+        7,
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "American Goldfinch"
+    },
+    {
+      "item_id": 47,
+      "class_id": 47,
+      "species_name": "European Goldfinch",
+      "factors": [
+        3,
+        7,
+        3,
+        0,
+        3,
+        13,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "solid",
+        "belly_pattern": "multi-colored",
+        "throat_color": "red",
+        "breast_color": "buff"
+      },
+      "label": "European Goldfinch"
+    },
+    {
+      "item_id": 48,
+      "class_id": 48,
+      "species_name": "Boat tailed Grackle",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Boat tailed Grackle"
+    },
+    {
+      "item_id": 49,
+      "class_id": 49,
+      "species_name": "Eared Grebe",
+      "factors": [
+        3,
+        5,
+        0,
+        0,
+        0,
+        5,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "spatulate",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "grey"
+      },
+      "label": "Eared Grebe"
+    },
+    {
+      "item_id": 50,
+      "class_id": 50,
+      "species_name": "Horned Grebe",
+      "factors": [
+        2,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Horned Grebe"
+    },
+    {
+      "item_id": 51,
+      "class_id": 51,
+      "species_name": "Pied billed Grebe",
+      "factors": [
+        0,
+        5,
+        0,
+        0,
+        3,
+        14,
+        1
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "spatulate",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "multi-colored",
+        "throat_color": "buff",
+        "breast_color": "brown"
+      },
+      "label": "Pied billed Grebe"
+    },
+    {
+      "item_id": 52,
+      "class_id": 52,
+      "species_name": "Western Grebe",
+      "factors": [
+        2,
+        1,
+        0,
+        2,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Western Grebe"
+    },
+    {
+      "item_id": 53,
+      "class_id": 53,
+      "species_name": "Blue Grosbeak",
+      "factors": [
+        3,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "blue",
+        "breast_color": "blue"
+      },
+      "label": "Blue Grosbeak"
+    },
+    {
+      "item_id": 54,
+      "class_id": 54,
+      "species_name": "Evening Grosbeak",
+      "factors": [
+        3,
+        7,
+        0,
+        3,
+        0,
+        1,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "brown",
+        "breast_color": "yellow"
+      },
+      "label": "Evening Grosbeak"
+    },
+    {
+      "item_id": 55,
+      "class_id": 55,
+      "species_name": "Pine Grosbeak",
+      "factors": [
+        3,
+        7,
+        0,
+        3,
+        3,
+        13,
+        13
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "multi-colored",
+        "throat_color": "red",
+        "breast_color": "red"
+      },
+      "label": "Pine Grosbeak"
+    },
+    {
+      "item_id": 56,
+      "class_id": 56,
+      "species_name": "Rose breasted Grosbeak",
+      "factors": [
+        3,
+        7,
+        3,
+        0,
+        3,
+        11,
+        13
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "solid",
+        "belly_pattern": "multi-colored",
+        "throat_color": "black",
+        "breast_color": "red"
+      },
+      "label": "Rose breasted Grosbeak"
+    },
+    {
+      "item_id": 57,
+      "class_id": 57,
+      "species_name": "Pigeon Guillemot",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Pigeon Guillemot"
+    },
+    {
+      "item_id": 58,
+      "class_id": 58,
+      "species_name": "California Gull",
+      "factors": [
+        0,
+        4,
+        0,
+        3,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "California Gull"
+    },
+    {
+      "item_id": 59,
+      "class_id": 59,
+      "species_name": "Glaucous winged Gull",
+      "factors": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Glaucous winged Gull"
+    },
+    {
+      "item_id": 60,
+      "class_id": 60,
+      "species_name": "Heermann Gull",
+      "factors": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        12,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "grey"
+      },
+      "label": "Heermann Gull"
+    },
+    {
+      "item_id": 61,
+      "class_id": 61,
+      "species_name": "Herring Gull",
+      "factors": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Herring Gull"
+    },
+    {
+      "item_id": 62,
+      "class_id": 62,
+      "species_name": "Ivory Gull",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Ivory Gull"
+    },
+    {
+      "item_id": 63,
+      "class_id": 63,
+      "species_name": "Ring billed Gull",
+      "factors": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Ring billed Gull"
+    },
+    {
+      "item_id": 64,
+      "class_id": 64,
+      "species_name": "Slaty backed Gull",
+      "factors": [
+        3,
+        4,
+        0,
+        3,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Slaty backed Gull"
+    },
+    {
+      "item_id": 65,
+      "class_id": 65,
+      "species_name": "Western Gull",
+      "factors": [
+        3,
+        4,
+        0,
+        3,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Western Gull"
+    },
+    {
+      "item_id": 66,
+      "class_id": 66,
+      "species_name": "Anna Hummingbird",
+      "factors": [
+        0,
+        3,
+        0,
+        2,
+        2,
+        11,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "needle",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "striped",
+        "throat_color": "black",
+        "breast_color": "white"
+      },
+      "label": "Anna Hummingbird"
+    },
+    {
+      "item_id": 67,
+      "class_id": 67,
+      "species_name": "Ruby throated Hummingbird",
+      "factors": [
+        3,
+        3,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "needle",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Ruby throated Hummingbird"
+    },
+    {
+      "item_id": 68,
+      "class_id": 68,
+      "species_name": "Rufous Hummingbird",
+      "factors": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        1,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "needle",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "solid",
+        "belly_pattern": "multi-colored",
+        "throat_color": "brown",
+        "breast_color": "white"
+      },
+      "label": "Rufous Hummingbird"
+    },
+    {
+      "item_id": 69,
+      "class_id": 69,
+      "species_name": "Green Violetear",
+      "factors": [
+        3,
+        3,
+        2,
+        2,
+        2,
+        0,
+        8
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "needle",
+        "breast_pattern": "striped",
+        "back_pattern": "striped",
+        "belly_pattern": "striped",
+        "throat_color": "blue",
+        "breast_color": "green"
+      },
+      "label": "Green Violetear"
+    },
+    {
+      "item_id": 70,
+      "class_id": 70,
+      "species_name": "Long tailed Jaeger",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Long tailed Jaeger"
+    },
+    {
+      "item_id": 71,
+      "class_id": 71,
+      "species_name": "Pomarine Jaeger",
+      "factors": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "hooked_seabird",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Pomarine Jaeger"
+    },
+    {
+      "item_id": 72,
+      "class_id": 72,
+      "species_name": "Blue Jay",
+      "factors": [
+        3,
+        6,
+        3,
+        0,
+        0,
+        12,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "grey"
+      },
+      "label": "Blue Jay"
+    },
+    {
+      "item_id": 73,
+      "class_id": 73,
+      "species_name": "Florida Jay",
+      "factors": [
+        0,
+        6,
+        3,
+        3,
+        0,
+        5,
+        0
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "blue"
+      },
+      "label": "Florida Jay"
+    },
+    {
+      "item_id": 74,
+      "class_id": 74,
+      "species_name": "Green Jay",
+      "factors": [
+        0,
+        6,
+        3,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Green Jay"
+    },
+    {
+      "item_id": 75,
+      "class_id": 75,
+      "species_name": "Dark eyed Junco",
+      "factors": [
+        0,
+        7,
+        0,
+        0,
+        0,
+        5,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "grey"
+      },
+      "label": "Dark eyed Junco"
+    },
+    {
+      "item_id": 76,
+      "class_id": 76,
+      "species_name": "Tropical Kingbird",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        12,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "yellow"
+      },
+      "label": "Tropical Kingbird"
+    },
+    {
+      "item_id": 77,
+      "class_id": 77,
+      "species_name": "Gray Kingbird",
+      "factors": [
+        2,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Gray Kingbird"
+    },
+    {
+      "item_id": 78,
+      "class_id": 78,
+      "species_name": "Belted Kingfisher",
+      "factors": [
+        0,
+        1,
+        3,
+        0,
+        3,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "dagger",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "solid",
+        "belly_pattern": "multi-colored",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Belted Kingfisher"
+    },
+    {
+      "item_id": 79,
+      "class_id": 79,
+      "species_name": "Green Kingfisher",
+      "factors": [
+        1,
+        1,
+        0,
+        0,
+        3,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "multi-colored",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Green Kingfisher"
+    },
+    {
+      "item_id": 80,
+      "class_id": 80,
+      "species_name": "Pied Kingfisher",
+      "factors": [
+        1,
+        1,
+        3,
+        1,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "dagger",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "spotted",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Pied Kingfisher"
+    },
+    {
+      "item_id": 81,
+      "class_id": 81,
+      "species_name": "Ringed Kingfisher",
+      "factors": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Ringed Kingfisher"
+    },
+    {
+      "item_id": 82,
+      "class_id": 82,
+      "species_name": "White breasted Kingfisher",
+      "factors": [
+        3,
+        1,
+        0,
+        0,
+        3,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "multi-colored",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "White breasted Kingfisher"
+    },
+    {
+      "item_id": 83,
+      "class_id": 83,
+      "species_name": "Red legged Kittiwake",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Red legged Kittiwake"
+    },
+    {
+      "item_id": 84,
+      "class_id": 84,
+      "species_name": "Horned Lark",
+      "factors": [
+        2,
+        6,
+        3,
+        2,
+        0,
+        6,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "white"
+      },
+      "label": "Horned Lark"
+    },
+    {
+      "item_id": 85,
+      "class_id": 85,
+      "species_name": "Pacific Loon",
+      "factors": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "spotted",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Pacific Loon"
+    },
+    {
+      "item_id": 86,
+      "class_id": 86,
+      "species_name": "Mallard",
+      "factors": [
+        3,
+        5,
+        0,
+        3,
+        0,
+        8,
+        1
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "spatulate",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "green",
+        "breast_color": "brown"
+      },
+      "label": "Mallard"
+    },
+    {
+      "item_id": 87,
+      "class_id": 87,
+      "species_name": "Western Meadowlark",
+      "factors": [
+        2,
+        6,
+        3,
+        2,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Western Meadowlark"
+    },
+    {
+      "item_id": 88,
+      "class_id": 88,
+      "species_name": "Hooded Merganser",
+      "factors": [
+        3,
+        5,
+        3,
+        0,
+        0,
+        11,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "spatulate",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "white"
+      },
+      "label": "Hooded Merganser"
+    },
+    {
+      "item_id": 89,
+      "class_id": 89,
+      "species_name": "Red breasted Merganser",
+      "factors": [
+        3,
+        5,
+        2,
+        3,
+        1,
+        11,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "spatulate",
+        "breast_pattern": "striped",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "spotted",
+        "throat_color": "black",
+        "breast_color": "buff"
+      },
+      "label": "Red breasted Merganser"
+    },
+    {
+      "item_id": 90,
+      "class_id": 90,
+      "species_name": "Mockingbird",
+      "factors": [
+        2,
+        6,
+        0,
+        0,
+        0,
+        5,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "grey"
+      },
+      "label": "Mockingbird"
+    },
+    {
+      "item_id": 91,
+      "class_id": 91,
+      "species_name": "Nighthawk",
+      "factors": [
+        1,
+        7,
+        2,
+        1,
+        2,
+        12,
+        1
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "cone",
+        "breast_pattern": "striped",
+        "back_pattern": "spotted",
+        "belly_pattern": "striped",
+        "throat_color": "white",
+        "breast_color": "brown"
+      },
+      "label": "Nighthawk"
+    },
+    {
+      "item_id": 92,
+      "class_id": 92,
+      "species_name": "Clark Nutcracker",
+      "factors": [
+        3,
+        1,
+        0,
+        0,
+        0,
+        5,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "grey"
+      },
+      "label": "Clark Nutcracker"
+    },
+    {
+      "item_id": 93,
+      "class_id": 93,
+      "species_name": "White breasted Nuthatch",
+      "factors": [
+        3,
+        6,
+        0,
+        3,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "White breasted Nuthatch"
+    },
+    {
+      "item_id": 94,
+      "class_id": 94,
+      "species_name": "Baltimore Oriole",
+      "factors": [
+        3,
+        6,
+        0,
+        3,
+        0,
+        11,
+        10
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "orange"
+      },
+      "label": "Baltimore Oriole"
+    },
+    {
+      "item_id": 95,
+      "class_id": 95,
+      "species_name": "Hooded Oriole",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        11,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "yellow"
+      },
+      "label": "Hooded Oriole"
+    },
+    {
+      "item_id": 96,
+      "class_id": 96,
+      "species_name": "Orchard Oriole",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Orchard Oriole"
+    },
+    {
+      "item_id": 97,
+      "class_id": 97,
+      "species_name": "Scott Oriole",
+      "factors": [
+        3,
+        6,
+        3,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Scott Oriole"
+    },
+    {
+      "item_id": 98,
+      "class_id": 98,
+      "species_name": "Ovenbird",
+      "factors": [
+        0,
+        6,
+        2,
+        0,
+        2,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "striped",
+        "back_pattern": "solid",
+        "belly_pattern": "striped",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Ovenbird"
+    },
+    {
+      "item_id": 99,
+      "class_id": 99,
+      "species_name": "Brown Pelican",
+      "factors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "curved_(up_or_down)",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Brown Pelican"
+    },
+    {
+      "item_id": 100,
+      "class_id": 100,
+      "species_name": "White Pelican",
+      "factors": [
+        0,
+        8,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "specialized",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "White Pelican"
+    },
+    {
+      "item_id": 101,
+      "class_id": 101,
+      "species_name": "Western Wood Pewee",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        5,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "grey"
+      },
+      "label": "Western Wood Pewee"
+    },
+    {
+      "item_id": 102,
+      "class_id": 102,
+      "species_name": "Sayornis",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        14,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "buff",
+        "breast_color": "buff"
+      },
+      "label": "Sayornis"
+    },
+    {
+      "item_id": 103,
+      "class_id": 103,
+      "species_name": "American Pipit",
+      "factors": [
+        2,
+        6,
+        2,
+        2,
+        2,
+        14,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "striped",
+        "back_pattern": "striped",
+        "belly_pattern": "striped",
+        "throat_color": "buff",
+        "breast_color": "buff"
+      },
+      "label": "American Pipit"
+    },
+    {
+      "item_id": 104,
+      "class_id": 104,
+      "species_name": "Whip poor Will",
+      "factors": [
+        1,
+        7,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "cone",
+        "breast_pattern": "spotted",
+        "back_pattern": "spotted",
+        "belly_pattern": "spotted",
+        "throat_color": "brown",
+        "breast_color": "brown"
+      },
+      "label": "Whip poor Will"
+    },
+    {
+      "item_id": 105,
+      "class_id": 105,
+      "species_name": "Horned Puffin",
+      "factors": [
+        0,
+        8,
+        0,
+        0,
+        0,
+        11,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "specialized",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "white"
+      },
+      "label": "Horned Puffin"
+    },
+    {
+      "item_id": 106,
+      "class_id": 106,
+      "species_name": "Common Raven",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Common Raven"
+    },
+    {
+      "item_id": 107,
+      "class_id": 107,
+      "species_name": "White necked Raven",
+      "factors": [
+        0,
+        8,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "specialized",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "White necked Raven"
+    },
+    {
+      "item_id": 108,
+      "class_id": 108,
+      "species_name": "American Redstart",
+      "factors": [
+        3,
+        6,
+        3,
+        0,
+        3,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "solid",
+        "belly_pattern": "multi-colored",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "American Redstart"
+    },
+    {
+      "item_id": 109,
+      "class_id": 109,
+      "species_name": "Geococcyx",
+      "factors": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        14,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "dagger",
+        "breast_pattern": "striped",
+        "back_pattern": "spotted",
+        "belly_pattern": "solid",
+        "throat_color": "buff",
+        "breast_color": "buff"
+      },
+      "label": "Geococcyx"
+    },
+    {
+      "item_id": 110,
+      "class_id": 110,
+      "species_name": "Loggerhead Shrike",
+      "factors": [
+        3,
+        7,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Loggerhead Shrike"
+    },
+    {
+      "item_id": 111,
+      "class_id": 111,
+      "species_name": "Great Grey Shrike",
+      "factors": [
+        3,
+        7,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Great Grey Shrike"
+    },
+    {
+      "item_id": 112,
+      "class_id": 112,
+      "species_name": "Baird Sparrow",
+      "factors": [
+        2,
+        7,
+        2,
+        2,
+        0,
+        12,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "striped",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "buff"
+      },
+      "label": "Baird Sparrow"
+    },
+    {
+      "item_id": 113,
+      "class_id": 113,
+      "species_name": "Black throated Sparrow",
+      "factors": [
+        0,
+        7,
+        3,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "cone",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Black throated Sparrow"
+    },
+    {
+      "item_id": 114,
+      "class_id": 114,
+      "species_name": "Brewer Sparrow",
+      "factors": [
+        2,
+        7,
+        0,
+        2,
+        0,
+        5,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "grey"
+      },
+      "label": "Brewer Sparrow"
+    },
+    {
+      "item_id": 115,
+      "class_id": 115,
+      "species_name": "Chipping Sparrow",
+      "factors": [
+        2,
+        7,
+        0,
+        2,
+        0,
+        5,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "white"
+      },
+      "label": "Chipping Sparrow"
+    },
+    {
+      "item_id": 116,
+      "class_id": 116,
+      "species_name": "Clay colored Sparrow",
+      "factors": [
+        2,
+        7,
+        0,
+        2,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Clay colored Sparrow"
+    },
+    {
+      "item_id": 117,
+      "class_id": 117,
+      "species_name": "House Sparrow",
+      "factors": [
+        2,
+        7,
+        0,
+        2,
+        0,
+        11,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "grey"
+      },
+      "label": "House Sparrow"
+    },
+    {
+      "item_id": 118,
+      "class_id": 118,
+      "species_name": "Field Sparrow",
+      "factors": [
+        2,
+        7,
+        0,
+        2,
+        0,
+        14,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "buff",
+        "breast_color": "buff"
+      },
+      "label": "Field Sparrow"
+    },
+    {
+      "item_id": 119,
+      "class_id": 119,
+      "species_name": "Fox Sparrow",
+      "factors": [
+        2,
+        7,
+        2,
+        2,
+        2,
+        1,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "striped",
+        "back_pattern": "striped",
+        "belly_pattern": "striped",
+        "throat_color": "brown",
+        "breast_color": "white"
+      },
+      "label": "Fox Sparrow"
+    },
+    {
+      "item_id": 120,
+      "class_id": 120,
+      "species_name": "Grasshopper Sparrow",
+      "factors": [
+        2,
+        7,
+        0,
+        2,
+        0,
+        14,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "buff",
+        "breast_color": "buff"
+      },
+      "label": "Grasshopper Sparrow"
+    },
+    {
+      "item_id": 121,
+      "class_id": 121,
+      "species_name": "Harris Sparrow",
+      "factors": [
+        2,
+        7,
+        3,
+        2,
+        0,
+        11,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "white"
+      },
+      "label": "Harris Sparrow"
+    },
+    {
+      "item_id": 122,
+      "class_id": 122,
+      "species_name": "Henslow Sparrow",
+      "factors": [
+        2,
+        7,
+        2,
+        2,
+        0,
+        14,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "striped",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "buff",
+        "breast_color": "black"
+      },
+      "label": "Henslow Sparrow"
+    },
+    {
+      "item_id": 123,
+      "class_id": 123,
+      "species_name": "Le Conte Sparrow",
+      "factors": [
+        2,
+        7,
+        0,
+        2,
+        0,
+        14,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "buff",
+        "breast_color": "buff"
+      },
+      "label": "Le Conte Sparrow"
+    },
+    {
+      "item_id": 124,
+      "class_id": 124,
+      "species_name": "Lincoln Sparrow",
+      "factors": [
+        2,
+        7,
+        2,
+        2,
+        2,
+        11,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "striped",
+        "back_pattern": "striped",
+        "belly_pattern": "striped",
+        "throat_color": "black",
+        "breast_color": "buff"
+      },
+      "label": "Lincoln Sparrow"
+    },
+    {
+      "item_id": 125,
+      "class_id": 125,
+      "species_name": "Nelson Sharp tailed Sparrow",
+      "factors": [
+        2,
+        7,
+        2,
+        2,
+        0,
+        14,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "striped",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "buff",
+        "breast_color": "buff"
+      },
+      "label": "Nelson Sharp tailed Sparrow"
+    },
+    {
+      "item_id": 126,
+      "class_id": 126,
+      "species_name": "Savannah Sparrow",
+      "factors": [
+        2,
+        7,
+        2,
+        2,
+        2,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "striped",
+        "back_pattern": "striped",
+        "belly_pattern": "striped",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Savannah Sparrow"
+    },
+    {
+      "item_id": 127,
+      "class_id": 127,
+      "species_name": "Seaside Sparrow",
+      "factors": [
+        2,
+        6,
+        2,
+        2,
+        2,
+        5,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "striped",
+        "back_pattern": "striped",
+        "belly_pattern": "striped",
+        "throat_color": "grey",
+        "breast_color": "grey"
+      },
+      "label": "Seaside Sparrow"
+    },
+    {
+      "item_id": 128,
+      "class_id": 128,
+      "species_name": "Song Sparrow",
+      "factors": [
+        2,
+        7,
+        2,
+        2,
+        2,
+        12,
+        1
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "striped",
+        "back_pattern": "striped",
+        "belly_pattern": "striped",
+        "throat_color": "white",
+        "breast_color": "brown"
+      },
+      "label": "Song Sparrow"
+    },
+    {
+      "item_id": 129,
+      "class_id": 129,
+      "species_name": "Tree Sparrow",
+      "factors": [
+        2,
+        7,
+        0,
+        2,
+        0,
+        5,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "white"
+      },
+      "label": "Tree Sparrow"
+    },
+    {
+      "item_id": 130,
+      "class_id": 130,
+      "species_name": "Vesper Sparrow",
+      "factors": [
+        2,
+        7,
+        2,
+        2,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "striped",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Vesper Sparrow"
+    },
+    {
+      "item_id": 131,
+      "class_id": 131,
+      "species_name": "White crowned Sparrow",
+      "factors": [
+        2,
+        7,
+        0,
+        2,
+        0,
+        5,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "grey"
+      },
+      "label": "White crowned Sparrow"
+    },
+    {
+      "item_id": 132,
+      "class_id": 132,
+      "species_name": "White throated Sparrow",
+      "factors": [
+        2,
+        7,
+        0,
+        2,
+        0,
+        12,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "grey"
+      },
+      "label": "White throated Sparrow"
+    },
+    {
+      "item_id": 133,
+      "class_id": 133,
+      "species_name": "Cape Glossy Starling",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        11,
+        0
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "blue"
+      },
+      "label": "Cape Glossy Starling"
+    },
+    {
+      "item_id": 134,
+      "class_id": 134,
+      "species_name": "Bank Swallow",
+      "factors": [
+        0,
+        7,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Bank Swallow"
+    },
+    {
+      "item_id": 135,
+      "class_id": 135,
+      "species_name": "Barn Swallow",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        10,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "orange",
+        "breast_color": "buff"
+      },
+      "label": "Barn Swallow"
+    },
+    {
+      "item_id": 136,
+      "class_id": 136,
+      "species_name": "Cliff Swallow",
+      "factors": [
+        0,
+        7,
+        0,
+        0,
+        0,
+        1,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "brown",
+        "breast_color": "buff"
+      },
+      "label": "Cliff Swallow"
+    },
+    {
+      "item_id": 137,
+      "class_id": 137,
+      "species_name": "Tree Swallow",
+      "factors": [
+        3,
+        7,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Tree Swallow"
+    },
+    {
+      "item_id": 138,
+      "class_id": 138,
+      "species_name": "Scarlet Tanager",
+      "factors": [
+        0,
+        7,
+        0,
+        0,
+        0,
+        13,
+        13
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "red",
+        "breast_color": "red"
+      },
+      "label": "Scarlet Tanager"
+    },
+    {
+      "item_id": 139,
+      "class_id": 139,
+      "species_name": "Summer Tanager",
+      "factors": [
+        0,
+        7,
+        0,
+        0,
+        0,
+        13,
+        13
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "red",
+        "breast_color": "red"
+      },
+      "label": "Summer Tanager"
+    },
+    {
+      "item_id": 140,
+      "class_id": 140,
+      "species_name": "Artic Tern",
+      "factors": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Artic Tern"
+    },
+    {
+      "item_id": 141,
+      "class_id": 141,
+      "species_name": "Black Tern",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        11,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "black"
+      },
+      "label": "Black Tern"
+    },
+    {
+      "item_id": 142,
+      "class_id": 142,
+      "species_name": "Caspian Tern",
+      "factors": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Caspian Tern"
+    },
+    {
+      "item_id": 143,
+      "class_id": 143,
+      "species_name": "Common Tern",
+      "factors": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Common Tern"
+    },
+    {
+      "item_id": 144,
+      "class_id": 144,
+      "species_name": "Elegant Tern",
+      "factors": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Elegant Tern"
+    },
+    {
+      "item_id": 145,
+      "class_id": 145,
+      "species_name": "Forsters Tern",
+      "factors": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Forsters Tern"
+    },
+    {
+      "item_id": 146,
+      "class_id": 146,
+      "species_name": "Least Tern",
+      "factors": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Least Tern"
+    },
+    {
+      "item_id": 147,
+      "class_id": 147,
+      "species_name": "Green tailed Towhee",
+      "factors": [
+        3,
+        7,
+        0,
+        0,
+        0,
+        5,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "grey"
+      },
+      "label": "Green tailed Towhee"
+    },
+    {
+      "item_id": 148,
+      "class_id": 148,
+      "species_name": "Brown Thrasher",
+      "factors": [
+        3,
+        6,
+        1,
+        0,
+        1,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "spotted",
+        "back_pattern": "solid",
+        "belly_pattern": "spotted",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Brown Thrasher"
+    },
+    {
+      "item_id": 149,
+      "class_id": 149,
+      "species_name": "Sage Thrasher",
+      "factors": [
+        2,
+        6,
+        1,
+        0,
+        1,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "spotted",
+        "back_pattern": "solid",
+        "belly_pattern": "spotted",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Sage Thrasher"
+    },
+    {
+      "item_id": 150,
+      "class_id": 150,
+      "species_name": "Black capped Vireo",
+      "factors": [
+        3,
+        6,
+        0,
+        3,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Black capped Vireo"
+    },
+    {
+      "item_id": 151,
+      "class_id": 151,
+      "species_name": "Blue headed Vireo",
+      "factors": [
+        2,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Blue headed Vireo"
+    },
+    {
+      "item_id": 152,
+      "class_id": 152,
+      "species_name": "Philadelphia Vireo",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Philadelphia Vireo"
+    },
+    {
+      "item_id": 153,
+      "class_id": 153,
+      "species_name": "Red eyed Vireo",
+      "factors": [
+        3,
+        6,
+        0,
+        3,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Red eyed Vireo"
+    },
+    {
+      "item_id": 154,
+      "class_id": 154,
+      "species_name": "Warbling Vireo",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Warbling Vireo"
+    },
+    {
+      "item_id": 155,
+      "class_id": 155,
+      "species_name": "White eyed Vireo",
+      "factors": [
+        3,
+        6,
+        0,
+        3,
+        0,
+        5,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "white"
+      },
+      "label": "White eyed Vireo"
+    },
+    {
+      "item_id": 156,
+      "class_id": 156,
+      "species_name": "Yellow throated Vireo",
+      "factors": [
+        3,
+        6,
+        0,
+        3,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Yellow throated Vireo"
+    },
+    {
+      "item_id": 157,
+      "class_id": 157,
+      "species_name": "Bay breasted Warbler",
+      "factors": [
+        2,
+        6,
+        3,
+        2,
+        0,
+        1,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "brown",
+        "breast_color": "white"
+      },
+      "label": "Bay breasted Warbler"
+    },
+    {
+      "item_id": 158,
+      "class_id": 158,
+      "species_name": "Black and white Warbler",
+      "factors": [
+        2,
+        6,
+        2,
+        2,
+        2,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "striped",
+        "back_pattern": "striped",
+        "belly_pattern": "striped",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Black and white Warbler"
+    },
+    {
+      "item_id": 159,
+      "class_id": 159,
+      "species_name": "Black throated Blue Warbler",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        11,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "white"
+      },
+      "label": "Black throated Blue Warbler"
+    },
+    {
+      "item_id": 160,
+      "class_id": 160,
+      "species_name": "Blue winged Warbler",
+      "factors": [
+        3,
+        6,
+        0,
+        3,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Blue winged Warbler"
+    },
+    {
+      "item_id": 161,
+      "class_id": 161,
+      "species_name": "Canada Warbler",
+      "factors": [
+        0,
+        6,
+        3,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Canada Warbler"
+    },
+    {
+      "item_id": 162,
+      "class_id": 162,
+      "species_name": "Cape May Warbler",
+      "factors": [
+        2,
+        6,
+        2,
+        2,
+        2,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "striped",
+        "back_pattern": "striped",
+        "belly_pattern": "striped",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Cape May Warbler"
+    },
+    {
+      "item_id": 163,
+      "class_id": 163,
+      "species_name": "Cerulean Warbler",
+      "factors": [
+        3,
+        6,
+        3,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Cerulean Warbler"
+    },
+    {
+      "item_id": 164,
+      "class_id": 164,
+      "species_name": "Chestnut sided Warbler",
+      "factors": [
+        2,
+        6,
+        0,
+        3,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Chestnut sided Warbler"
+    },
+    {
+      "item_id": 165,
+      "class_id": 165,
+      "species_name": "Golden winged Warbler",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        11,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "grey"
+      },
+      "label": "Golden winged Warbler"
+    },
+    {
+      "item_id": 166,
+      "class_id": 166,
+      "species_name": "Hooded Warbler",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        11,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "yellow"
+      },
+      "label": "Hooded Warbler"
+    },
+    {
+      "item_id": 167,
+      "class_id": 167,
+      "species_name": "Kentucky Warbler",
+      "factors": [
+        2,
+        6,
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Kentucky Warbler"
+    },
+    {
+      "item_id": 168,
+      "class_id": 168,
+      "species_name": "Magnolia Warbler",
+      "factors": [
+        3,
+        6,
+        2,
+        3,
+        2,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "striped",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "striped",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Magnolia Warbler"
+    },
+    {
+      "item_id": 169,
+      "class_id": 169,
+      "species_name": "Mourning Warbler",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        5,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "grey",
+        "breast_color": "yellow"
+      },
+      "label": "Mourning Warbler"
+    },
+    {
+      "item_id": 170,
+      "class_id": 170,
+      "species_name": "Myrtle Warbler",
+      "factors": [
+        2,
+        6,
+        3,
+        2,
+        2,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "multi-colored",
+        "back_pattern": "striped",
+        "belly_pattern": "striped",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Myrtle Warbler"
+    },
+    {
+      "item_id": 171,
+      "class_id": 171,
+      "species_name": "Nashville Warbler",
+      "factors": [
+        3,
+        6,
+        0,
+        3,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Nashville Warbler"
+    },
+    {
+      "item_id": 172,
+      "class_id": 172,
+      "species_name": "Orange crowned Warbler",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Orange crowned Warbler"
+    },
+    {
+      "item_id": 173,
+      "class_id": 173,
+      "species_name": "Palm Warbler",
+      "factors": [
+        2,
+        6,
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Palm Warbler"
+    },
+    {
+      "item_id": 174,
+      "class_id": 174,
+      "species_name": "Pine Warbler",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Pine Warbler"
+    },
+    {
+      "item_id": 175,
+      "class_id": 175,
+      "species_name": "Prairie Warbler",
+      "factors": [
+        3,
+        6,
+        0,
+        3,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Prairie Warbler"
+    },
+    {
+      "item_id": 176,
+      "class_id": 176,
+      "species_name": "Prothonotary Warbler",
+      "factors": [
+        3,
+        6,
+        0,
+        3,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Prothonotary Warbler"
+    },
+    {
+      "item_id": 177,
+      "class_id": 177,
+      "species_name": "Swainson Warbler",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Swainson Warbler"
+    },
+    {
+      "item_id": 178,
+      "class_id": 178,
+      "species_name": "Tennessee Warbler",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Tennessee Warbler"
+    },
+    {
+      "item_id": 179,
+      "class_id": 179,
+      "species_name": "Wilson Warbler",
+      "factors": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Wilson Warbler"
+    },
+    {
+      "item_id": 180,
+      "class_id": 180,
+      "species_name": "Worm eating Warbler",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Worm eating Warbler"
+    },
+    {
+      "item_id": 181,
+      "class_id": 181,
+      "species_name": "Yellow Warbler",
+      "factors": [
+        2,
+        6,
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Yellow Warbler"
+    },
+    {
+      "item_id": 182,
+      "class_id": 182,
+      "species_name": "Northern Waterthrush",
+      "factors": [
+        0,
+        6,
+        2,
+        0,
+        2,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "striped",
+        "back_pattern": "solid",
+        "belly_pattern": "striped",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Northern Waterthrush"
+    },
+    {
+      "item_id": 183,
+      "class_id": 183,
+      "species_name": "Louisiana Waterthrush",
+      "factors": [
+        0,
+        6,
+        2,
+        0,
+        2,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "striped",
+        "back_pattern": "solid",
+        "belly_pattern": "striped",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Louisiana Waterthrush"
+    },
+    {
+      "item_id": 184,
+      "class_id": 184,
+      "species_name": "Bohemian Waxwing",
+      "factors": [
+        3,
+        7,
+        0,
+        0,
+        0,
+        11,
+        5
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "black",
+        "breast_color": "grey"
+      },
+      "label": "Bohemian Waxwing"
+    },
+    {
+      "item_id": 185,
+      "class_id": 185,
+      "species_name": "Cedar Waxwing",
+      "factors": [
+        3,
+        7,
+        0,
+        0,
+        0,
+        14,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "cone",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "buff",
+        "breast_color": "buff"
+      },
+      "label": "Cedar Waxwing"
+    },
+    {
+      "item_id": 186,
+      "class_id": 186,
+      "species_name": "American Three toed Woodpecker",
+      "factors": [
+        1,
+        1,
+        0,
+        2,
+        2,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "striped",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "American Three toed Woodpecker"
+    },
+    {
+      "item_id": 187,
+      "class_id": 187,
+      "species_name": "Pileated Woodpecker",
+      "factors": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        12,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "black"
+      },
+      "label": "Pileated Woodpecker"
+    },
+    {
+      "item_id": 188,
+      "class_id": 188,
+      "species_name": "Red bellied Woodpecker",
+      "factors": [
+        2,
+        1,
+        0,
+        2,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "striped",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Red bellied Woodpecker"
+    },
+    {
+      "item_id": 189,
+      "class_id": 189,
+      "species_name": "Red cockaded Woodpecker",
+      "factors": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "dagger",
+        "breast_pattern": "spotted",
+        "back_pattern": "spotted",
+        "belly_pattern": "spotted",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Red cockaded Woodpecker"
+    },
+    {
+      "item_id": 190,
+      "class_id": 190,
+      "species_name": "Red headed Woodpecker",
+      "factors": [
+        3,
+        1,
+        0,
+        0,
+        0,
+        13,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "multi-colored",
+        "bill_shape": "dagger",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "red",
+        "breast_color": "white"
+      },
+      "label": "Red headed Woodpecker"
+    },
+    {
+      "item_id": 191,
+      "class_id": 191,
+      "species_name": "Downy Woodpecker",
+      "factors": [
+        1,
+        6,
+        0,
+        3,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "multi-colored",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Downy Woodpecker"
+    },
+    {
+      "item_id": 192,
+      "class_id": 192,
+      "species_name": "Bewick Wren",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Bewick Wren"
+    },
+    {
+      "item_id": 193,
+      "class_id": 193,
+      "species_name": "Cactus Wren",
+      "factors": [
+        1,
+        6,
+        1,
+        1,
+        1,
+        12,
+        11
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "spotted",
+        "back_pattern": "spotted",
+        "belly_pattern": "spotted",
+        "throat_color": "white",
+        "breast_color": "black"
+      },
+      "label": "Cactus Wren"
+    },
+    {
+      "item_id": 194,
+      "class_id": 194,
+      "species_name": "Carolina Wren",
+      "factors": [
+        2,
+        6,
+        0,
+        0,
+        0,
+        12,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "buff"
+      },
+      "label": "Carolina Wren"
+    },
+    {
+      "item_id": 195,
+      "class_id": 195,
+      "species_name": "House Wren",
+      "factors": [
+        2,
+        6,
+        0,
+        0,
+        0,
+        14,
+        14
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "buff",
+        "breast_color": "buff"
+      },
+      "label": "House Wren"
+    },
+    {
+      "item_id": 196,
+      "class_id": 196,
+      "species_name": "Marsh Wren",
+      "factors": [
+        2,
+        6,
+        0,
+        0,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "striped",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Marsh Wren"
+    },
+    {
+      "item_id": 197,
+      "class_id": 197,
+      "species_name": "Rock Wren",
+      "factors": [
+        1,
+        6,
+        0,
+        1,
+        0,
+        12,
+        12
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "spotted",
+        "belly_pattern": "solid",
+        "throat_color": "white",
+        "breast_color": "white"
+      },
+      "label": "Rock Wren"
+    },
+    {
+      "item_id": 198,
+      "class_id": 198,
+      "species_name": "Winter Wren",
+      "factors": [
+        1,
+        6,
+        0,
+        0,
+        0,
+        14,
+        1
+      ],
+      "attributes": {
+        "wing_pattern": "spotted",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "buff",
+        "breast_color": "brown"
+      },
+      "label": "Winter Wren"
+    },
+    {
+      "item_id": 199,
+      "class_id": 199,
+      "species_name": "Common Yellowthroat",
+      "factors": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "attributes": {
+        "wing_pattern": "solid",
+        "bill_shape": "all-purpose",
+        "breast_pattern": "solid",
+        "back_pattern": "solid",
+        "belly_pattern": "solid",
+        "throat_color": "yellow",
+        "breast_color": "yellow"
+      },
+      "label": "Common Yellowthroat"
+    }
+  ],
+  "test_classes": [
+    0,
+    4,
+    13,
+    20,
+    23,
+    24,
+    26,
+    27,
+    36,
+    40,
+    42,
+    49,
+    53,
+    66,
+    79,
+    92,
+    95,
+    97,
+    103,
+    113,
+    115,
+    149,
+    151,
+    162,
+    168,
+    170,
+    178,
+    185,
+    191,
+    197
+  ],
+  "val_classes": [
+    6,
+    32,
+    37,
+    39,
+    45,
+    52,
+    56,
+    64,
+    65,
+    69,
+    75,
+    88,
+    91,
+    100,
+    106,
+    107,
+    108,
+    118,
+    120,
+    127,
+    129,
+    132,
+    135,
+    139,
+    156,
+    164,
+    167,
+    183,
+    193,
+    195
+  ]
+}

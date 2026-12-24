@@ -1,0 +1,215 @@
+{
+  "headline": "Do agents invent a language?",
+  "subheadline": "Empirical multi-agent reinforcement learning across symbolic worlds, real CUB-200-2011 bird photographs, and spatial navigation.",
+  "stats": {
+    "num_games": 2,
+    "num_methods": 6,
+    "num_sanity_baselines": 4,
+    "primary_seeds_tier_a": 10,
+    "primary_seeds_tier_b": 5,
+    "optuna_trials_run": 120,
+    "total_trained_runs": 311,
+    "best_tier_a_heldout_acc": 0.9928,
+    "winner_tier_a_heldout_acc": 0.9835,
+    "best_tier_a_topsim": 0.2907,
+    "best_tier_a_bosdis": 0.3079,
+    "best_community_crossplay": 0.9865,
+    "best_tier_b_unseen_species_acc": 0.6918,
+    "tier_b_continuous_upper_bound": 0.7544,
+    "best_game2_success": 1.0,
+    "best_game2_topsim": 0.6032
+  },
+  "headline_finding": {
+    "verdict": "Agents reliably invent high-accuracy protocols, but compositional structure requires cultural or architectural pressure.",
+    "winner_method": "M6_IteratedLearning",
+    "bullets": [
+      "Standard two-agent RL (97.3% acc) and Gumbel-Softmax (99.3% acc) solve unseen combinations via partially entangled prefix-tree codes (TopSim 0.18\u20130.21, cross-play 12.2% private dialects).",
+      "Cultural transmission through an Iterated Learning bottleneck (M6) filters out holistic exceptions \u2014 boosting TopSim to 0.2907 and BosDis 3x to 0.3079 on Tier A, and lifting zero-shot accuracy on 30 unseen CUB-200-2011 bird species from 62.9% to 69.2% (91.7% of the continuous ResNet-50 ceiling).",
+      "Community population training with periodic partner resets (M5) solves the private-dialect problem, aligning strangers to 98.65% cross-play comprehension.",
+      "In Guide-and-Navigate MARL (Game 2), MAPPO and TarMAC discrete attention achieve 98.9%\u2013100% goal navigation (dropping to 14%\u201326% when messages are shuffled) with TopSim up to 0.6032."
+    ]
+  },
+  "default_featured_run_id": "tierA_M6_iterated",
+  "symbol_palette": [
+    {
+      "symbol_id": 0,
+      "glyph": "\u2298",
+      "name": "EOS",
+      "is_eos": true,
+      "oklch_hue": 250.0,
+      "oklch_light": "oklch(0.56 0.03 250)",
+      "oklch_dark": "oklch(0.68 0.03 250)"
+    },
+    {
+      "symbol_id": 1,
+      "glyph": "\u25c6",
+      "name": "sym_1",
+      "is_eos": false,
+      "oklch_hue": 155.51,
+      "oklch_light": "oklch(0.54 0.165 155.51)",
+      "oklch_dark": "oklch(0.76 0.155 155.51)"
+    },
+    {
+      "symbol_id": 2,
+      "glyph": "\u25cf",
+      "name": "sym_2",
+      "is_eos": false,
+      "oklch_hue": 293.02,
+      "oklch_light": "oklch(0.54 0.165 293.02)",
+      "oklch_dark": "oklch(0.76 0.155 293.02)"
+    },
+    {
+      "symbol_id": 3,
+      "glyph": "\u25b2",
+      "name": "sym_3",
+      "is_eos": false,
+      "oklch_hue": 70.52,
+      "oklch_light": "oklch(0.54 0.165 70.52)",
+      "oklch_dark": "oklch(0.76 0.155 70.52)"
+    },
+    {
+      "symbol_id": 4,
+      "glyph": "\u25a0",
+      "name": "sym_4",
+      "is_eos": false,
+      "oklch_hue": 208.03,
+      "oklch_light": "oklch(0.54 0.165 208.03)",
+      "oklch_dark": "oklch(0.76 0.155 208.03)"
+    },
+    {
+      "symbol_id": 5,
+      "glyph": "\u2605",
+      "name": "sym_5",
+      "is_eos": false,
+      "oklch_hue": 345.54,
+      "oklch_light": "oklch(0.54 0.165 345.54)",
+      "oklch_dark": "oklch(0.76 0.155 345.54)"
+    },
+    {
+      "symbol_id": 6,
+      "glyph": "\u25c8",
+      "name": "sym_6",
+      "is_eos": false,
+      "oklch_hue": 123.05,
+      "oklch_light": "oklch(0.54 0.165 123.05)",
+      "oklch_dark": "oklch(0.76 0.155 123.05)"
+    },
+    {
+      "symbol_id": 7,
+      "glyph": "\u25bc",
+      "name": "sym_7",
+      "is_eos": false,
+      "oklch_hue": 260.56,
+      "oklch_light": "oklch(0.54 0.165 260.56)",
+      "oklch_dark": "oklch(0.76 0.155 260.56)"
+    },
+    {
+      "symbol_id": 8,
+      "glyph": "\u2b21",
+      "name": "sym_8",
+      "is_eos": false,
+      "oklch_hue": 38.06,
+      "oklch_light": "oklch(0.54 0.165 38.06)",
+      "oklch_dark": "oklch(0.76 0.155 38.06)"
+    },
+    {
+      "symbol_id": 9,
+      "glyph": "\u2726",
+      "name": "sym_9",
+      "is_eos": false,
+      "oklch_hue": 175.57,
+      "oklch_light": "oklch(0.54 0.165 175.57)",
+      "oklch_dark": "oklch(0.76 0.155 175.57)"
+    },
+    {
+      "symbol_id": 10,
+      "glyph": "\u25c9",
+      "name": "sym_10",
+      "is_eos": false,
+      "oklch_hue": 313.08,
+      "oklch_light": "oklch(0.54 0.165 313.08)",
+      "oklch_dark": "oklch(0.76 0.155 313.08)"
+    },
+    {
+      "symbol_id": 11,
+      "glyph": "\u2b1f",
+      "name": "sym_11",
+      "is_eos": false,
+      "oklch_hue": 90.59,
+      "oklch_light": "oklch(0.54 0.165 90.59)",
+      "oklch_dark": "oklch(0.76 0.155 90.59)"
+    },
+    {
+      "symbol_id": 12,
+      "glyph": "\u2b22",
+      "name": "sym_12",
+      "is_eos": false,
+      "oklch_hue": 228.1,
+      "oklch_light": "oklch(0.54 0.165 228.1)",
+      "oklch_dark": "oklch(0.76 0.155 228.1)"
+    },
+    {
+      "symbol_id": 13,
+      "glyph": "\u2727",
+      "name": "sym_13",
+      "is_eos": false,
+      "oklch_hue": 5.6,
+      "oklch_light": "oklch(0.54 0.165 5.6)",
+      "oklch_dark": "oklch(0.76 0.155 5.6)"
+    },
+    {
+      "symbol_id": 14,
+      "glyph": "\u2295",
+      "name": "sym_14",
+      "is_eos": false,
+      "oklch_hue": 143.11,
+      "oklch_light": "oklch(0.54 0.165 143.11)",
+      "oklch_dark": "oklch(0.76 0.155 143.11)"
+    },
+    {
+      "symbol_id": 15,
+      "glyph": "\u2297",
+      "name": "sym_15",
+      "is_eos": false,
+      "oklch_hue": 280.62,
+      "oklch_light": "oklch(0.54 0.165 280.62)",
+      "oklch_dark": "oklch(0.76 0.155 280.62)"
+    },
+    {
+      "symbol_id": 16,
+      "glyph": "\u27d0",
+      "name": "sym_16",
+      "is_eos": false,
+      "oklch_hue": 58.13,
+      "oklch_light": "oklch(0.54 0.165 58.13)",
+      "oklch_dark": "oklch(0.76 0.155 58.13)"
+    },
+    {
+      "symbol_id": 17,
+      "glyph": "\u23e3",
+      "name": "sym_17",
+      "is_eos": false,
+      "oklch_hue": 195.64,
+      "oklch_light": "oklch(0.54 0.165 195.64)",
+      "oklch_dark": "oklch(0.76 0.155 195.64)"
+    },
+    {
+      "symbol_id": 18,
+      "glyph": "\u25d2",
+      "name": "sym_18",
+      "is_eos": false,
+      "oklch_hue": 333.14,
+      "oklch_light": "oklch(0.54 0.165 333.14)",
+      "oklch_dark": "oklch(0.76 0.155 333.14)"
+    },
+    {
+      "symbol_id": 19,
+      "glyph": "\u25d3",
+      "name": "sym_19",
+      "is_eos": false,
+      "oklch_hue": 110.65,
+      "oklch_light": "oklch(0.54 0.165 110.65)",
+      "oklch_dark": "oklch(0.76 0.155 110.65)"
+    }
+  ]
+}

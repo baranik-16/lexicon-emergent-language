@@ -1,0 +1,62 @@
+[
+  {
+    "id": "test_acc",
+    "name": "Held-Out Compositional Accuracy",
+    "short_name": "Held-Out Acc",
+    "range": "[0, 1]",
+    "higher_is_better": true,
+    "summary": "Task accuracy on unseen attribute combinations (Tier A) or unseen biological bird species (Tier B CUB-200-2011) never encountered during training or tuning.",
+    "pitfall": "High held-out accuracy alone does not imply human-like slot disentanglement; distributed multi-attribute neural codes can generalise with low PosDis.",
+    "citation": "Chaabouni et al. (2020), ACL"
+  },
+  {
+    "id": "topsim",
+    "name": "Topographic Similarity",
+    "short_name": "TopSim",
+    "range": "[-1, 1]",
+    "higher_is_better": true,
+    "summary": "Spearman rank correlation between pairwise meaning distances (Hamming or visual cosine) and pairwise message Levenshtein edit distances.",
+    "pitfall": "Partial single-attribute codes can show moderate TopSim despite collapsing other factors; always read alongside Homonymy and Held-Out Accuracy.",
+    "citation": "Brighton & Kirby (2006); Lazaridou et al. (2018), ICLR"
+  },
+  {
+    "id": "posdis",
+    "name": "Positional Disentanglement",
+    "short_name": "PosDis",
+    "range": "[0, 1]",
+    "higher_is_better": true,
+    "summary": "Measures whether each message position j exclusively encodes one single ground-truth attribute: (I(S_j; A_1) - I(S_j; A_2)) / H(S_j).",
+    "pitfall": "Assumes fixed word-order syntax; free-word-order compositional languages score near 0 on PosDis while scoring 1.0 on BosDis.",
+    "citation": "Chaabouni et al. (2020), ACL"
+  },
+  {
+    "id": "bosdis",
+    "name": "Bag-of-Symbols Disentanglement",
+    "short_name": "BosDis",
+    "range": "[0, 1]",
+    "higher_is_better": true,
+    "summary": "Order-invariant disentanglement measuring whether each symbol token tracks a dedicated attribute regardless of slot position.",
+    "pitfall": "Positional digit codes ('1234' vs '2341') that reuse symbols across slots score 0 on BosDis while scoring 1.0 on PosDis.",
+    "citation": "Chaabouni et al. (2020), ACL"
+  },
+  {
+    "id": "cross_play",
+    "name": "Cross-Play Interoperability",
+    "short_name": "Cross-Play",
+    "range": "[0, 1]",
+    "higher_is_better": true,
+    "summary": "Zero-shot accuracy when Speaker i communicates with Stranger Listener j from another run or another member of a population.",
+    "pitfall": "Isolated two-agent pairs invent mutually unintelligible private dialects (~1/C chance); community pairing aligns conventions across strangers.",
+    "citation": "Chaabouni et al. (2022), ICLR; Lowe et al. (2019)"
+  },
+  {
+    "id": "homonymy",
+    "name": "Homonymy & Semantic Locality",
+    "short_name": "Homonymy",
+    "range": "[1, N]",
+    "higher_is_better": false,
+    "summary": "Mean number of distinct meanings mapped to the same discrete message string (1.0 = unambiguous bijection).",
+    "pitfall": "When V^L < N or length penalties are active, optimal codes cluster neighbouring meanings (low within-homonym Hamming distance).",
+    "citation": "Rita et al. (2022)"
+  }
+]
