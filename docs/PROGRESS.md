@@ -18,8 +18,8 @@
 - [x] **Phase 10: Demo Pack and FastAPI Service** — Exported standalone `13.40 MB` licence-safe demo pack to `/artifacts` (`8` featured runs across Tier A, Tier B CUB-200-2011, and Game 2 Gridworld + `6` `fp16` live PyTorch weight checkpoints, `0` raw photographs), built typed FastAPI service (`api/`) with all 16 endpoints, `scripts/dev.ps1`, and isolated demo-pack API test suite (`tests/test_phase10_api.py`) (`01e82b8`).
 - [x] **Phase 11: Frontend Design System and Dark Mode Wipe** — Scaffolded `/web` (`Vite + React 19 + TypeScript + Tailwind CSS v4`), native OKLCH warm-paper & obsidian-ink tokens with alpha-only borders, golden-angle 24-symbol hue/glyph wheel, circular `document.startViewTransition` Dark Mode Wipe + inline anti-FOUC script, all design primitives (`<Icon />` 1.75, `<SwapIcon />`, `DecodeText`, `MaskReveal`, `MaskedScroller`, `ProgressButton`, `HoldButton`, `RubberSlider`, `OriginPopover`, `PillGroup` handoff, `SymbolChip`, `MessageString`), and `/design` showcase route (`npm run lint` & `npm run build` green).
 - [x] **Phase 12: Frontend Screens** — Built all 9 interactive screens (`Overview`, `Language Lab`, `Conversation Replay`, `Method Arena`, `Population Lab`, `Playground`, `Reward Lens`, `Notebook`, `About / Method`) wired to FastAPI via TanStack Query (`web/src/lib/api.ts`), HiDPI Canvas Message-Meaning matrix with Stage-the-Focus, shared-layout expandable episodes & animated `7×7` Gridworld trajectories, live PyTorch `fp16` Playground inference, and responsive Fitts's-Law mobile bottom tab bar; verified `60/60` (`10 routes × 2 themes × 3 viewports`) with zero console errors or overflow.
-- [ ] **Phase 13: Motion Polish, UX Laws Audit, Accessibility, QA** *(next)*
-- [ ] **Phase 14: Screenshots, README, Report and Release (`v1.0.0`)**
+- [x] **Phase 13: Motion Polish, UX Laws Audit, Accessibility, QA** — Code-split Vite production bundle (`0` chunk warnings; max chunk `374.9 kB` / `112.7 kB` gzip), tuned WCAG AA light/dark OKLCH muted text ramps, enforced Fitts `>= 44px` touch targets, added arrow-key traversal on both Message-Meaning & Cross-Play matrices and `<SwapIcon />` on mobile drawer, verified `22/22` interactive Playwright E2E flows (`web/scripts/qa_interactive.mjs`) with `0` console errors, and wrote `docs/ux_decisions.md`.
+- [ ] **Phase 14: Screenshots, README, Report and Release (`v1.0.0`)** *(next)*
 
 ## Latest Key Results
 - **Phase 0 (`667587e`):** Pre-registered split policy and best-method rule documented in `docs/decisions.md`; CUDA RTX 4050 verified.
@@ -63,8 +63,11 @@
 - **Phase 12 (Frontend Screens):**
   - Implemented all 9 screens + `/design` route against live FastAPI `/artifacts` endpoints; verified `eslint`, `tsc -b && vite build`, and automated Playwright QA (`10 routes × 2 themes × 3 viewports = 60/60 passed` with `0` console errors and `0px` horizontal overflow).
 
+- **Phase 13 (Motion Polish, UX Laws Audit, Accessibility & QA):**
+  - Passed `22/22` automated interactive E2E Playwright checks (Dark Mode Wipe + zero-flash reload persistence, OriginPopover + Escape, Canvas Matrix arrow+Enter Stage-the-Focus, live PyTorch `fp16` Playground listener & message composer, `7×7` Gridworld replay, Hold-to-Confirm Notebook clear, Fitts `>= 44px` touch targets, `0` console errors) and documented every UX technique in `docs/ux_decisions.md`.
+
 ## Open Issues
 - None.
 
 ## Exact Next Step
-- Execute **Phase 13**: deep motion polish, interactive flow QA (Dark Mode Wipe, Stage the Focus, shared-layout Replay expansion, Playground live inference, Notebook hold-to-clear, keyboard accessibility & contrast audit), and write `docs/ux_decisions.md`.
+- Execute **Phase 14**: capture desktop (`1440×900`) and mobile (`390×844`) Light & Dark screenshots + Dark Mode Wipe & Language Evolution animated GIFs in `docs/screenshots/`, write flagship `README.md`, `reports/REPORT.md`, `reports/MODEL_CARD.md`, and `scripts/reproduce_all.ps1` (`--quick` verified), run final full checks, commit, push, and tag `v1.0.0`.

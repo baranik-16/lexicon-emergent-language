@@ -177,10 +177,30 @@ export function PopulationsPage() {
                   </div>
                 </div>
 
-                <div className="overflow-x-auto">
+                <div className="masked-scroller-x overflow-x-auto">
                   <table
                     role="grid"
-                    aria-label={`${activeMatrix.title}. Self-play mean ${fmtPct(activeMatrix.self_play_mean, 1)}, stranger cross-play mean ${fmtPct(activeMatrix.cross_play_mean, 1)}.`}
+                    tabIndex={0}
+                    onKeyDown={(e) => {
+                      const nR = activeMatrix.matrix.length;
+                      const nC = activeMatrix.matrix[0]?.length ?? 0;
+                      if (!nR || !nC) return;
+                      const curr = hoveredCell ?? { i: 0, j: 0 };
+                      if (e.key === 'ArrowDown') {
+                        e.preventDefault();
+                        setHoveredCell({ i: Math.min(nR - 1, curr.i + 1), j: curr.j });
+                      } else if (e.key === 'ArrowUp') {
+                        e.preventDefault();
+                        setHoveredCell({ i: Math.max(0, curr.i - 1), j: curr.j });
+                      } else if (e.key === 'ArrowRight') {
+                        e.preventDefault();
+                        setHoveredCell({ i: curr.i, j: Math.min(nC - 1, curr.j + 1) });
+                      } else if (e.key === 'ArrowLeft') {
+                        e.preventDefault();
+                        setHoveredCell({ i: curr.i, j: Math.max(0, curr.j - 1) });
+                      }
+                    }}
+                    aria-label={`${activeMatrix.title}. Self-play mean ${fmtPct(activeMatrix.self_play_mean, 1)}, stranger cross-play mean ${fmtPct(activeMatrix.cross_play_mean, 1)}. Use arrow keys to inspect speaker-listener cells.`}
                     className="w-full border-collapse text-xs"
                   >
                     <thead>

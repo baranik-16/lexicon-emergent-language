@@ -8,13 +8,14 @@ import {
   Home,
   Info,
   MessageSquare,
+  MoreHorizontal,
   Trophy,
   Users,
+  X,
 } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
-import { MoreHorizontal } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { Icon } from './components/ui/Icon';
+import { Icon, SwapIcon } from './components/ui/Icon';
 import { Button, IconButton, OriginPopover, ToastViewport } from './components/ui/Primitives';
 import { ThemeToggle } from './components/ui/ThemeToggle';
 import { AboutPage } from './pages/AboutPage';
@@ -297,8 +298,12 @@ export default function App() {
               className="flex min-h-14 w-full cursor-pointer flex-col items-center justify-center gap-0.5 text-[11px] font-medium"
               style={{ color: moreActive || moreOpen ? 'var(--accent-primary)' : 'var(--text-secondary)' }}
             >
-              <Icon icon={MoreHorizontal} size={20} />
-              <span>More</span>
+              <SwapIcon
+                stateKey={moreOpen ? 'close-more' : 'open-more'}
+                icon={moreOpen ? X : MoreHorizontal}
+                size={20}
+              />
+              <span>{moreOpen ? 'Close' : 'More'}</span>
             </button>
           </li>
         </ul>

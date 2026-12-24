@@ -169,7 +169,7 @@ export function PillGroup<T extends string>({
             type="button"
             aria-selected={active}
             onClick={() => onChange(opt.value)}
-            className="relative inline-flex min-h-9 cursor-pointer items-center gap-1.5 rounded-xl px-3.5 py-1.5 text-xs font-medium transition-colors sm:text-sm"
+            className="relative inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-xl px-3.5 py-1.5 text-xs font-medium transition-transform active:scale-[0.97] sm:min-h-10 sm:text-sm"
             style={{
               color: active ? 'var(--text-primary)' : 'var(--text-secondary)',
             }}

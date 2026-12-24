@@ -528,7 +528,7 @@ export function LanguageLabPage() {
                       captures 50%–90% of a primary anchor attribute.
                     </p>
                   </div>
-                  <div className="overflow-x-auto">
+                  <div className="masked-scroller-x overflow-x-auto">
                     <table className="w-full border-collapse text-xs">
                       <thead>
                         <tr>

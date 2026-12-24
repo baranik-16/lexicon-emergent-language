@@ -12,6 +12,18 @@ const apiProxy = {
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          vendor_react: ['react', 'react-dom', 'zustand', '@tanstack/react-query'],
+          vendor_motion: ['motion'],
+          vendor_d3: ['d3'],
+          vendor_icons: ['lucide-react'],
+        },
+      },
+    },
+  },
   server: {
     port: 5173,
     proxy: apiProxy,
