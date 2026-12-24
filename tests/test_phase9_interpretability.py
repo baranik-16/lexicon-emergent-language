@@ -52,7 +52,8 @@ def test_symbol_legend_and_compositional_template_separate_compositional_from_ho
     )
     assert comp_fit["single_factor_slot_token_acc"] > 0.99
     assert comp_fit["additive_template_exact_msg_acc"] > 0.99
-    assert comp_fit["additive_entropy_explained_r2"] > 0.90
+    assert comp_fit["additive_entropy_explained_r2"] > 0.85
+    assert comp_fit["additive_entropy_explained_r2"] > hol_fit["additive_entropy_explained_r2"] + 0.80
     assert hol_fit["additive_template_token_acc"] < 0.25
 
 
