@@ -1,0 +1,4282 @@
+{
+  "symbol_legends_tier_a": {
+    "M1_REINFORCE": [
+      {
+        "symbol_id": 0,
+        "glyph": "\u2298",
+        "name": "EOS",
+        "is_eos": true,
+        "oklch_hue": 250.0,
+        "oklch_light": "oklch(0.56 0.03 250)",
+        "oklch_dark": "oklch(0.68 0.03 250)",
+        "utterance_frequency": 0.1084,
+        "total_count": 444,
+        "dominant_position": 3,
+        "top_attribute": "boundary",
+        "top_value": "end_of_message",
+        "mi_bits": 0.0,
+        "precision": 1.0,
+        "lift": 1.0,
+        "summary": "End-of-sequence (<EOS>) boundary marker terminating active symbols."
+      },
+      {
+        "symbol_id": 1,
+        "glyph": "\u25c6",
+        "name": "sym_1",
+        "is_eos": false,
+        "oklch_hue": 155.51,
+        "oklch_light": "oklch(0.54 0.165 155.51)",
+        "oklch_dark": "oklch(0.76 0.155 155.51)",
+        "utterance_frequency": 0.418,
+        "total_count": 2087,
+        "position_distribution": [
+          0.2281,
+          0.2602,
+          0.2645,
+          0.2472
+        ],
+        "dominant_position": 2,
+        "top_attribute": "color",
+        "top_value": "crimson",
+        "mi_bits": 0.1651,
+        "all_attribute_mi_bits": {
+          "shape": 0.0454,
+          "color": 0.1651,
+          "pattern": 0.0404,
+          "size": 0.0426
+        },
+        "precision": 0.2383,
+        "lift": 1.907,
+        "summary": "Tracks color=crimson (MI = 0.165 bits, 23.8% precision, 1.91x lift; peak at pos 2)."
+      },
+      {
+        "symbol_id": 2,
+        "glyph": "\u25cf",
+        "name": "sym_2",
+        "is_eos": false,
+        "oklch_hue": 293.02,
+        "oklch_light": "oklch(0.54 0.165 293.02)",
+        "oklch_dark": "oklch(0.76 0.155 293.02)",
+        "utterance_frequency": 0.2458,
+        "total_count": 1102,
+        "position_distribution": [
+          0.2976,
+          0.3004,
+          0.2232,
+          0.1788
+        ],
+        "dominant_position": 1,
+        "top_attribute": "color",
+        "top_value": "emerald",
+        "mi_bits": 0.1178,
+        "all_attribute_mi_bits": {
+          "shape": 0.0515,
+          "color": 0.1178,
+          "pattern": 0.0416,
+          "size": 0.0572
+        },
+        "precision": 0.289,
+        "lift": 2.312,
+        "summary": "Tracks color=emerald (MI = 0.118 bits, 28.9% precision, 2.31x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 3,
+        "glyph": "\u25b2",
+        "name": "sym_3",
+        "is_eos": false,
+        "oklch_hue": 70.52,
+        "oklch_light": "oklch(0.54 0.165 70.52)",
+        "oklch_dark": "oklch(0.76 0.155 70.52)",
+        "utterance_frequency": 0.1196,
+        "total_count": 512,
+        "position_distribution": [
+          0.332,
+          0.2402,
+          0.2402,
+          0.1875
+        ],
+        "dominant_position": 0,
+        "top_attribute": "color",
+        "top_value": "teal",
+        "mi_bits": 0.1275,
+        "all_attribute_mi_bits": {
+          "shape": 0.024,
+          "color": 0.1275,
+          "pattern": 0.0348,
+          "size": 0.0119
+        },
+        "precision": 0.3857,
+        "lift": 3.086,
+        "summary": "Tracks color=teal (MI = 0.127 bits, 38.6% precision, 3.09x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 4,
+        "glyph": "\u25a0",
+        "name": "sym_4",
+        "is_eos": false,
+        "oklch_hue": 208.03,
+        "oklch_light": "oklch(0.54 0.165 208.03)",
+        "oklch_dark": "oklch(0.76 0.155 208.03)",
+        "utterance_frequency": 0.1821,
+        "total_count": 926,
+        "position_distribution": [
+          0.2797,
+          0.2592,
+          0.2279,
+          0.2333
+        ],
+        "dominant_position": 0,
+        "top_attribute": "color",
+        "top_value": "ochre",
+        "mi_bits": 0.2193,
+        "all_attribute_mi_bits": {
+          "shape": 0.043,
+          "color": 0.2193,
+          "pattern": 0.0133,
+          "size": 0.0226
+        },
+        "precision": 0.4223,
+        "lift": 3.378,
+        "summary": "Tracks color=ochre (MI = 0.219 bits, 42.2% precision, 3.38x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 5,
+        "glyph": "\u2605",
+        "name": "sym_5",
+        "is_eos": false,
+        "oklch_hue": 345.54,
+        "oklch_light": "oklch(0.54 0.165 345.54)",
+        "oklch_dark": "oklch(0.76 0.155 345.54)",
+        "utterance_frequency": 0.1982,
+        "total_count": 1020,
+        "position_distribution": [
+          0.2559,
+          0.2657,
+          0.2392,
+          0.2392
+        ],
+        "dominant_position": 1,
+        "top_attribute": "pattern",
+        "top_value": "dotted",
+        "mi_bits": 0.0654,
+        "all_attribute_mi_bits": {
+          "shape": 0.0416,
+          "color": 0.0604,
+          "pattern": 0.0654,
+          "size": 0.0652
+        },
+        "precision": 0.2586,
+        "lift": 2.069,
+        "summary": "Tracks pattern=dotted (MI = 0.065 bits, 25.9% precision, 2.07x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 6,
+        "glyph": "\u25c8",
+        "name": "sym_6",
+        "is_eos": false,
+        "oklch_hue": 123.05,
+        "oklch_light": "oklch(0.54 0.165 123.05)",
+        "oklch_dark": "oklch(0.76 0.155 123.05)",
+        "utterance_frequency": 0.1372,
+        "total_count": 655,
+        "position_distribution": [
+          0.0779,
+          0.1756,
+          0.374,
+          0.3725
+        ],
+        "dominant_position": 2,
+        "top_attribute": "color",
+        "top_value": "coral",
+        "mi_bits": 0.0715,
+        "all_attribute_mi_bits": {
+          "shape": 0.0054,
+          "color": 0.0715,
+          "pattern": 0.0217,
+          "size": 0.0238
+        },
+        "precision": 0.363,
+        "lift": 2.904,
+        "summary": "Tracks color=coral (MI = 0.072 bits, 36.3% precision, 2.90x lift; peak at pos 2)."
+      },
+      {
+        "symbol_id": 7,
+        "glyph": "\u25bc",
+        "name": "sym_7",
+        "is_eos": false,
+        "oklch_hue": 260.56,
+        "oklch_light": "oklch(0.54 0.165 260.56)",
+        "oklch_dark": "oklch(0.76 0.155 260.56)",
+        "utterance_frequency": 0.1191,
+        "total_count": 544,
+        "position_distribution": [
+          0.1434,
+          0.2537,
+          0.261,
+          0.3419
+        ],
+        "dominant_position": 3,
+        "top_attribute": "color",
+        "top_value": "amber",
+        "mi_bits": 0.1043,
+        "all_attribute_mi_bits": {
+          "shape": 0.0452,
+          "color": 0.1043,
+          "pattern": 0.0271,
+          "size": 0.0321
+        },
+        "precision": 0.4939,
+        "lift": 3.951,
+        "summary": "Tracks color=amber (MI = 0.104 bits, 49.4% precision, 3.95x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 8,
+        "glyph": "\u2b21",
+        "name": "sym_8",
+        "is_eos": false,
+        "oklch_hue": 38.06,
+        "oklch_light": "oklch(0.54 0.165 38.06)",
+        "oklch_dark": "oklch(0.76 0.155 38.06)",
+        "utterance_frequency": 0.168,
+        "total_count": 824,
+        "position_distribution": [
+          0.3337,
+          0.2561,
+          0.216,
+          0.1942
+        ],
+        "dominant_position": 0,
+        "top_attribute": "color",
+        "top_value": "cobalt",
+        "mi_bits": 0.1148,
+        "all_attribute_mi_bits": {
+          "shape": 0.0534,
+          "color": 0.1148,
+          "pattern": 0.09,
+          "size": 0.0165
+        },
+        "precision": 0.2616,
+        "lift": 2.093,
+        "summary": "Tracks color=cobalt (MI = 0.115 bits, 26.2% precision, 2.09x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 9,
+        "glyph": "\u2726",
+        "name": "sym_9",
+        "is_eos": false,
+        "oklch_hue": 175.57,
+        "oklch_light": "oklch(0.54 0.165 175.57)",
+        "oklch_dark": "oklch(0.76 0.155 175.57)",
+        "utterance_frequency": 0.2212,
+        "total_count": 1029,
+        "position_distribution": [
+          0.2566,
+          0.2595,
+          0.24,
+          0.2439
+        ],
+        "dominant_position": 1,
+        "top_attribute": "color",
+        "top_value": "violet",
+        "mi_bits": 0.1507,
+        "all_attribute_mi_bits": {
+          "shape": 0.0342,
+          "color": 0.1507,
+          "pattern": 0.0153,
+          "size": 0.0145
+        },
+        "precision": 0.3256,
+        "lift": 2.605,
+        "summary": "Tracks color=violet (MI = 0.151 bits, 32.6% precision, 2.60x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 10,
+        "glyph": "\u25c9",
+        "name": "sym_10",
+        "is_eos": false,
+        "oklch_hue": 313.08,
+        "oklch_light": "oklch(0.54 0.165 313.08)",
+        "oklch_dark": "oklch(0.76 0.155 313.08)",
+        "utterance_frequency": 0.2563,
+        "total_count": 1232,
+        "position_distribution": [
+          0.233,
+          0.2971,
+          0.2281,
+          0.2419
+        ],
+        "dominant_position": 1,
+        "top_attribute": "size",
+        "top_value": "medium",
+        "mi_bits": 0.1412,
+        "all_attribute_mi_bits": {
+          "shape": 0.0341,
+          "color": 0.0922,
+          "pattern": 0.0608,
+          "size": 0.1412
+        },
+        "precision": 0.3486,
+        "lift": 2.789,
+        "summary": "Tracks size=medium (MI = 0.141 bits, 34.9% precision, 2.79x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 11,
+        "glyph": "\u2b1f",
+        "name": "sym_11",
+        "is_eos": false,
+        "oklch_hue": 90.59,
+        "oklch_light": "oklch(0.54 0.165 90.59)",
+        "oklch_dark": "oklch(0.76 0.155 90.59)",
+        "utterance_frequency": 0.2983,
+        "total_count": 1447,
+        "position_distribution": [
+          0.293,
+          0.2619,
+          0.244,
+          0.2011
+        ],
+        "dominant_position": 0,
+        "top_attribute": "pattern",
+        "top_value": "striped",
+        "mi_bits": 0.0971,
+        "all_attribute_mi_bits": {
+          "shape": 0.0942,
+          "color": 0.0671,
+          "pattern": 0.0971,
+          "size": 0.0356
+        },
+        "precision": 0.239,
+        "lift": 1.912,
+        "summary": "Tracks pattern=striped (MI = 0.097 bits, 23.9% precision, 1.91x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 12,
+        "glyph": "\u2b22",
+        "name": "sym_12",
+        "is_eos": false,
+        "oklch_hue": 228.1,
+        "oklch_light": "oklch(0.54 0.165 228.1)",
+        "oklch_dark": "oklch(0.76 0.155 228.1)",
+        "utterance_frequency": 0.2175,
+        "total_count": 1195,
+        "position_distribution": [
+          0.3013,
+          0.2368,
+          0.2259,
+          0.236
+        ],
+        "dominant_position": 0,
+        "top_attribute": "color",
+        "top_value": "ochre",
+        "mi_bits": 0.1367,
+        "all_attribute_mi_bits": {
+          "shape": 0.0446,
+          "color": 0.1367,
+          "pattern": 0.0509,
+          "size": 0.0968
+        },
+        "precision": 0.3793,
+        "lift": 3.035,
+        "summary": "Tracks color=ochre (MI = 0.137 bits, 37.9% precision, 3.03x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 13,
+        "glyph": "\u2727",
+        "name": "sym_13",
+        "is_eos": false,
+        "oklch_hue": 5.6,
+        "oklch_light": "oklch(0.54 0.165 5.6)",
+        "oklch_dark": "oklch(0.76 0.155 5.6)",
+        "utterance_frequency": 0.1252,
+        "total_count": 560,
+        "position_distribution": [
+          0.2536,
+          0.2,
+          0.2643,
+          0.2821
+        ],
+        "dominant_position": 3,
+        "top_attribute": "color",
+        "top_value": "teal",
+        "mi_bits": 0.0814,
+        "all_attribute_mi_bits": {
+          "shape": 0.0496,
+          "color": 0.0814,
+          "pattern": 0.0523,
+          "size": 0.0166
+        },
+        "precision": 0.3177,
+        "lift": 2.542,
+        "summary": "Tracks color=teal (MI = 0.081 bits, 31.8% precision, 2.54x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 14,
+        "glyph": "\u2295",
+        "name": "sym_14",
+        "is_eos": false,
+        "oklch_hue": 143.11,
+        "oklch_light": "oklch(0.54 0.165 143.11)",
+        "oklch_dark": "oklch(0.76 0.155 143.11)",
+        "utterance_frequency": 0.2217,
+        "total_count": 1141,
+        "position_distribution": [
+          0.2095,
+          0.277,
+          0.2875,
+          0.2261
+        ],
+        "dominant_position": 2,
+        "top_attribute": "color",
+        "top_value": "cobalt",
+        "mi_bits": 0.1198,
+        "all_attribute_mi_bits": {
+          "shape": 0.0291,
+          "color": 0.1198,
+          "pattern": 0.0222,
+          "size": 0.0285
+        },
+        "precision": 0.2401,
+        "lift": 1.921,
+        "summary": "Tracks color=cobalt (MI = 0.120 bits, 24.0% precision, 1.92x lift; peak at pos 2)."
+      },
+      {
+        "symbol_id": 15,
+        "glyph": "\u2297",
+        "name": "sym_15",
+        "is_eos": false,
+        "oklch_hue": 280.62,
+        "oklch_light": "oklch(0.54 0.165 280.62)",
+        "oklch_dark": "oklch(0.76 0.155 280.62)",
+        "utterance_frequency": 0.2451,
+        "total_count": 1283,
+        "position_distribution": [
+          0.3585,
+          0.2245,
+          0.2182,
+          0.1988
+        ],
+        "dominant_position": 0,
+        "top_attribute": "size",
+        "top_value": "wide",
+        "mi_bits": 0.1139,
+        "all_attribute_mi_bits": {
+          "shape": 0.056,
+          "color": 0.0642,
+          "pattern": 0.0804,
+          "size": 0.1139
+        },
+        "precision": 0.254,
+        "lift": 2.032,
+        "summary": "Tracks size=wide (MI = 0.114 bits, 25.4% precision, 2.03x lift; peak at pos 0)."
+      }
+    ],
+    "M2_Gumbel": [
+      {
+        "symbol_id": 0,
+        "glyph": "\u2298",
+        "name": "EOS",
+        "is_eos": true,
+        "oklch_hue": 250.0,
+        "oklch_light": "oklch(0.56 0.03 250)",
+        "oklch_dark": "oklch(0.68 0.03 250)",
+        "utterance_frequency": 0.0972,
+        "total_count": 398,
+        "dominant_position": 3,
+        "top_attribute": "boundary",
+        "top_value": "end_of_message",
+        "mi_bits": 0.0,
+        "precision": 1.0,
+        "lift": 1.0,
+        "summary": "End-of-sequence (<EOS>) boundary marker terminating active symbols."
+      },
+      {
+        "symbol_id": 1,
+        "glyph": "\u25c6",
+        "name": "sym_1",
+        "is_eos": false,
+        "oklch_hue": 155.51,
+        "oklch_light": "oklch(0.54 0.165 155.51)",
+        "oklch_dark": "oklch(0.76 0.155 155.51)",
+        "utterance_frequency": 0.2048,
+        "total_count": 943,
+        "position_distribution": [
+          0.2407,
+          0.2524,
+          0.2641,
+          0.2428
+        ],
+        "dominant_position": 2,
+        "top_attribute": "size",
+        "top_value": "tall",
+        "mi_bits": 0.1736,
+        "all_attribute_mi_bits": {
+          "shape": 0.0661,
+          "color": 0.0639,
+          "pattern": 0.0166,
+          "size": 0.1736
+        },
+        "precision": 0.3421,
+        "lift": 2.737,
+        "summary": "Tracks size=tall (MI = 0.174 bits, 34.2% precision, 2.74x lift; peak at pos 2)."
+      },
+      {
+        "symbol_id": 2,
+        "glyph": "\u25cf",
+        "name": "sym_2",
+        "is_eos": false,
+        "oklch_hue": 293.02,
+        "oklch_light": "oklch(0.54 0.165 293.02)",
+        "oklch_dark": "oklch(0.76 0.155 293.02)",
+        "utterance_frequency": 0.2542,
+        "total_count": 1181,
+        "position_distribution": [
+          0.2286,
+          0.2481,
+          0.2769,
+          0.2464
+        ],
+        "dominant_position": 2,
+        "top_attribute": "color",
+        "top_value": "ochre",
+        "mi_bits": 0.1815,
+        "all_attribute_mi_bits": {
+          "shape": 0.0586,
+          "color": 0.1815,
+          "pattern": 0.072,
+          "size": 0.0293
+        },
+        "precision": 0.3112,
+        "lift": 2.49,
+        "summary": "Tracks color=ochre (MI = 0.181 bits, 31.1% precision, 2.49x lift; peak at pos 2)."
+      },
+      {
+        "symbol_id": 3,
+        "glyph": "\u25b2",
+        "name": "sym_3",
+        "is_eos": false,
+        "oklch_hue": 70.52,
+        "oklch_light": "oklch(0.54 0.165 70.52)",
+        "oklch_dark": "oklch(0.76 0.155 70.52)",
+        "utterance_frequency": 0.2393,
+        "total_count": 1094,
+        "position_distribution": [
+          0.3263,
+          0.2495,
+          0.2267,
+          0.1974
+        ],
+        "dominant_position": 0,
+        "top_attribute": "color",
+        "top_value": "coral",
+        "mi_bits": 0.2897,
+        "all_attribute_mi_bits": {
+          "shape": 0.0662,
+          "color": 0.2897,
+          "pattern": 0.0136,
+          "size": 0.0302
+        },
+        "precision": 0.4184,
+        "lift": 3.347,
+        "summary": "Tracks color=coral (MI = 0.290 bits, 41.8% precision, 3.35x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 4,
+        "glyph": "\u25a0",
+        "name": "sym_4",
+        "is_eos": false,
+        "oklch_hue": 208.03,
+        "oklch_light": "oklch(0.54 0.165 208.03)",
+        "oklch_dark": "oklch(0.76 0.155 208.03)",
+        "utterance_frequency": 0.189,
+        "total_count": 937,
+        "position_distribution": [
+          0.254,
+          0.2583,
+          0.2604,
+          0.2273
+        ],
+        "dominant_position": 2,
+        "top_attribute": "size",
+        "top_value": "large",
+        "mi_bits": 0.1465,
+        "all_attribute_mi_bits": {
+          "shape": 0.0419,
+          "color": 0.1029,
+          "pattern": 0.0273,
+          "size": 0.1465
+        },
+        "precision": 0.3307,
+        "lift": 2.646,
+        "summary": "Tracks size=large (MI = 0.147 bits, 33.1% precision, 2.65x lift; peak at pos 2)."
+      },
+      {
+        "symbol_id": 5,
+        "glyph": "\u2605",
+        "name": "sym_5",
+        "is_eos": false,
+        "oklch_hue": 345.54,
+        "oklch_light": "oklch(0.54 0.165 345.54)",
+        "oklch_dark": "oklch(0.76 0.155 345.54)",
+        "utterance_frequency": 0.2258,
+        "total_count": 1043,
+        "position_distribution": [
+          0.2416,
+          0.278,
+          0.2397,
+          0.2407
+        ],
+        "dominant_position": 1,
+        "top_attribute": "shape",
+        "top_value": "pentagon",
+        "mi_bits": 0.1824,
+        "all_attribute_mi_bits": {
+          "shape": 0.1824,
+          "color": 0.0707,
+          "pattern": 0.0372,
+          "size": 0.0339
+        },
+        "precision": 0.3081,
+        "lift": 2.465,
+        "summary": "Tracks shape=pentagon (MI = 0.182 bits, 30.8% precision, 2.46x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 6,
+        "glyph": "\u25c8",
+        "name": "sym_6",
+        "is_eos": false,
+        "oklch_hue": 123.05,
+        "oklch_light": "oklch(0.54 0.165 123.05)",
+        "oklch_dark": "oklch(0.76 0.155 123.05)",
+        "utterance_frequency": 0.1882,
+        "total_count": 855,
+        "position_distribution": [
+          0.1789,
+          0.2538,
+          0.2749,
+          0.2924
+        ],
+        "dominant_position": 3,
+        "top_attribute": "size",
+        "top_value": "wide",
+        "mi_bits": 0.2148,
+        "all_attribute_mi_bits": {
+          "shape": 0.0481,
+          "color": 0.0388,
+          "pattern": 0.0063,
+          "size": 0.2148
+        },
+        "precision": 0.332,
+        "lift": 2.656,
+        "summary": "Tracks size=wide (MI = 0.215 bits, 33.2% precision, 2.66x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 7,
+        "glyph": "\u25bc",
+        "name": "sym_7",
+        "is_eos": false,
+        "oklch_hue": 260.56,
+        "oklch_light": "oklch(0.54 0.165 260.56)",
+        "oklch_dark": "oklch(0.76 0.155 260.56)",
+        "utterance_frequency": 0.2161,
+        "total_count": 1001,
+        "position_distribution": [
+          0.3047,
+          0.2567,
+          0.2378,
+          0.2008
+        ],
+        "dominant_position": 0,
+        "top_attribute": "size",
+        "top_value": "broad",
+        "mi_bits": 0.1378,
+        "all_attribute_mi_bits": {
+          "shape": 0.1316,
+          "color": 0.0256,
+          "pattern": 0.0228,
+          "size": 0.1378
+        },
+        "precision": 0.3819,
+        "lift": 3.055,
+        "summary": "Tracks size=broad (MI = 0.138 bits, 38.2% precision, 3.06x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 8,
+        "glyph": "\u2b21",
+        "name": "sym_8",
+        "is_eos": false,
+        "oklch_hue": 38.06,
+        "oklch_light": "oklch(0.54 0.165 38.06)",
+        "oklch_dark": "oklch(0.76 0.155 38.06)",
+        "utterance_frequency": 0.2139,
+        "total_count": 1000,
+        "position_distribution": [
+          0.322,
+          0.243,
+          0.264,
+          0.171
+        ],
+        "dominant_position": 0,
+        "top_attribute": "color",
+        "top_value": "amber",
+        "mi_bits": 0.1996,
+        "all_attribute_mi_bits": {
+          "shape": 0.1186,
+          "color": 0.1996,
+          "pattern": 0.029,
+          "size": 0.0274
+        },
+        "precision": 0.3744,
+        "lift": 2.995,
+        "summary": "Tracks color=amber (MI = 0.200 bits, 37.4% precision, 3.00x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 9,
+        "glyph": "\u2726",
+        "name": "sym_9",
+        "is_eos": false,
+        "oklch_hue": 175.57,
+        "oklch_light": "oklch(0.54 0.165 175.57)",
+        "oklch_dark": "oklch(0.76 0.155 175.57)",
+        "utterance_frequency": 0.2222,
+        "total_count": 996,
+        "position_distribution": [
+          0.251,
+          0.247,
+          0.243,
+          0.259
+        ],
+        "dominant_position": 3,
+        "top_attribute": "shape",
+        "top_value": "star",
+        "mi_bits": 0.172,
+        "all_attribute_mi_bits": {
+          "shape": 0.172,
+          "color": 0.1113,
+          "pattern": 0.0194,
+          "size": 0.0222
+        },
+        "precision": 0.3879,
+        "lift": 3.103,
+        "summary": "Tracks shape=star (MI = 0.172 bits, 38.8% precision, 3.10x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 10,
+        "glyph": "\u25c9",
+        "name": "sym_10",
+        "is_eos": false,
+        "oklch_hue": 313.08,
+        "oklch_light": "oklch(0.54 0.165 313.08)",
+        "oklch_dark": "oklch(0.76 0.155 313.08)",
+        "utterance_frequency": 0.1965,
+        "total_count": 933,
+        "position_distribution": [
+          0.2765,
+          0.2776,
+          0.2433,
+          0.2026
+        ],
+        "dominant_position": 1,
+        "top_attribute": "size",
+        "top_value": "compact",
+        "mi_bits": 0.1286,
+        "all_attribute_mi_bits": {
+          "shape": 0.0578,
+          "color": 0.1122,
+          "pattern": 0.0294,
+          "size": 0.1286
+        },
+        "precision": 0.2994,
+        "lift": 2.395,
+        "summary": "Tracks size=compact (MI = 0.129 bits, 29.9% precision, 2.40x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 11,
+        "glyph": "\u2b1f",
+        "name": "sym_11",
+        "is_eos": false,
+        "oklch_hue": 90.59,
+        "oklch_light": "oklch(0.54 0.165 90.59)",
+        "oklch_dark": "oklch(0.76 0.155 90.59)",
+        "utterance_frequency": 0.2046,
+        "total_count": 927,
+        "position_distribution": [
+          0.2708,
+          0.2503,
+          0.2654,
+          0.2136
+        ],
+        "dominant_position": 0,
+        "top_attribute": "color",
+        "top_value": "cobalt",
+        "mi_bits": 0.136,
+        "all_attribute_mi_bits": {
+          "shape": 0.0487,
+          "color": 0.136,
+          "pattern": 0.0204,
+          "size": 0.0998
+        },
+        "precision": 0.2995,
+        "lift": 2.396,
+        "summary": "Tracks color=cobalt (MI = 0.136 bits, 30.0% precision, 2.40x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 12,
+        "glyph": "\u2b22",
+        "name": "sym_12",
+        "is_eos": false,
+        "oklch_hue": 228.1,
+        "oklch_light": "oklch(0.54 0.165 228.1)",
+        "oklch_dark": "oklch(0.76 0.155 228.1)",
+        "utterance_frequency": 0.2756,
+        "total_count": 1303,
+        "position_distribution": [
+          0.2325,
+          0.2824,
+          0.2241,
+          0.2609
+        ],
+        "dominant_position": 1,
+        "top_attribute": "shape",
+        "top_value": "diamond",
+        "mi_bits": 0.4015,
+        "all_attribute_mi_bits": {
+          "shape": 0.4015,
+          "color": 0.0203,
+          "pattern": 0.0291,
+          "size": 0.0189
+        },
+        "precision": 0.4278,
+        "lift": 3.422,
+        "summary": "Tracks shape=diamond (MI = 0.402 bits, 42.8% precision, 3.42x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 13,
+        "glyph": "\u2727",
+        "name": "sym_13",
+        "is_eos": false,
+        "oklch_hue": 5.6,
+        "oklch_light": "oklch(0.54 0.165 5.6)",
+        "oklch_dark": "oklch(0.76 0.155 5.6)",
+        "utterance_frequency": 0.239,
+        "total_count": 1102,
+        "position_distribution": [
+          0.314,
+          0.2813,
+          0.1987,
+          0.206
+        ],
+        "dominant_position": 0,
+        "top_attribute": "size",
+        "top_value": "large",
+        "mi_bits": 0.1587,
+        "all_attribute_mi_bits": {
+          "shape": 0.0428,
+          "color": 0.0918,
+          "pattern": 0.0382,
+          "size": 0.1587
+        },
+        "precision": 0.2748,
+        "lift": 2.198,
+        "summary": "Tracks size=large (MI = 0.159 bits, 27.5% precision, 2.20x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 14,
+        "glyph": "\u2295",
+        "name": "sym_14",
+        "is_eos": false,
+        "oklch_hue": 143.11,
+        "oklch_light": "oklch(0.54 0.165 143.11)",
+        "oklch_dark": "oklch(0.76 0.155 143.11)",
+        "utterance_frequency": 0.2988,
+        "total_count": 1419,
+        "position_distribution": [
+          0.2297,
+          0.234,
+          0.26,
+          0.2763
+        ],
+        "dominant_position": 3,
+        "top_attribute": "size",
+        "top_value": "medium",
+        "mi_bits": 0.1419,
+        "all_attribute_mi_bits": {
+          "shape": 0.0603,
+          "color": 0.137,
+          "pattern": 0.0383,
+          "size": 0.1419
+        },
+        "precision": 0.2835,
+        "lift": 2.268,
+        "summary": "Tracks size=medium (MI = 0.142 bits, 28.3% precision, 2.27x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 15,
+        "glyph": "\u2297",
+        "name": "sym_15",
+        "is_eos": false,
+        "oklch_hue": 280.62,
+        "oklch_light": "oklch(0.54 0.165 280.62)",
+        "oklch_dark": "oklch(0.76 0.155 280.62)",
+        "utterance_frequency": 0.2268,
+        "total_count": 1082,
+        "position_distribution": [
+          0.22,
+          0.2542,
+          0.2745,
+          0.2514
+        ],
+        "dominant_position": 2,
+        "top_attribute": "shape",
+        "top_value": "triangle",
+        "mi_bits": 0.1166,
+        "all_attribute_mi_bits": {
+          "shape": 0.1166,
+          "color": 0.0648,
+          "pattern": 0.0291,
+          "size": 0.1161
+        },
+        "precision": 0.268,
+        "lift": 2.144,
+        "summary": "Tracks shape=triangle (MI = 0.117 bits, 26.8% precision, 2.14x lift; peak at pos 2)."
+      }
+    ],
+    "M5_Pop_N4_Reset": [
+      {
+        "symbol_id": 0,
+        "glyph": "\u2298",
+        "name": "EOS",
+        "is_eos": true,
+        "oklch_hue": 250.0,
+        "oklch_light": "oklch(0.56 0.03 250)",
+        "oklch_dark": "oklch(0.68 0.03 250)",
+        "utterance_frequency": 0.0891,
+        "total_count": 365,
+        "dominant_position": 3,
+        "top_attribute": "boundary",
+        "top_value": "end_of_message",
+        "mi_bits": 0.0,
+        "precision": 1.0,
+        "lift": 1.0,
+        "summary": "End-of-sequence (<EOS>) boundary marker terminating active symbols."
+      },
+      {
+        "symbol_id": 1,
+        "glyph": "\u25c6",
+        "name": "sym_1",
+        "is_eos": false,
+        "oklch_hue": 155.51,
+        "oklch_light": "oklch(0.54 0.165 155.51)",
+        "oklch_dark": "oklch(0.76 0.155 155.51)",
+        "utterance_frequency": 0.2224,
+        "total_count": 1031,
+        "position_distribution": [
+          0.2541,
+          0.2696,
+          0.2532,
+          0.2231
+        ],
+        "dominant_position": 1,
+        "top_attribute": "size",
+        "top_value": "small",
+        "mi_bits": 0.251,
+        "all_attribute_mi_bits": {
+          "shape": 0.0349,
+          "color": 0.0444,
+          "pattern": 0.0525,
+          "size": 0.251
+        },
+        "precision": 0.3205,
+        "lift": 2.564,
+        "summary": "Tracks size=small (MI = 0.251 bits, 32.1% precision, 2.56x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 2,
+        "glyph": "\u25cf",
+        "name": "sym_2",
+        "is_eos": false,
+        "oklch_hue": 293.02,
+        "oklch_light": "oklch(0.54 0.165 293.02)",
+        "oklch_dark": "oklch(0.76 0.155 293.02)",
+        "utterance_frequency": 0.2053,
+        "total_count": 963,
+        "position_distribution": [
+          0.3126,
+          0.2513,
+          0.2243,
+          0.2118
+        ],
+        "dominant_position": 0,
+        "top_attribute": "color",
+        "top_value": "ochre",
+        "mi_bits": 0.1299,
+        "all_attribute_mi_bits": {
+          "shape": 0.038,
+          "color": 0.1299,
+          "pattern": 0.0804,
+          "size": 0.0814
+        },
+        "precision": 0.3175,
+        "lift": 2.54,
+        "summary": "Tracks color=ochre (MI = 0.130 bits, 31.7% precision, 2.54x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 3,
+        "glyph": "\u25b2",
+        "name": "sym_3",
+        "is_eos": false,
+        "oklch_hue": 70.52,
+        "oklch_light": "oklch(0.54 0.165 70.52)",
+        "oklch_dark": "oklch(0.76 0.155 70.52)",
+        "utterance_frequency": 0.1804,
+        "total_count": 895,
+        "position_distribution": [
+          0.2324,
+          0.248,
+          0.2503,
+          0.2693
+        ],
+        "dominant_position": 3,
+        "top_attribute": "pattern",
+        "top_value": "chevron",
+        "mi_bits": 0.0988,
+        "all_attribute_mi_bits": {
+          "shape": 0.0596,
+          "color": 0.0897,
+          "pattern": 0.0988,
+          "size": 0.0537
+        },
+        "precision": 0.2869,
+        "lift": 2.295,
+        "summary": "Tracks pattern=chevron (MI = 0.099 bits, 28.7% precision, 2.29x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 4,
+        "glyph": "\u25a0",
+        "name": "sym_4",
+        "is_eos": false,
+        "oklch_hue": 208.03,
+        "oklch_light": "oklch(0.54 0.165 208.03)",
+        "oklch_dark": "oklch(0.76 0.155 208.03)",
+        "utterance_frequency": 0.2439,
+        "total_count": 1260,
+        "position_distribution": [
+          0.2444,
+          0.2659,
+          0.2571,
+          0.2325
+        ],
+        "dominant_position": 1,
+        "top_attribute": "size",
+        "top_value": "tiny",
+        "mi_bits": 0.156,
+        "all_attribute_mi_bits": {
+          "shape": 0.0781,
+          "color": 0.0441,
+          "pattern": 0.1032,
+          "size": 0.156
+        },
+        "precision": 0.3854,
+        "lift": 3.083,
+        "summary": "Tracks size=tiny (MI = 0.156 bits, 38.5% precision, 3.08x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 5,
+        "glyph": "\u2605",
+        "name": "sym_5",
+        "is_eos": false,
+        "oklch_hue": 345.54,
+        "oklch_light": "oklch(0.54 0.165 345.54)",
+        "oklch_dark": "oklch(0.76 0.155 345.54)",
+        "utterance_frequency": 0.2292,
+        "total_count": 1071,
+        "position_distribution": [
+          0.2484,
+          0.2484,
+          0.2344,
+          0.2689
+        ],
+        "dominant_position": 3,
+        "top_attribute": "color",
+        "top_value": "violet",
+        "mi_bits": 0.1596,
+        "all_attribute_mi_bits": {
+          "shape": 0.042,
+          "color": 0.1596,
+          "pattern": 0.1216,
+          "size": 0.0461
+        },
+        "precision": 0.2907,
+        "lift": 2.326,
+        "summary": "Tracks color=violet (MI = 0.160 bits, 29.1% precision, 2.33x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 6,
+        "glyph": "\u25c8",
+        "name": "sym_6",
+        "is_eos": false,
+        "oklch_hue": 123.05,
+        "oklch_light": "oklch(0.54 0.165 123.05)",
+        "oklch_dark": "oklch(0.76 0.155 123.05)",
+        "utterance_frequency": 0.2195,
+        "total_count": 1048,
+        "position_distribution": [
+          0.2844,
+          0.2672,
+          0.2395,
+          0.209
+        ],
+        "dominant_position": 0,
+        "top_attribute": "size",
+        "top_value": "wide",
+        "mi_bits": 0.1152,
+        "all_attribute_mi_bits": {
+          "shape": 0.0682,
+          "color": 0.0337,
+          "pattern": 0.115,
+          "size": 0.1152
+        },
+        "precision": 0.3003,
+        "lift": 2.403,
+        "summary": "Tracks size=wide (MI = 0.115 bits, 30.0% precision, 2.40x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 7,
+        "glyph": "\u25bc",
+        "name": "sym_7",
+        "is_eos": false,
+        "oklch_hue": 260.56,
+        "oklch_light": "oklch(0.54 0.165 260.56)",
+        "oklch_dark": "oklch(0.76 0.155 260.56)",
+        "utterance_frequency": 0.1968,
+        "total_count": 916,
+        "position_distribution": [
+          0.2413,
+          0.2587,
+          0.2664,
+          0.2336
+        ],
+        "dominant_position": 2,
+        "top_attribute": "size",
+        "top_value": "wide",
+        "mi_bits": 0.1314,
+        "all_attribute_mi_bits": {
+          "shape": 0.0178,
+          "color": 0.0845,
+          "pattern": 0.0832,
+          "size": 0.1314
+        },
+        "precision": 0.2829,
+        "lift": 2.263,
+        "summary": "Tracks size=wide (MI = 0.131 bits, 28.3% precision, 2.26x lift; peak at pos 2)."
+      },
+      {
+        "symbol_id": 8,
+        "glyph": "\u2b21",
+        "name": "sym_8",
+        "is_eos": false,
+        "oklch_hue": 38.06,
+        "oklch_light": "oklch(0.54 0.165 38.06)",
+        "oklch_dark": "oklch(0.76 0.155 38.06)",
+        "utterance_frequency": 0.2019,
+        "total_count": 962,
+        "position_distribution": [
+          0.237,
+          0.2536,
+          0.2453,
+          0.264
+        ],
+        "dominant_position": 3,
+        "top_attribute": "size",
+        "top_value": "compact",
+        "mi_bits": 0.262,
+        "all_attribute_mi_bits": {
+          "shape": 0.0034,
+          "color": 0.0227,
+          "pattern": 0.0645,
+          "size": 0.262
+        },
+        "precision": 0.4583,
+        "lift": 3.666,
+        "summary": "Tracks size=compact (MI = 0.262 bits, 45.8% precision, 3.67x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 9,
+        "glyph": "\u2726",
+        "name": "sym_9",
+        "is_eos": false,
+        "oklch_hue": 175.57,
+        "oklch_light": "oklch(0.54 0.165 175.57)",
+        "oklch_dark": "oklch(0.76 0.155 175.57)",
+        "utterance_frequency": 0.207,
+        "total_count": 1016,
+        "position_distribution": [
+          0.2874,
+          0.2657,
+          0.249,
+          0.1978
+        ],
+        "dominant_position": 0,
+        "top_attribute": "pattern",
+        "top_value": "ringed",
+        "mi_bits": 0.1499,
+        "all_attribute_mi_bits": {
+          "shape": 0.0225,
+          "color": 0.1182,
+          "pattern": 0.1499,
+          "size": 0.059
+        },
+        "precision": 0.3361,
+        "lift": 2.689,
+        "summary": "Tracks pattern=ringed (MI = 0.150 bits, 33.6% precision, 2.69x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 10,
+        "glyph": "\u25c9",
+        "name": "sym_10",
+        "is_eos": false,
+        "oklch_hue": 313.08,
+        "oklch_light": "oklch(0.54 0.165 313.08)",
+        "oklch_dark": "oklch(0.76 0.155 313.08)",
+        "utterance_frequency": 0.1523,
+        "total_count": 699,
+        "position_distribution": [
+          0.2489,
+          0.2818,
+          0.2475,
+          0.2217
+        ],
+        "dominant_position": 1,
+        "top_attribute": "size",
+        "top_value": "tall",
+        "mi_bits": 0.0839,
+        "all_attribute_mi_bits": {
+          "shape": 0.0625,
+          "color": 0.0787,
+          "pattern": 0.0251,
+          "size": 0.0839
+        },
+        "precision": 0.3574,
+        "lift": 2.859,
+        "summary": "Tracks size=tall (MI = 0.084 bits, 35.7% precision, 2.86x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 11,
+        "glyph": "\u2b1f",
+        "name": "sym_11",
+        "is_eos": false,
+        "oklch_hue": 90.59,
+        "oklch_light": "oklch(0.54 0.165 90.59)",
+        "oklch_dark": "oklch(0.76 0.155 90.59)",
+        "utterance_frequency": 0.2673,
+        "total_count": 1355,
+        "position_distribution": [
+          0.2037,
+          0.2421,
+          0.2893,
+          0.2649
+        ],
+        "dominant_position": 2,
+        "top_attribute": "size",
+        "top_value": "compact",
+        "mi_bits": 0.1599,
+        "all_attribute_mi_bits": {
+          "shape": 0.0297,
+          "color": 0.0657,
+          "pattern": 0.1375,
+          "size": 0.1599
+        },
+        "precision": 0.2411,
+        "lift": 1.929,
+        "summary": "Tracks size=compact (MI = 0.160 bits, 24.1% precision, 1.93x lift; peak at pos 2)."
+      },
+      {
+        "symbol_id": 12,
+        "glyph": "\u2b22",
+        "name": "sym_12",
+        "is_eos": false,
+        "oklch_hue": 228.1,
+        "oklch_light": "oklch(0.54 0.165 228.1)",
+        "oklch_dark": "oklch(0.76 0.155 228.1)",
+        "utterance_frequency": 0.2678,
+        "total_count": 1306,
+        "position_distribution": [
+          0.2956,
+          0.2282,
+          0.2511,
+          0.2251
+        ],
+        "dominant_position": 0,
+        "top_attribute": "pattern",
+        "top_value": "dotted",
+        "mi_bits": 0.2291,
+        "all_attribute_mi_bits": {
+          "shape": 0.0307,
+          "color": 0.0681,
+          "pattern": 0.2291,
+          "size": 0.1051
+        },
+        "precision": 0.2972,
+        "lift": 2.377,
+        "summary": "Tracks pattern=dotted (MI = 0.229 bits, 29.7% precision, 2.38x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 13,
+        "glyph": "\u2727",
+        "name": "sym_13",
+        "is_eos": false,
+        "oklch_hue": 5.6,
+        "oklch_light": "oklch(0.54 0.165 5.6)",
+        "oklch_dark": "oklch(0.76 0.155 5.6)",
+        "utterance_frequency": 0.2317,
+        "total_count": 1051,
+        "position_distribution": [
+          0.2854,
+          0.254,
+          0.2322,
+          0.2284
+        ],
+        "dominant_position": 0,
+        "top_attribute": "size",
+        "top_value": "medium",
+        "mi_bits": 0.1628,
+        "all_attribute_mi_bits": {
+          "shape": 0.0684,
+          "color": 0.071,
+          "pattern": 0.057,
+          "size": 0.1628
+        },
+        "precision": 0.3319,
+        "lift": 2.655,
+        "summary": "Tracks size=medium (MI = 0.163 bits, 33.2% precision, 2.66x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 14,
+        "glyph": "\u2295",
+        "name": "sym_14",
+        "is_eos": false,
+        "oklch_hue": 143.11,
+        "oklch_light": "oklch(0.54 0.165 143.11)",
+        "oklch_dark": "oklch(0.76 0.155 143.11)",
+        "utterance_frequency": 0.2021,
+        "total_count": 975,
+        "position_distribution": [
+          0.2687,
+          0.2687,
+          0.2677,
+          0.1949
+        ],
+        "dominant_position": 0,
+        "top_attribute": "size",
+        "top_value": "large",
+        "mi_bits": 0.2861,
+        "all_attribute_mi_bits": {
+          "shape": 0.0101,
+          "color": 0.0303,
+          "pattern": 0.041,
+          "size": 0.2861
+        },
+        "precision": 0.4626,
+        "lift": 3.7,
+        "summary": "Tracks size=large (MI = 0.286 bits, 46.3% precision, 3.70x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 15,
+        "glyph": "\u2297",
+        "name": "sym_15",
+        "is_eos": false,
+        "oklch_hue": 280.62,
+        "oklch_light": "oklch(0.54 0.165 280.62)",
+        "oklch_dark": "oklch(0.76 0.155 280.62)",
+        "utterance_frequency": 0.2739,
+        "total_count": 1403,
+        "position_distribution": [
+          0.2238,
+          0.2609,
+          0.2666,
+          0.2488
+        ],
+        "dominant_position": 2,
+        "top_attribute": "pattern",
+        "top_value": "chevron",
+        "mi_bits": 0.202,
+        "all_attribute_mi_bits": {
+          "shape": 0.0466,
+          "color": 0.0914,
+          "pattern": 0.202,
+          "size": 0.0707
+        },
+        "precision": 0.2763,
+        "lift": 2.21,
+        "summary": "Tracks pattern=chevron (MI = 0.202 bits, 27.6% precision, 2.21x lift; peak at pos 2)."
+      }
+    ],
+    "M6_IteratedLearning": [
+      {
+        "symbol_id": 0,
+        "glyph": "\u2298",
+        "name": "EOS",
+        "is_eos": true,
+        "oklch_hue": 250.0,
+        "oklch_light": "oklch(0.56 0.03 250)",
+        "oklch_dark": "oklch(0.68 0.03 250)",
+        "utterance_frequency": 0.0979,
+        "total_count": 401,
+        "dominant_position": 3,
+        "top_attribute": "boundary",
+        "top_value": "end_of_message",
+        "mi_bits": 0.0,
+        "precision": 1.0,
+        "lift": 1.0,
+        "summary": "End-of-sequence (<EOS>) boundary marker terminating active symbols."
+      },
+      {
+        "symbol_id": 1,
+        "glyph": "\u25c6",
+        "name": "sym_1",
+        "is_eos": false,
+        "oklch_hue": 155.51,
+        "oklch_light": "oklch(0.54 0.165 155.51)",
+        "oklch_dark": "oklch(0.76 0.155 155.51)",
+        "utterance_frequency": 0.1089,
+        "total_count": 481,
+        "position_distribution": [
+          0.264,
+          0.3763,
+          0.2204,
+          0.1393
+        ],
+        "dominant_position": 1,
+        "top_attribute": "size",
+        "top_value": "tall",
+        "mi_bits": 0.3106,
+        "all_attribute_mi_bits": {
+          "shape": 0.0036,
+          "color": 0.0089,
+          "pattern": 0.0173,
+          "size": 0.3106
+        },
+        "precision": 0.8206,
+        "lift": 6.565,
+        "summary": "Tracks size=tall (MI = 0.311 bits, 82.1% precision, 6.57x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 2,
+        "glyph": "\u25cf",
+        "name": "sym_2",
+        "is_eos": false,
+        "oklch_hue": 293.02,
+        "oklch_light": "oklch(0.54 0.165 293.02)",
+        "oklch_dark": "oklch(0.76 0.155 293.02)",
+        "utterance_frequency": 0.2639,
+        "total_count": 1345,
+        "position_distribution": [
+          0.2677,
+          0.2134,
+          0.2476,
+          0.2714
+        ],
+        "dominant_position": 3,
+        "top_attribute": "pattern",
+        "top_value": "striped",
+        "mi_bits": 0.218,
+        "all_attribute_mi_bits": {
+          "shape": 0.0068,
+          "color": 0.0882,
+          "pattern": 0.218,
+          "size": 0.0815
+        },
+        "precision": 0.37,
+        "lift": 2.96,
+        "summary": "Tracks pattern=striped (MI = 0.218 bits, 37.0% precision, 2.96x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 3,
+        "glyph": "\u25b2",
+        "name": "sym_3",
+        "is_eos": false,
+        "oklch_hue": 70.52,
+        "oklch_light": "oklch(0.54 0.165 70.52)",
+        "oklch_dark": "oklch(0.76 0.155 70.52)",
+        "utterance_frequency": 0.2642,
+        "total_count": 1300,
+        "position_distribution": [
+          0.3731,
+          0.2,
+          0.2077,
+          0.2192
+        ],
+        "dominant_position": 0,
+        "top_attribute": "pattern",
+        "top_value": "dotted",
+        "mi_bits": 0.4885,
+        "all_attribute_mi_bits": {
+          "shape": 0.0193,
+          "color": 0.0136,
+          "pattern": 0.4885,
+          "size": 0.0104
+        },
+        "precision": 0.4372,
+        "lift": 3.497,
+        "summary": "Tracks pattern=dotted (MI = 0.489 bits, 43.7% precision, 3.50x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 4,
+        "glyph": "\u25a0",
+        "name": "sym_4",
+        "is_eos": false,
+        "oklch_hue": 208.03,
+        "oklch_light": "oklch(0.54 0.165 208.03)",
+        "oklch_dark": "oklch(0.76 0.155 208.03)",
+        "utterance_frequency": 0.1631,
+        "total_count": 772,
+        "position_distribution": [
+          0.2759,
+          0.2889,
+          0.2293,
+          0.206
+        ],
+        "dominant_position": 1,
+        "top_attribute": "shape",
+        "top_value": "star",
+        "mi_bits": 0.2509,
+        "all_attribute_mi_bits": {
+          "shape": 0.2509,
+          "color": 0.0331,
+          "pattern": 0.0053,
+          "size": 0.0502
+        },
+        "precision": 0.6317,
+        "lift": 5.054,
+        "summary": "Tracks shape=star (MI = 0.251 bits, 63.2% precision, 5.05x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 5,
+        "glyph": "\u2605",
+        "name": "sym_5",
+        "is_eos": false,
+        "oklch_hue": 345.54,
+        "oklch_light": "oklch(0.54 0.165 345.54)",
+        "oklch_dark": "oklch(0.76 0.155 345.54)",
+        "utterance_frequency": 0.3171,
+        "total_count": 1525,
+        "position_distribution": [
+          0.2669,
+          0.2223,
+          0.2492,
+          0.2616
+        ],
+        "dominant_position": 0,
+        "top_attribute": "pattern",
+        "top_value": "hatched",
+        "mi_bits": 0.2178,
+        "all_attribute_mi_bits": {
+          "shape": 0.0387,
+          "color": 0.0781,
+          "pattern": 0.2178,
+          "size": 0.0532
+        },
+        "precision": 0.2972,
+        "lift": 2.377,
+        "summary": "Tracks pattern=hatched (MI = 0.218 bits, 29.7% precision, 2.38x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 6,
+        "glyph": "\u25c8",
+        "name": "sym_6",
+        "is_eos": false,
+        "oklch_hue": 123.05,
+        "oklch_light": "oklch(0.54 0.165 123.05)",
+        "oklch_dark": "oklch(0.76 0.155 123.05)",
+        "utterance_frequency": 0.3074,
+        "total_count": 1602,
+        "position_distribution": [
+          0.2909,
+          0.2553,
+          0.2228,
+          0.231
+        ],
+        "dominant_position": 0,
+        "top_attribute": "pattern",
+        "top_value": "chevron",
+        "mi_bits": 0.1661,
+        "all_attribute_mi_bits": {
+          "shape": 0.1074,
+          "color": 0.115,
+          "pattern": 0.1661,
+          "size": 0.0302
+        },
+        "precision": 0.3463,
+        "lift": 2.77,
+        "summary": "Tracks pattern=chevron (MI = 0.166 bits, 34.6% precision, 2.77x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 7,
+        "glyph": "\u25bc",
+        "name": "sym_7",
+        "is_eos": false,
+        "oklch_hue": 260.56,
+        "oklch_light": "oklch(0.54 0.165 260.56)",
+        "oklch_dark": "oklch(0.76 0.155 260.56)",
+        "utterance_frequency": 0.272,
+        "total_count": 1399,
+        "position_distribution": [
+          0.2159,
+          0.233,
+          0.2652,
+          0.2859
+        ],
+        "dominant_position": 3,
+        "top_attribute": "shape",
+        "top_value": "diamond",
+        "mi_bits": 0.1936,
+        "all_attribute_mi_bits": {
+          "shape": 0.1936,
+          "color": 0.1022,
+          "pattern": 0.0475,
+          "size": 0.0409
+        },
+        "precision": 0.3375,
+        "lift": 2.7,
+        "summary": "Tracks shape=diamond (MI = 0.194 bits, 33.8% precision, 2.70x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 8,
+        "glyph": "\u2b21",
+        "name": "sym_8",
+        "is_eos": false,
+        "oklch_hue": 38.06,
+        "oklch_light": "oklch(0.54 0.165 38.06)",
+        "oklch_dark": "oklch(0.76 0.155 38.06)",
+        "utterance_frequency": 0.1511,
+        "total_count": 722,
+        "position_distribution": [
+          0.3601,
+          0.3269,
+          0.1884,
+          0.1247
+        ],
+        "dominant_position": 0,
+        "top_attribute": "size",
+        "top_value": "compact",
+        "mi_bits": 0.2082,
+        "all_attribute_mi_bits": {
+          "shape": 0.1012,
+          "color": 0.0098,
+          "pattern": 0.0248,
+          "size": 0.2082
+        },
+        "precision": 0.622,
+        "lift": 4.976,
+        "summary": "Tracks size=compact (MI = 0.208 bits, 62.2% precision, 4.98x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 9,
+        "glyph": "\u2726",
+        "name": "sym_9",
+        "is_eos": false,
+        "oklch_hue": 175.57,
+        "oklch_light": "oklch(0.54 0.165 175.57)",
+        "oklch_dark": "oklch(0.76 0.155 175.57)",
+        "utterance_frequency": 0.1626,
+        "total_count": 778,
+        "position_distribution": [
+          0.1594,
+          0.4332,
+          0.2481,
+          0.1594
+        ],
+        "dominant_position": 1,
+        "top_attribute": "size",
+        "top_value": "tiny",
+        "mi_bits": 0.4564,
+        "all_attribute_mi_bits": {
+          "shape": 0.0047,
+          "color": 0.0061,
+          "pattern": 0.0122,
+          "size": 0.4564
+        },
+        "precision": 0.6892,
+        "lift": 5.514,
+        "summary": "Tracks size=tiny (MI = 0.456 bits, 68.9% precision, 5.51x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 10,
+        "glyph": "\u25c9",
+        "name": "sym_10",
+        "is_eos": false,
+        "oklch_hue": 313.08,
+        "oklch_light": "oklch(0.54 0.165 313.08)",
+        "oklch_dark": "oklch(0.76 0.155 313.08)",
+        "utterance_frequency": 0.1997,
+        "total_count": 944,
+        "position_distribution": [
+          0.196,
+          0.2489,
+          0.2818,
+          0.2733
+        ],
+        "dominant_position": 2,
+        "top_attribute": "size",
+        "top_value": "small",
+        "mi_bits": 0.1845,
+        "all_attribute_mi_bits": {
+          "shape": 0.0335,
+          "color": 0.081,
+          "pattern": 0.0187,
+          "size": 0.1845
+        },
+        "precision": 0.3973,
+        "lift": 3.178,
+        "summary": "Tracks size=small (MI = 0.185 bits, 39.7% precision, 3.18x lift; peak at pos 2)."
+      },
+      {
+        "symbol_id": 11,
+        "glyph": "\u2b1f",
+        "name": "sym_11",
+        "is_eos": false,
+        "oklch_hue": 90.59,
+        "oklch_light": "oklch(0.54 0.165 90.59)",
+        "oklch_dark": "oklch(0.76 0.155 90.59)",
+        "utterance_frequency": 0.2676,
+        "total_count": 1286,
+        "position_distribution": [
+          0.2302,
+          0.224,
+          0.2434,
+          0.3025
+        ],
+        "dominant_position": 3,
+        "top_attribute": "pattern",
+        "top_value": "striped",
+        "mi_bits": 0.1071,
+        "all_attribute_mi_bits": {
+          "shape": 0.0749,
+          "color": 0.0716,
+          "pattern": 0.1071,
+          "size": 0.0791
+        },
+        "precision": 0.2765,
+        "lift": 2.212,
+        "summary": "Tracks pattern=striped (MI = 0.107 bits, 27.6% precision, 2.21x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 12,
+        "glyph": "\u2b22",
+        "name": "sym_12",
+        "is_eos": false,
+        "oklch_hue": 228.1,
+        "oklch_light": "oklch(0.54 0.165 228.1)",
+        "oklch_dark": "oklch(0.76 0.155 228.1)",
+        "utterance_frequency": 0.2251,
+        "total_count": 1138,
+        "position_distribution": [
+          0.268,
+          0.2232,
+          0.225,
+          0.2838
+        ],
+        "dominant_position": 3,
+        "top_attribute": "pattern",
+        "top_value": "solid",
+        "mi_bits": 0.205,
+        "all_attribute_mi_bits": {
+          "shape": 0.0602,
+          "color": 0.0715,
+          "pattern": 0.205,
+          "size": 0.0321
+        },
+        "precision": 0.4458,
+        "lift": 3.566,
+        "summary": "Tracks pattern=solid (MI = 0.205 bits, 44.6% precision, 3.57x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 13,
+        "glyph": "\u2727",
+        "name": "sym_13",
+        "is_eos": false,
+        "oklch_hue": 5.6,
+        "oklch_light": "oklch(0.54 0.165 5.6)",
+        "oklch_dark": "oklch(0.76 0.155 5.6)",
+        "utterance_frequency": 0.1631,
+        "total_count": 720,
+        "position_distribution": [
+          0.0708,
+          0.2833,
+          0.4458,
+          0.2
+        ],
+        "dominant_position": 2,
+        "top_attribute": "shape",
+        "top_value": "triangle",
+        "mi_bits": 0.4126,
+        "all_attribute_mi_bits": {
+          "shape": 0.4126,
+          "color": 0.0081,
+          "pattern": 0.0107,
+          "size": 0.0134
+        },
+        "precision": 0.5539,
+        "lift": 4.431,
+        "summary": "Tracks shape=triangle (MI = 0.413 bits, 55.4% precision, 4.43x lift; peak at pos 2)."
+      },
+      {
+        "symbol_id": 14,
+        "glyph": "\u2295",
+        "name": "sym_14",
+        "is_eos": false,
+        "oklch_hue": 143.11,
+        "oklch_light": "oklch(0.54 0.165 143.11)",
+        "oklch_dark": "oklch(0.76 0.155 143.11)",
+        "utterance_frequency": 0.2024,
+        "total_count": 986,
+        "position_distribution": [
+          0.2809,
+          0.2505,
+          0.2495,
+          0.2191
+        ],
+        "dominant_position": 0,
+        "top_attribute": "pattern",
+        "top_value": "checkered",
+        "mi_bits": 0.1853,
+        "all_attribute_mi_bits": {
+          "shape": 0.0366,
+          "color": 0.0926,
+          "pattern": 0.1853,
+          "size": 0.059
+        },
+        "precision": 0.3522,
+        "lift": 2.818,
+        "summary": "Tracks pattern=checkered (MI = 0.185 bits, 35.2% precision, 2.82x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 15,
+        "glyph": "\u2297",
+        "name": "sym_15",
+        "is_eos": false,
+        "oklch_hue": 280.62,
+        "oklch_light": "oklch(0.54 0.165 280.62)",
+        "oklch_dark": "oklch(0.76 0.155 280.62)",
+        "utterance_frequency": 0.1318,
+        "total_count": 619,
+        "position_distribution": [
+          0.3748,
+          0.2892,
+          0.1648,
+          0.1712
+        ],
+        "dominant_position": 0,
+        "top_attribute": "shape",
+        "top_value": "circle",
+        "mi_bits": 0.2045,
+        "all_attribute_mi_bits": {
+          "shape": 0.2045,
+          "color": 0.0068,
+          "pattern": 0.026,
+          "size": 0.0556
+        },
+        "precision": 0.6574,
+        "lift": 5.259,
+        "summary": "Tracks shape=circle (MI = 0.205 bits, 65.7% precision, 5.26x lift; peak at pos 0)."
+      }
+    ],
+    "M6_IL_REINFORCE_B192": [
+      {
+        "symbol_id": 0,
+        "glyph": "\u2298",
+        "name": "EOS",
+        "is_eos": true,
+        "oklch_hue": 250.0,
+        "oklch_light": "oklch(0.56 0.03 250)",
+        "oklch_dark": "oklch(0.68 0.03 250)",
+        "utterance_frequency": 0.0,
+        "total_count": 0,
+        "dominant_position": 3,
+        "top_attribute": "boundary",
+        "top_value": "end_of_message",
+        "mi_bits": 0.0,
+        "precision": 1.0,
+        "lift": 1.0,
+        "summary": "End-of-sequence (<EOS>) boundary marker terminating active symbols."
+      },
+      {
+        "symbol_id": 1,
+        "glyph": "\u25c6",
+        "name": "sym_1",
+        "is_eos": false,
+        "oklch_hue": 155.51,
+        "oklch_light": "oklch(0.54 0.165 155.51)",
+        "oklch_dark": "oklch(0.76 0.155 155.51)",
+        "utterance_frequency": 0.3308,
+        "total_count": 1658,
+        "position_distribution": [
+          0.6013,
+          0.2696,
+          0.082,
+          0.047
+        ],
+        "dominant_position": 0,
+        "top_attribute": "color",
+        "top_value": "crimson",
+        "mi_bits": 0.2272,
+        "all_attribute_mi_bits": {
+          "shape": 0.2271,
+          "color": 0.2272,
+          "pattern": 0.2271,
+          "size": 0.0
+        },
+        "precision": 0.3779,
+        "lift": 3.023,
+        "summary": "Tracks color=crimson (MI = 0.227 bits, 37.8% precision, 3.02x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 2,
+        "glyph": "\u25cf",
+        "name": "sym_2",
+        "is_eos": false,
+        "oklch_hue": 293.02,
+        "oklch_light": "oklch(0.54 0.165 293.02)",
+        "oklch_dark": "oklch(0.76 0.155 293.02)",
+        "utterance_frequency": 0.0,
+        "total_count": 0,
+        "dominant_position": null,
+        "top_attribute": null,
+        "top_value": null,
+        "mi_bits": 0.0,
+        "precision": 0.0,
+        "lift": 0.0,
+        "summary": "Unused symbol in current lexicon."
+      },
+      {
+        "symbol_id": 3,
+        "glyph": "\u25b2",
+        "name": "sym_3",
+        "is_eos": false,
+        "oklch_hue": 70.52,
+        "oklch_light": "oklch(0.54 0.165 70.52)",
+        "oklch_dark": "oklch(0.76 0.155 70.52)",
+        "utterance_frequency": 0.4106,
+        "total_count": 2280,
+        "position_distribution": [
+          0.2246,
+          0.2408,
+          0.2276,
+          0.307
+        ],
+        "dominant_position": 3,
+        "top_attribute": "color",
+        "top_value": "cobalt",
+        "mi_bits": 0.2429,
+        "all_attribute_mi_bits": {
+          "shape": 0.0406,
+          "color": 0.2429,
+          "pattern": 0.0216,
+          "size": 0.1873
+        },
+        "precision": 0.3038,
+        "lift": 2.43,
+        "summary": "Tracks color=cobalt (MI = 0.243 bits, 30.4% precision, 2.43x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 4,
+        "glyph": "\u25a0",
+        "name": "sym_4",
+        "is_eos": false,
+        "oklch_hue": 208.03,
+        "oklch_light": "oklch(0.54 0.165 208.03)",
+        "oklch_dark": "oklch(0.76 0.155 208.03)",
+        "utterance_frequency": 0.491,
+        "total_count": 2639,
+        "position_distribution": [
+          0.18,
+          0.2368,
+          0.3066,
+          0.2766
+        ],
+        "dominant_position": 2,
+        "top_attribute": "color",
+        "top_value": "violet",
+        "mi_bits": 0.2158,
+        "all_attribute_mi_bits": {
+          "shape": 0.1026,
+          "color": 0.2158,
+          "pattern": 0.034,
+          "size": 0.1087
+        },
+        "precision": 0.2511,
+        "lift": 2.009,
+        "summary": "Tracks color=violet (MI = 0.216 bits, 25.1% precision, 2.01x lift; peak at pos 2)."
+      },
+      {
+        "symbol_id": 5,
+        "glyph": "\u2605",
+        "name": "sym_5",
+        "is_eos": false,
+        "oklch_hue": 345.54,
+        "oklch_light": "oklch(0.54 0.165 345.54)",
+        "oklch_dark": "oklch(0.76 0.155 345.54)",
+        "utterance_frequency": 0.0,
+        "total_count": 0,
+        "dominant_position": null,
+        "top_attribute": null,
+        "top_value": null,
+        "mi_bits": 0.0,
+        "precision": 0.0,
+        "lift": 0.0,
+        "summary": "Unused symbol in current lexicon."
+      },
+      {
+        "symbol_id": 6,
+        "glyph": "\u25c8",
+        "name": "sym_6",
+        "is_eos": false,
+        "oklch_hue": 123.05,
+        "oklch_light": "oklch(0.54 0.165 123.05)",
+        "oklch_dark": "oklch(0.76 0.155 123.05)",
+        "utterance_frequency": 0.1262,
+        "total_count": 622,
+        "position_distribution": [
+          0.5064,
+          0.3232,
+          0.1029,
+          0.0675
+        ],
+        "dominant_position": 0,
+        "top_attribute": "shape",
+        "top_value": "star",
+        "mi_bits": 0.5362,
+        "all_attribute_mi_bits": {
+          "shape": 0.5362,
+          "color": 0.0,
+          "pattern": 0.0,
+          "size": 0.0
+        },
+        "precision": 0.9903,
+        "lift": 7.923,
+        "summary": "Tracks shape=star (MI = 0.536 bits, 99.0% precision, 7.92x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 7,
+        "glyph": "\u25bc",
+        "name": "sym_7",
+        "is_eos": false,
+        "oklch_hue": 260.56,
+        "oklch_light": "oklch(0.54 0.165 260.56)",
+        "oklch_dark": "oklch(0.76 0.155 260.56)",
+        "utterance_frequency": 0.2458,
+        "total_count": 1037,
+        "position_distribution": [
+          0.1119,
+          0.1958,
+          0.35,
+          0.3423
+        ],
+        "dominant_position": 2,
+        "top_attribute": "shape",
+        "top_value": "square",
+        "mi_bits": 0.1492,
+        "all_attribute_mi_bits": {
+          "shape": 0.1492,
+          "color": 0.0499,
+          "pattern": 0.0558,
+          "size": 0.1257
+        },
+        "precision": 0.3436,
+        "lift": 2.749,
+        "summary": "Tracks shape=square (MI = 0.149 bits, 34.4% precision, 2.75x lift; peak at pos 2)."
+      },
+      {
+        "symbol_id": 8,
+        "glyph": "\u2b21",
+        "name": "sym_8",
+        "is_eos": false,
+        "oklch_hue": 38.06,
+        "oklch_light": "oklch(0.54 0.165 38.06)",
+        "oklch_dark": "oklch(0.76 0.155 38.06)",
+        "utterance_frequency": 0.3125,
+        "total_count": 1433,
+        "position_distribution": [
+          0.2854,
+          0.1528,
+          0.2435,
+          0.3182
+        ],
+        "dominant_position": 3,
+        "top_attribute": "color",
+        "top_value": "coral",
+        "mi_bits": 0.3005,
+        "all_attribute_mi_bits": {
+          "shape": 0.0357,
+          "color": 0.3005,
+          "pattern": 0.0659,
+          "size": 0.0428
+        },
+        "precision": 0.3977,
+        "lift": 3.181,
+        "summary": "Tracks color=coral (MI = 0.301 bits, 39.8% precision, 3.18x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 9,
+        "glyph": "\u2726",
+        "name": "sym_9",
+        "is_eos": false,
+        "oklch_hue": 175.57,
+        "oklch_light": "oklch(0.54 0.165 175.57)",
+        "oklch_dark": "oklch(0.76 0.155 175.57)",
+        "utterance_frequency": 0.3191,
+        "total_count": 1415,
+        "position_distribution": [
+          0.1201,
+          0.2488,
+          0.318,
+          0.3131
+        ],
+        "dominant_position": 2,
+        "top_attribute": "shape",
+        "top_value": "hexagon",
+        "mi_bits": 0.2411,
+        "all_attribute_mi_bits": {
+          "shape": 0.2411,
+          "color": 0.1297,
+          "pattern": 0.0141,
+          "size": 0.0803
+        },
+        "precision": 0.3741,
+        "lift": 2.993,
+        "summary": "Tracks shape=hexagon (MI = 0.241 bits, 37.4% precision, 2.99x lift; peak at pos 2)."
+      },
+      {
+        "symbol_id": 10,
+        "glyph": "\u25c9",
+        "name": "sym_10",
+        "is_eos": false,
+        "oklch_hue": 313.08,
+        "oklch_light": "oklch(0.54 0.165 313.08)",
+        "oklch_dark": "oklch(0.76 0.155 313.08)",
+        "utterance_frequency": 0.2368,
+        "total_count": 1048,
+        "position_distribution": [
+          0.1975,
+          0.4122,
+          0.2977,
+          0.0926
+        ],
+        "dominant_position": 1,
+        "top_attribute": "size",
+        "top_value": "broad",
+        "mi_bits": 0.3015,
+        "all_attribute_mi_bits": {
+          "shape": 0.2966,
+          "color": 0.0002,
+          "pattern": 0.0001,
+          "size": 0.3015
+        },
+        "precision": 0.5258,
+        "lift": 4.206,
+        "summary": "Tracks size=broad (MI = 0.301 bits, 52.6% precision, 4.21x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 11,
+        "glyph": "\u2b1f",
+        "name": "sym_11",
+        "is_eos": false,
+        "oklch_hue": 90.59,
+        "oklch_light": "oklch(0.54 0.165 90.59)",
+        "oklch_dark": "oklch(0.76 0.155 90.59)",
+        "utterance_frequency": 0.0,
+        "total_count": 0,
+        "dominant_position": null,
+        "top_attribute": null,
+        "top_value": null,
+        "mi_bits": 0.0,
+        "precision": 0.0,
+        "lift": 0.0,
+        "summary": "Unused symbol in current lexicon."
+      },
+      {
+        "symbol_id": 12,
+        "glyph": "\u2b22",
+        "name": "sym_12",
+        "is_eos": false,
+        "oklch_hue": 228.1,
+        "oklch_light": "oklch(0.54 0.165 228.1)",
+        "oklch_dark": "oklch(0.76 0.155 228.1)",
+        "utterance_frequency": 0.3254,
+        "total_count": 1747,
+        "position_distribution": [
+          0.1145,
+          0.2026,
+          0.32,
+          0.3629
+        ],
+        "dominant_position": 3,
+        "top_attribute": "pattern",
+        "top_value": "grid",
+        "mi_bits": 0.2058,
+        "all_attribute_mi_bits": {
+          "shape": 0.0637,
+          "color": 0.1119,
+          "pattern": 0.2058,
+          "size": 0.0497
+        },
+        "precision": 0.3068,
+        "lift": 2.455,
+        "summary": "Tracks pattern=grid (MI = 0.206 bits, 30.7% precision, 2.45x lift; peak at pos 3)."
+      },
+      {
+        "symbol_id": 13,
+        "glyph": "\u2727",
+        "name": "sym_13",
+        "is_eos": false,
+        "oklch_hue": 5.6,
+        "oklch_light": "oklch(0.54 0.165 5.6)",
+        "oklch_dark": "oklch(0.76 0.155 5.6)",
+        "utterance_frequency": 0.2522,
+        "total_count": 1199,
+        "position_distribution": [
+          0.352,
+          0.151,
+          0.2235,
+          0.2736
+        ],
+        "dominant_position": 0,
+        "top_attribute": "color",
+        "top_value": "ochre",
+        "mi_bits": 0.3235,
+        "all_attribute_mi_bits": {
+          "shape": 0.0236,
+          "color": 0.3235,
+          "pattern": 0.0481,
+          "size": 0.0271
+        },
+        "precision": 0.4956,
+        "lift": 3.965,
+        "summary": "Tracks color=ochre (MI = 0.323 bits, 49.6% precision, 3.97x lift; peak at pos 0)."
+      },
+      {
+        "symbol_id": 14,
+        "glyph": "\u2295",
+        "name": "sym_14",
+        "is_eos": false,
+        "oklch_hue": 143.11,
+        "oklch_light": "oklch(0.54 0.165 143.11)",
+        "oklch_dark": "oklch(0.76 0.155 143.11)",
+        "utterance_frequency": 0.2629,
+        "total_count": 1306,
+        "position_distribution": [
+          0.209,
+          0.4081,
+          0.2044,
+          0.1784
+        ],
+        "dominant_position": 1,
+        "top_attribute": "shape",
+        "top_value": "triangle",
+        "mi_bits": 0.7539,
+        "all_attribute_mi_bits": {
+          "shape": 0.7539,
+          "color": 0.0003,
+          "pattern": 0.0009,
+          "size": 0.0014
+        },
+        "precision": 0.4735,
+        "lift": 3.788,
+        "summary": "Tracks shape=triangle (MI = 0.754 bits, 47.4% precision, 3.79x lift; peak at pos 1)."
+      },
+      {
+        "symbol_id": 15,
+        "glyph": "\u2297",
+        "name": "sym_15",
+        "is_eos": false,
+        "oklch_hue": 280.62,
+        "oklch_light": "oklch(0.54 0.165 280.62)",
+        "oklch_dark": "oklch(0.76 0.155 280.62)",
+        "utterance_frequency": 0.0,
+        "total_count": 0,
+        "dominant_position": null,
+        "top_attribute": null,
+        "top_value": null,
+        "mi_bits": 0.0,
+        "precision": 0.0,
+        "lift": 0.0,
+        "summary": "Unused symbol in current lexicon."
+      }
+    ]
+  },
+  "symbol_legend_tier_b_m6": [
+    {
+      "symbol_id": 0,
+      "glyph": "\u2298",
+      "name": "EOS",
+      "is_eos": true,
+      "oklch_hue": 250.0,
+      "oklch_light": "oklch(0.56 0.03 250)",
+      "oklch_dark": "oklch(0.68 0.03 250)",
+      "utterance_frequency": 0.0,
+      "total_count": 0,
+      "dominant_position": 3,
+      "top_attribute": "boundary",
+      "top_value": "end_of_message",
+      "mi_bits": 0.0,
+      "precision": 1.0,
+      "lift": 1.0,
+      "summary": "End-of-sequence (<EOS>) boundary marker terminating active symbols."
+    },
+    {
+      "symbol_id": 1,
+      "glyph": "\u25c6",
+      "name": "sym_1",
+      "is_eos": false,
+      "oklch_hue": 155.51,
+      "oklch_light": "oklch(0.54 0.165 155.51)",
+      "oklch_dark": "oklch(0.76 0.155 155.51)",
+      "utterance_frequency": 0.165,
+      "total_count": 72,
+      "position_distribution": [
+        0.25,
+        0.25,
+        0.1944,
+        0.3056
+      ],
+      "dominant_position": 3,
+      "top_attribute": "back_pattern",
+      "top_value": "striped",
+      "mi_bits": 0.1796,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.1625,
+        "bill_shape": 0.1578,
+        "breast_pattern": 0.0463,
+        "back_pattern": 0.1796,
+        "belly_pattern": 0.0206,
+        "throat_color": 0.0966,
+        "breast_color": 0.096
+      },
+      "precision": 0.6364,
+      "lift": 3.535,
+      "summary": "Tracks back_pattern=striped (MI = 0.180 bits, 63.6% precision, 3.54x lift; peak at pos 3)."
+    },
+    {
+      "symbol_id": 2,
+      "glyph": "\u25cf",
+      "name": "sym_2",
+      "is_eos": false,
+      "oklch_hue": 293.02,
+      "oklch_light": "oklch(0.54 0.165 293.02)",
+      "oklch_dark": "oklch(0.76 0.155 293.02)",
+      "utterance_frequency": 0.145,
+      "total_count": 45,
+      "position_distribution": [
+        0.2667,
+        0.2,
+        0.1333,
+        0.4
+      ],
+      "dominant_position": 3,
+      "top_attribute": "bill_shape",
+      "top_value": "dagger",
+      "mi_bits": 0.1372,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0407,
+        "bill_shape": 0.1372,
+        "breast_pattern": 0.0117,
+        "back_pattern": 0.0063,
+        "belly_pattern": 0.0275,
+        "throat_color": 0.1345,
+        "breast_color": 0.1328
+      },
+      "precision": 0.3103,
+      "lift": 2.956,
+      "summary": "Tracks bill_shape=dagger (MI = 0.137 bits, 31.0% precision, 2.96x lift; peak at pos 3)."
+    },
+    {
+      "symbol_id": 3,
+      "glyph": "\u25b2",
+      "name": "sym_3",
+      "is_eos": false,
+      "oklch_hue": 70.52,
+      "oklch_light": "oklch(0.54 0.165 70.52)",
+      "oklch_dark": "oklch(0.76 0.155 70.52)",
+      "utterance_frequency": 0.105,
+      "total_count": 34,
+      "position_distribution": [
+        0.1765,
+        0.2941,
+        0.2059,
+        0.3235
+      ],
+      "dominant_position": 3,
+      "top_attribute": "belly_pattern",
+      "top_value": "solid",
+      "mi_bits": 0.0475,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0422,
+        "bill_shape": 0.0402,
+        "breast_pattern": 0.0451,
+        "back_pattern": 0.0384,
+        "belly_pattern": 0.0475,
+        "throat_color": 0.0231,
+        "breast_color": 0.0458
+      },
+      "precision": 0.619,
+      "lift": 0.774,
+      "summary": "Tracks belly_pattern=solid (MI = 0.048 bits, 61.9% precision, 0.77x lift; peak at pos 3)."
+    },
+    {
+      "symbol_id": 4,
+      "glyph": "\u25a0",
+      "name": "sym_4",
+      "is_eos": false,
+      "oklch_hue": 208.03,
+      "oklch_light": "oklch(0.54 0.165 208.03)",
+      "oklch_dark": "oklch(0.76 0.155 208.03)",
+      "utterance_frequency": 0.185,
+      "total_count": 42,
+      "position_distribution": [
+        0.2857,
+        0.2143,
+        0.3571,
+        0.1429
+      ],
+      "dominant_position": 2,
+      "top_attribute": "breast_color",
+      "top_value": "yellow",
+      "mi_bits": 0.2764,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0772,
+        "bill_shape": 0.1175,
+        "breast_pattern": 0.0199,
+        "back_pattern": 0.0724,
+        "belly_pattern": 0.0184,
+        "throat_color": 0.2429,
+        "breast_color": 0.2764
+      },
+      "precision": 0.5405,
+      "lift": 3.861,
+      "summary": "Tracks breast_color=yellow (MI = 0.276 bits, 54.1% precision, 3.86x lift; peak at pos 2)."
+    },
+    {
+      "symbol_id": 5,
+      "glyph": "\u2605",
+      "name": "sym_5",
+      "is_eos": false,
+      "oklch_hue": 345.54,
+      "oklch_light": "oklch(0.54 0.165 345.54)",
+      "oklch_dark": "oklch(0.76 0.155 345.54)",
+      "utterance_frequency": 0.11,
+      "total_count": 42,
+      "position_distribution": [
+        0.2143,
+        0.381,
+        0.2381,
+        0.1667
+      ],
+      "dominant_position": 1,
+      "top_attribute": "bill_shape",
+      "top_value": "hooked_seabird",
+      "mi_bits": 0.248,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0398,
+        "bill_shape": 0.248,
+        "breast_pattern": 0.0181,
+        "back_pattern": 0.0168,
+        "belly_pattern": 0.0084,
+        "throat_color": 0.0605,
+        "breast_color": 0.0762
+      },
+      "precision": 0.5,
+      "lift": 6.25,
+      "summary": "Tracks bill_shape=hooked_seabird (MI = 0.248 bits, 50.0% precision, 6.25x lift; peak at pos 1)."
+    },
+    {
+      "symbol_id": 6,
+      "glyph": "\u25c8",
+      "name": "sym_6",
+      "is_eos": false,
+      "oklch_hue": 123.05,
+      "oklch_light": "oklch(0.54 0.165 123.05)",
+      "oklch_dark": "oklch(0.76 0.155 123.05)",
+      "utterance_frequency": 0.085,
+      "total_count": 30,
+      "position_distribution": [
+        0.2,
+        0.2667,
+        0.4,
+        0.1333
+      ],
+      "dominant_position": 2,
+      "top_attribute": "bill_shape",
+      "top_value": "hooked_seabird",
+      "mi_bits": 0.1343,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0846,
+        "bill_shape": 0.1343,
+        "breast_pattern": 0.038,
+        "back_pattern": 0.036,
+        "belly_pattern": 0.0288,
+        "throat_color": 0.0758,
+        "breast_color": 0.0786
+      },
+      "precision": 0.4118,
+      "lift": 5.147,
+      "summary": "Tracks bill_shape=hooked_seabird (MI = 0.134 bits, 41.2% precision, 5.15x lift; peak at pos 2)."
+    },
+    {
+      "symbol_id": 7,
+      "glyph": "\u25bc",
+      "name": "sym_7",
+      "is_eos": false,
+      "oklch_hue": 260.56,
+      "oklch_light": "oklch(0.54 0.165 260.56)",
+      "oklch_dark": "oklch(0.76 0.155 260.56)",
+      "utterance_frequency": 0.1,
+      "total_count": 53,
+      "position_distribution": [
+        0.2453,
+        0.2453,
+        0.2264,
+        0.283
+      ],
+      "dominant_position": 3,
+      "top_attribute": "bill_shape",
+      "top_value": "all-purpose",
+      "mi_bits": 0.1206,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0107,
+        "bill_shape": 0.1206,
+        "breast_pattern": 0.0001,
+        "back_pattern": 0.0107,
+        "belly_pattern": 0.0025,
+        "throat_color": 0.0526,
+        "breast_color": 0.0317
+      },
+      "precision": 0.4,
+      "lift": 0.842,
+      "summary": "Tracks bill_shape=all-purpose (MI = 0.121 bits, 40.0% precision, 0.84x lift; peak at pos 3)."
+    },
+    {
+      "symbol_id": 8,
+      "glyph": "\u2b21",
+      "name": "sym_8",
+      "is_eos": false,
+      "oklch_hue": 38.06,
+      "oklch_light": "oklch(0.54 0.165 38.06)",
+      "oklch_dark": "oklch(0.76 0.155 38.06)",
+      "utterance_frequency": 0.18,
+      "total_count": 66,
+      "position_distribution": [
+        0.2576,
+        0.3333,
+        0.2273,
+        0.1818
+      ],
+      "dominant_position": 1,
+      "top_attribute": "throat_color",
+      "top_value": "white",
+      "mi_bits": 0.0918,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0453,
+        "bill_shape": 0.0773,
+        "breast_pattern": 0.0473,
+        "back_pattern": 0.0536,
+        "belly_pattern": 0.0254,
+        "throat_color": 0.0918,
+        "breast_color": 0.0705
+      },
+      "precision": 0.4722,
+      "lift": 1.211,
+      "summary": "Tracks throat_color=white (MI = 0.092 bits, 47.2% precision, 1.21x lift; peak at pos 1)."
+    },
+    {
+      "symbol_id": 9,
+      "glyph": "\u2726",
+      "name": "sym_9",
+      "is_eos": false,
+      "oklch_hue": 175.57,
+      "oklch_light": "oklch(0.54 0.165 175.57)",
+      "oklch_dark": "oklch(0.76 0.155 175.57)",
+      "utterance_frequency": 0.185,
+      "total_count": 51,
+      "position_distribution": [
+        0.1765,
+        0.1961,
+        0.3333,
+        0.2941
+      ],
+      "dominant_position": 2,
+      "top_attribute": "bill_shape",
+      "top_value": "all-purpose",
+      "mi_bits": 0.1623,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.104,
+        "bill_shape": 0.1623,
+        "breast_pattern": 0.037,
+        "back_pattern": 0.0748,
+        "belly_pattern": 0.0315,
+        "throat_color": 0.0986,
+        "breast_color": 0.1142
+      },
+      "precision": 0.4054,
+      "lift": 0.853,
+      "summary": "Tracks bill_shape=all-purpose (MI = 0.162 bits, 40.5% precision, 0.85x lift; peak at pos 2)."
+    },
+    {
+      "symbol_id": 10,
+      "glyph": "\u25c9",
+      "name": "sym_10",
+      "is_eos": false,
+      "oklch_hue": 313.08,
+      "oklch_light": "oklch(0.54 0.165 313.08)",
+      "oklch_dark": "oklch(0.76 0.155 313.08)",
+      "utterance_frequency": 0.05,
+      "total_count": 27,
+      "position_distribution": [
+        0.1852,
+        0.2593,
+        0.2593,
+        0.2963
+      ],
+      "dominant_position": 3,
+      "top_attribute": "bill_shape",
+      "top_value": "all-purpose",
+      "mi_bits": 0.0558,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0314,
+        "bill_shape": 0.0558,
+        "breast_pattern": 0.0123,
+        "back_pattern": 0.0278,
+        "belly_pattern": 0.0082,
+        "throat_color": 0.0463,
+        "breast_color": 0.0317
+      },
+      "precision": 1.0,
+      "lift": 2.105,
+      "summary": "Tracks bill_shape=all-purpose (MI = 0.056 bits, 100.0% precision, 2.11x lift; peak at pos 3)."
+    },
+    {
+      "symbol_id": 11,
+      "glyph": "\u2b1f",
+      "name": "sym_11",
+      "is_eos": false,
+      "oklch_hue": 90.59,
+      "oklch_light": "oklch(0.54 0.165 90.59)",
+      "oklch_dark": "oklch(0.76 0.155 90.59)",
+      "utterance_frequency": 0.145,
+      "total_count": 41,
+      "position_distribution": [
+        0.2439,
+        0.2195,
+        0.1951,
+        0.3415
+      ],
+      "dominant_position": 3,
+      "top_attribute": "wing_pattern",
+      "top_value": "striped",
+      "mi_bits": 0.0984,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0984,
+        "bill_shape": 0.0975,
+        "breast_pattern": 0.0227,
+        "back_pattern": 0.0535,
+        "belly_pattern": 0.0135,
+        "throat_color": 0.091,
+        "breast_color": 0.0713
+      },
+      "precision": 0.5172,
+      "lift": 2.249,
+      "summary": "Tracks wing_pattern=striped (MI = 0.098 bits, 51.7% precision, 2.25x lift; peak at pos 3)."
+    },
+    {
+      "symbol_id": 12,
+      "glyph": "\u2b22",
+      "name": "sym_12",
+      "is_eos": false,
+      "oklch_hue": 228.1,
+      "oklch_light": "oklch(0.54 0.165 228.1)",
+      "oklch_dark": "oklch(0.76 0.155 228.1)",
+      "utterance_frequency": 0.165,
+      "total_count": 58,
+      "position_distribution": [
+        0.2414,
+        0.3448,
+        0.2759,
+        0.1379
+      ],
+      "dominant_position": 1,
+      "top_attribute": "throat_color",
+      "top_value": "black",
+      "mi_bits": 0.2268,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0283,
+        "bill_shape": 0.054,
+        "breast_pattern": 0.0065,
+        "back_pattern": 0.0306,
+        "belly_pattern": 0.0008,
+        "throat_color": 0.2268,
+        "breast_color": 0.2245
+      },
+      "precision": 0.6364,
+      "lift": 2.893,
+      "summary": "Tracks throat_color=black (MI = 0.227 bits, 63.6% precision, 2.89x lift; peak at pos 1)."
+    },
+    {
+      "symbol_id": 13,
+      "glyph": "\u2727",
+      "name": "sym_13",
+      "is_eos": false,
+      "oklch_hue": 5.6,
+      "oklch_light": "oklch(0.54 0.165 5.6)",
+      "oklch_dark": "oklch(0.76 0.155 5.6)",
+      "utterance_frequency": 0.085,
+      "total_count": 27,
+      "position_distribution": [
+        0.3704,
+        0.1111,
+        0.2593,
+        0.2593
+      ],
+      "dominant_position": 0,
+      "top_attribute": "throat_color",
+      "top_value": "white",
+      "mi_bits": 0.0641,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0473,
+        "bill_shape": 0.0451,
+        "breast_pattern": 0.0275,
+        "back_pattern": 0.036,
+        "belly_pattern": 0.0284,
+        "throat_color": 0.0641,
+        "breast_color": 0.037
+      },
+      "precision": 0.5294,
+      "lift": 1.357,
+      "summary": "Tracks throat_color=white (MI = 0.064 bits, 52.9% precision, 1.36x lift; peak at pos 0)."
+    },
+    {
+      "symbol_id": 14,
+      "glyph": "\u2295",
+      "name": "sym_14",
+      "is_eos": false,
+      "oklch_hue": 143.11,
+      "oklch_light": "oklch(0.54 0.165 143.11)",
+      "oklch_dark": "oklch(0.76 0.155 143.11)",
+      "utterance_frequency": 0.13,
+      "total_count": 42,
+      "position_distribution": [
+        0.1905,
+        0.1905,
+        0.3571,
+        0.2619
+      ],
+      "dominant_position": 2,
+      "top_attribute": "breast_pattern",
+      "top_value": "striped",
+      "mi_bits": 0.1555,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0626,
+        "bill_shape": 0.0669,
+        "breast_pattern": 0.1555,
+        "back_pattern": 0.0506,
+        "belly_pattern": 0.1497,
+        "throat_color": 0.0486,
+        "breast_color": 0.0792
+      },
+      "precision": 0.4615,
+      "lift": 4.396,
+      "summary": "Tracks breast_pattern=striped (MI = 0.155 bits, 46.2% precision, 4.40x lift; peak at pos 2)."
+    },
+    {
+      "symbol_id": 15,
+      "glyph": "\u2297",
+      "name": "sym_15",
+      "is_eos": false,
+      "oklch_hue": 280.62,
+      "oklch_light": "oklch(0.54 0.165 280.62)",
+      "oklch_dark": "oklch(0.76 0.155 280.62)",
+      "utterance_frequency": 0.11,
+      "total_count": 28,
+      "position_distribution": [
+        0.25,
+        0.1429,
+        0.1786,
+        0.4286
+      ],
+      "dominant_position": 3,
+      "top_attribute": "bill_shape",
+      "top_value": "hooked_seabird",
+      "mi_bits": 0.1112,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0759,
+        "bill_shape": 0.1112,
+        "breast_pattern": 0.0338,
+        "back_pattern": 0.026,
+        "belly_pattern": 0.0306,
+        "throat_color": 0.0726,
+        "breast_color": 0.0311
+      },
+      "precision": 0.3636,
+      "lift": 4.545,
+      "summary": "Tracks bill_shape=hooked_seabird (MI = 0.111 bits, 36.4% precision, 4.55x lift; peak at pos 3)."
+    },
+    {
+      "symbol_id": 16,
+      "glyph": "\u27d0",
+      "name": "sym_16",
+      "is_eos": false,
+      "oklch_hue": 58.13,
+      "oklch_light": "oklch(0.54 0.165 58.13)",
+      "oklch_dark": "oklch(0.76 0.155 58.13)",
+      "utterance_frequency": 0.175,
+      "total_count": 48,
+      "position_distribution": [
+        0.25,
+        0.2292,
+        0.25,
+        0.2708
+      ],
+      "dominant_position": 3,
+      "top_attribute": "breast_color",
+      "top_value": "yellow",
+      "mi_bits": 0.186,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.03,
+        "bill_shape": 0.1659,
+        "breast_pattern": 0.0283,
+        "back_pattern": 0.067,
+        "belly_pattern": 0.0205,
+        "throat_color": 0.1273,
+        "breast_color": 0.186
+      },
+      "precision": 0.5429,
+      "lift": 3.878,
+      "summary": "Tracks breast_color=yellow (MI = 0.186 bits, 54.3% precision, 3.88x lift; peak at pos 3)."
+    },
+    {
+      "symbol_id": 17,
+      "glyph": "\u23e3",
+      "name": "sym_17",
+      "is_eos": false,
+      "oklch_hue": 195.64,
+      "oklch_light": "oklch(0.54 0.165 195.64)",
+      "oklch_dark": "oklch(0.76 0.155 195.64)",
+      "utterance_frequency": 0.095,
+      "total_count": 37,
+      "position_distribution": [
+        0.4054,
+        0.2703,
+        0.1622,
+        0.1622
+      ],
+      "dominant_position": 0,
+      "top_attribute": "wing_pattern",
+      "top_value": "spotted",
+      "mi_bits": 0.1066,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.1066,
+        "bill_shape": 0.031,
+        "breast_pattern": 0.0415,
+        "back_pattern": 0.08,
+        "belly_pattern": 0.0411,
+        "throat_color": 0.0934,
+        "breast_color": 0.0994
+      },
+      "precision": 0.4211,
+      "lift": 5.614,
+      "summary": "Tracks wing_pattern=spotted (MI = 0.107 bits, 42.1% precision, 5.61x lift; peak at pos 0)."
+    },
+    {
+      "symbol_id": 18,
+      "glyph": "\u25d2",
+      "name": "sym_18",
+      "is_eos": false,
+      "oklch_hue": 333.14,
+      "oklch_light": "oklch(0.54 0.165 333.14)",
+      "oklch_dark": "oklch(0.76 0.155 333.14)",
+      "utterance_frequency": 0.095,
+      "total_count": 24,
+      "position_distribution": [
+        0.3333,
+        0.2917,
+        0.1667,
+        0.2083
+      ],
+      "dominant_position": 0,
+      "top_attribute": "throat_color",
+      "top_value": "yellow",
+      "mi_bits": 0.1029,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0446,
+        "bill_shape": 0.0303,
+        "breast_pattern": 0.0282,
+        "back_pattern": 0.0397,
+        "belly_pattern": 0.0231,
+        "throat_color": 0.1029,
+        "breast_color": 0.1008
+      },
+      "precision": 0.3684,
+      "lift": 3.07,
+      "summary": "Tracks throat_color=yellow (MI = 0.103 bits, 36.8% precision, 3.07x lift; peak at pos 0)."
+    },
+    {
+      "symbol_id": 19,
+      "glyph": "\u25d3",
+      "name": "sym_19",
+      "is_eos": false,
+      "oklch_hue": 110.65,
+      "oklch_light": "oklch(0.54 0.165 110.65)",
+      "oklch_dark": "oklch(0.76 0.155 110.65)",
+      "utterance_frequency": 0.1,
+      "total_count": 33,
+      "position_distribution": [
+        0.2727,
+        0.1818,
+        0.3636,
+        0.1818
+      ],
+      "dominant_position": 2,
+      "top_attribute": "bill_shape",
+      "top_value": "cone",
+      "mi_bits": 0.1074,
+      "all_attribute_mi_bits": {
+        "wing_pattern": 0.0491,
+        "bill_shape": 0.1074,
+        "breast_pattern": 0.0349,
+        "back_pattern": 0.0189,
+        "belly_pattern": 0.0241,
+        "throat_color": 0.019,
+        "breast_color": 0.0327
+      },
+      "precision": 0.75,
+      "lift": 3.0,
+      "summary": "Tracks bill_shape=cone (MI = 0.107 bits, 75.0% precision, 3.00x lift; peak at pos 2)."
+    }
+  ],
+  "compositional_template_fit": {
+    "M1_REINFORCE": {
+      "single_factor_slot_token_acc": 0.2402,
+      "single_factor_exact_msg_acc": 0.0,
+      "additive_template_token_acc": 0.4535,
+      "additive_template_exact_msg_acc": 0.0342,
+      "additive_entropy_explained_r2": 0.4239,
+      "per_position_additive_r2": [
+        0.7884,
+        0.3996,
+        0.267,
+        0.2406
+      ],
+      "best_single_factor_per_position": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "M2_Gumbel": {
+      "single_factor_slot_token_acc": 0.1852,
+      "single_factor_exact_msg_acc": 0.0,
+      "additive_template_token_acc": 0.4095,
+      "additive_template_exact_msg_acc": 0.0073,
+      "additive_entropy_explained_r2": 0.4215,
+      "per_position_additive_r2": [
+        0.8571,
+        0.3954,
+        0.2382,
+        0.1954
+      ],
+      "best_single_factor_per_position": [
+        1,
+        3,
+        3,
+        3
+      ]
+    },
+    "M5_Pop_N4_Reset": {
+      "single_factor_slot_token_acc": 0.2078,
+      "single_factor_exact_msg_acc": 0.0,
+      "additive_template_token_acc": 0.4322,
+      "additive_template_exact_msg_acc": 0.0098,
+      "additive_entropy_explained_r2": 0.4375,
+      "per_position_additive_r2": [
+        0.8254,
+        0.3956,
+        0.2822,
+        0.2467
+      ],
+      "best_single_factor_per_position": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "M6_IteratedLearning": {
+      "single_factor_slot_token_acc": 0.2818,
+      "single_factor_exact_msg_acc": 0.0049,
+      "additive_template_token_acc": 0.4731,
+      "additive_template_exact_msg_acc": 0.0367,
+      "additive_entropy_explained_r2": 0.4836,
+      "per_position_additive_r2": [
+        0.8566,
+        0.4593,
+        0.3357,
+        0.2826
+      ],
+      "best_single_factor_per_position": [
+        2,
+        3,
+        0,
+        0
+      ]
+    },
+    "M6_IL_REINFORCE_B192": {
+      "single_factor_slot_token_acc": 0.3551,
+      "single_factor_exact_msg_acc": 0.0122,
+      "additive_template_token_acc": 0.5422,
+      "additive_template_exact_msg_acc": 0.0538,
+      "additive_entropy_explained_r2": 0.4804,
+      "per_position_additive_r2": [
+        0.9003,
+        0.5096,
+        0.3166,
+        0.1949
+      ],
+      "best_single_factor_per_position": [
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "homonym_and_synonym_analysis": {
+    "M1_REINFORCE": {
+      "num_distinct_messages": 2127,
+      "num_homonym_messages": 855,
+      "mean_homonym_hamming_distance": 2.6454,
+      "random_pair_hamming_distance": 3.5007,
+      "homonym_locality_ratio": 0.7557,
+      "stochastic_synonymy_mean": 6.8743,
+      "homonym_examples": [
+        {
+          "message": [
+            10
+          ],
+          "num_meanings": 36,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 2.214
+        },
+        {
+          "message": [
+            4,
+            11,
+            4,
+            1
+          ],
+          "num_meanings": 28,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 2.989
+        },
+        {
+          "message": [],
+          "num_meanings": 22,
+          "exact_shared_factor_indices": [
+            1
+          ],
+          "mean_pairwise_hamming": 2.134
+        },
+        {
+          "message": [
+            10,
+            11,
+            10
+          ],
+          "num_meanings": 16,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 2.525
+        },
+        {
+          "message": [
+            15,
+            7,
+            2,
+            15
+          ],
+          "num_meanings": 16,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 3.108
+        }
+      ],
+      "synonym_examples": [
+        {
+          "object_index": 0,
+          "factors": [
+            2,
+            2,
+            5,
+            4
+          ],
+          "distinct_utterances": [
+            [
+              2,
+              2,
+              13,
+              15
+            ],
+            [
+              2,
+              8,
+              15,
+              2
+            ],
+            [
+              2,
+              8,
+              15,
+              10
+            ],
+            [
+              2,
+              8,
+              15,
+              14
+            ]
+          ]
+        },
+        {
+          "object_index": 1,
+          "factors": [
+            4,
+            3,
+            1,
+            6
+          ],
+          "distinct_utterances": [
+            [
+              10,
+              1,
+              6,
+              12
+            ],
+            [
+              10,
+              11,
+              12,
+              1
+            ],
+            [
+              10,
+              11,
+              12,
+              2
+            ],
+            [
+              10,
+              11,
+              12,
+              3
+            ]
+          ]
+        },
+        {
+          "object_index": 2,
+          "factors": [
+            7,
+            5,
+            6,
+            2
+          ],
+          "distinct_utterances": [
+            [
+              3,
+              1,
+              1
+            ],
+            [
+              3,
+              1,
+              5,
+              10
+            ],
+            [
+              3,
+              1,
+              8,
+              11
+            ],
+            [
+              3,
+              1,
+              14,
+              7
+            ]
+          ]
+        },
+        {
+          "object_index": 3,
+          "factors": [
+            6,
+            2,
+            3,
+            7
+          ],
+          "distinct_utterances": [
+            [
+              2,
+              15,
+              8,
+              7
+            ],
+            [
+              7,
+              13,
+              9,
+              8
+            ],
+            [
+              8,
+              5,
+              8,
+              15
+            ],
+            [
+              8,
+              5,
+              15,
+              8
+            ]
+          ]
+        },
+        {
+          "object_index": 4,
+          "factors": [
+            7,
+            7,
+            7,
+            1
+          ],
+          "distinct_utterances": [
+            [
+              4,
+              1,
+              10,
+              12
+            ],
+            [
+              12,
+              1,
+              1,
+              4
+            ],
+            [
+              12,
+              1,
+              3,
+              6
+            ],
+            [
+              12,
+              1,
+              4,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "M2_Gumbel": {
+      "num_distinct_messages": 3283,
+      "num_homonym_messages": 617,
+      "mean_homonym_hamming_distance": 2.077,
+      "random_pair_hamming_distance": 3.5007,
+      "homonym_locality_ratio": 0.5933,
+      "stochastic_synonymy_mean": 7.2729,
+      "homonym_examples": [
+        {
+          "message": [
+            2,
+            10
+          ],
+          "num_meanings": 8,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 2.643
+        },
+        {
+          "message": [
+            2,
+            13
+          ],
+          "num_meanings": 6,
+          "exact_shared_factor_indices": [
+            0,
+            1
+          ],
+          "mean_pairwise_hamming": 1.6
+        },
+        {
+          "message": [
+            4,
+            4,
+            15,
+            7
+          ],
+          "num_meanings": 6,
+          "exact_shared_factor_indices": [
+            3
+          ],
+          "mean_pairwise_hamming": 1.933
+        },
+        {
+          "message": [
+            3,
+            2,
+            5,
+            15
+          ],
+          "num_meanings": 5,
+          "exact_shared_factor_indices": [
+            1
+          ],
+          "mean_pairwise_hamming": 1.9
+        },
+        {
+          "message": [
+            14,
+            3,
+            8,
+            14
+          ],
+          "num_meanings": 5,
+          "exact_shared_factor_indices": [
+            1
+          ],
+          "mean_pairwise_hamming": 2.1
+        }
+      ],
+      "synonym_examples": [
+        {
+          "object_index": 0,
+          "factors": [
+            2,
+            2,
+            5,
+            4
+          ],
+          "distinct_utterances": [
+            [
+              4,
+              7,
+              7,
+              8
+            ],
+            [
+              7,
+              4,
+              4,
+              2
+            ],
+            [
+              7,
+              4,
+              4,
+              7
+            ],
+            [
+              7,
+              4,
+              6,
+              14
+            ]
+          ]
+        },
+        {
+          "object_index": 1,
+          "factors": [
+            4,
+            3,
+            1,
+            6
+          ],
+          "distinct_utterances": [
+            [
+              1,
+              13,
+              9,
+              2
+            ],
+            [
+              13,
+              1,
+              2,
+              9
+            ],
+            [
+              13,
+              1,
+              5,
+              11
+            ],
+            [
+              13,
+              1,
+              9,
+              2
+            ]
+          ]
+        },
+        {
+          "object_index": 2,
+          "factors": [
+            7,
+            5,
+            6,
+            2
+          ],
+          "distinct_utterances": [
+            [
+              12,
+              1,
+              12,
+              5
+            ],
+            [
+              12,
+              5,
+              12,
+              12
+            ],
+            [
+              12,
+              9,
+              12,
+              5
+            ],
+            [
+              12,
+              9,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "object_index": 3,
+          "factors": [
+            6,
+            2,
+            3,
+            7
+          ],
+          "distinct_utterances": [
+            [
+              3,
+              9,
+              15,
+              3
+            ],
+            [
+              3,
+              14,
+              15,
+              5
+            ],
+            [
+              5,
+              14,
+              15,
+              13
+            ],
+            [
+              13,
+              15,
+              5,
+              14
+            ]
+          ]
+        },
+        {
+          "object_index": 4,
+          "factors": [
+            7,
+            7,
+            7,
+            1
+          ],
+          "distinct_utterances": [
+            [
+              11,
+              7,
+              11,
+              14
+            ],
+            [
+              11,
+              8,
+              1,
+              6
+            ],
+            [
+              11,
+              8,
+              11,
+              12
+            ],
+            [
+              11,
+              11,
+              1,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    "M5_Pop_N4_Reset": {
+      "num_distinct_messages": 3067,
+      "num_homonym_messages": 756,
+      "mean_homonym_hamming_distance": 2.4184,
+      "random_pair_hamming_distance": 3.5007,
+      "homonym_locality_ratio": 0.6908,
+      "stochastic_synonymy_mean": 7.3386,
+      "homonym_examples": [
+        {
+          "message": [
+            12,
+            4,
+            12,
+            14
+          ],
+          "num_meanings": 6,
+          "exact_shared_factor_indices": [
+            2
+          ],
+          "mean_pairwise_hamming": 2.0
+        },
+        {
+          "message": [
+            11,
+            6
+          ],
+          "num_meanings": 6,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 2.4
+        },
+        {
+          "message": [
+            6,
+            9,
+            10,
+            2
+          ],
+          "num_meanings": 6,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 2.2
+        },
+        {
+          "message": [
+            13,
+            4,
+            11,
+            12
+          ],
+          "num_meanings": 5,
+          "exact_shared_factor_indices": [
+            2,
+            3
+          ],
+          "mean_pairwise_hamming": 1.4
+        },
+        {
+          "message": [
+            12,
+            6,
+            9,
+            12
+          ],
+          "num_meanings": 5,
+          "exact_shared_factor_indices": [
+            3
+          ],
+          "mean_pairwise_hamming": 1.8
+        }
+      ],
+      "synonym_examples": [
+        {
+          "object_index": 0,
+          "factors": [
+            2,
+            2,
+            5,
+            4
+          ],
+          "distinct_utterances": [
+            [
+              5,
+              6,
+              7,
+              14
+            ],
+            [
+              7,
+              3,
+              3,
+              5
+            ],
+            [
+              7,
+              3,
+              5,
+              7
+            ],
+            [
+              7,
+              3,
+              7,
+              12
+            ]
+          ]
+        },
+        {
+          "object_index": 1,
+          "factors": [
+            4,
+            3,
+            1,
+            6
+          ],
+          "distinct_utterances": [
+            [
+              6,
+              5
+            ],
+            [
+              6,
+              5,
+              7,
+              1
+            ],
+            [
+              6,
+              7,
+              1
+            ],
+            [
+              6,
+              11,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "object_index": 2,
+          "factors": [
+            7,
+            5,
+            6,
+            2
+          ],
+          "distinct_utterances": [
+            [
+              8,
+              3,
+              15,
+              4
+            ],
+            [
+              8,
+              8,
+              15,
+              8
+            ],
+            [
+              8,
+              8,
+              15,
+              9
+            ],
+            [
+              8,
+              14,
+              8,
+              15
+            ]
+          ]
+        },
+        {
+          "object_index": 3,
+          "factors": [
+            6,
+            2,
+            3,
+            7
+          ],
+          "distinct_utterances": [
+            [
+              2,
+              6,
+              7,
+              11
+            ],
+            [
+              2,
+              7,
+              13
+            ],
+            [
+              2,
+              7,
+              13,
+              6
+            ],
+            [
+              6,
+              13,
+              11,
+              6
+            ]
+          ]
+        },
+        {
+          "object_index": 4,
+          "factors": [
+            7,
+            7,
+            7,
+            1
+          ],
+          "distinct_utterances": [
+            [
+              2,
+              13,
+              11,
+              8
+            ],
+            [
+              2,
+              13,
+              15,
+              1
+            ],
+            [
+              2,
+              15,
+              11,
+              2
+            ],
+            [
+              2,
+              15,
+              11,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    "M6_IteratedLearning": {
+      "num_distinct_messages": 3030,
+      "num_homonym_messages": 688,
+      "mean_homonym_hamming_distance": 2.0714,
+      "random_pair_hamming_distance": 3.5007,
+      "homonym_locality_ratio": 0.5917,
+      "stochastic_synonymy_mean": 6.2266,
+      "homonym_examples": [
+        {
+          "message": [
+            5
+          ],
+          "num_meanings": 12,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 2.227
+        },
+        {
+          "message": [
+            14
+          ],
+          "num_meanings": 12,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 2.318
+        },
+        {
+          "message": [
+            6
+          ],
+          "num_meanings": 12,
+          "exact_shared_factor_indices": [
+            0
+          ],
+          "mean_pairwise_hamming": 1.909
+        },
+        {
+          "message": [
+            12
+          ],
+          "num_meanings": 10,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 1.911
+        },
+        {
+          "message": [
+            5,
+            14
+          ],
+          "num_meanings": 9,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 2.056
+        }
+      ],
+      "synonym_examples": [
+        {
+          "object_index": 0,
+          "factors": [
+            2,
+            2,
+            5,
+            4
+          ],
+          "distinct_utterances": [
+            [
+              7,
+              5
+            ],
+            [
+              7,
+              5,
+              13,
+              2
+            ],
+            [
+              7,
+              5,
+              14
+            ],
+            [
+              7,
+              13,
+              5,
+              4
+            ]
+          ]
+        },
+        {
+          "object_index": 1,
+          "factors": [
+            4,
+            3,
+            1,
+            6
+          ],
+          "distinct_utterances": [
+            [
+              1,
+              2,
+              7,
+              2
+            ],
+            [
+              2,
+              1,
+              2,
+              7
+            ],
+            [
+              2,
+              1,
+              7,
+              2
+            ],
+            [
+              2,
+              1,
+              7,
+              5
+            ]
+          ]
+        },
+        {
+          "object_index": 2,
+          "factors": [
+            7,
+            5,
+            6,
+            2
+          ],
+          "distinct_utterances": [
+            [
+              6,
+              6,
+              8,
+              6
+            ],
+            [
+              6,
+              6,
+              8,
+              8
+            ],
+            [
+              6,
+              6,
+              8,
+              12
+            ],
+            [
+              6,
+              8,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "object_index": 3,
+          "factors": [
+            6,
+            2,
+            3,
+            7
+          ],
+          "distinct_utterances": [
+            [
+              7,
+              11,
+              7,
+              11
+            ],
+            [
+              7,
+              11,
+              14,
+              5
+            ],
+            [
+              11,
+              5,
+              7,
+              7
+            ],
+            [
+              11,
+              7,
+              11,
+              7
+            ]
+          ]
+        },
+        {
+          "object_index": 4,
+          "factors": [
+            7,
+            7,
+            7,
+            1
+          ],
+          "distinct_utterances": [
+            [
+              3,
+              3,
+              6,
+              6
+            ],
+            [
+              3,
+              3,
+              6,
+              10
+            ],
+            [
+              3,
+              6,
+              3,
+              2
+            ],
+            [
+              3,
+              6,
+              3,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    "M6_IL_REINFORCE_B192": {
+      "num_distinct_messages": 1803,
+      "num_homonym_messages": 896,
+      "mean_homonym_hamming_distance": 2.0712,
+      "random_pair_hamming_distance": 3.5007,
+      "homonym_locality_ratio": 0.5916,
+      "stochastic_synonymy_mean": 4.0273,
+      "homonym_examples": [
+        {
+          "message": [
+            8,
+            10,
+            13,
+            8
+          ],
+          "num_meanings": 15,
+          "exact_shared_factor_indices": [
+            0
+          ],
+          "mean_pairwise_hamming": 2.067
+        },
+        {
+          "message": [
+            8,
+            14,
+            4,
+            3
+          ],
+          "num_meanings": 15,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 2.324
+        },
+        {
+          "message": [
+            3,
+            3,
+            4,
+            3
+          ],
+          "num_meanings": 14,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 2.297
+        },
+        {
+          "message": [
+            1,
+            14,
+            10,
+            7
+          ],
+          "num_meanings": 13,
+          "exact_shared_factor_indices": [
+            3
+          ],
+          "mean_pairwise_hamming": 1.859
+        },
+        {
+          "message": [
+            4,
+            14,
+            7,
+            3
+          ],
+          "num_meanings": 13,
+          "exact_shared_factor_indices": [],
+          "mean_pairwise_hamming": 2.449
+        }
+      ],
+      "synonym_examples": [
+        {
+          "object_index": 0,
+          "factors": [
+            2,
+            2,
+            5,
+            4
+          ],
+          "distinct_utterances": [
+            [
+              8,
+              10,
+              4,
+              12
+            ],
+            [
+              8,
+              10,
+              13,
+              4
+            ],
+            [
+              8,
+              10,
+              14,
+              4
+            ],
+            [
+              10,
+              4,
+              8,
+              10
+            ]
+          ]
+        },
+        {
+          "object_index": 1,
+          "factors": [
+            4,
+            3,
+            1,
+            6
+          ],
+          "distinct_utterances": [
+            [
+              3,
+              3,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              9
+            ],
+            [
+              3,
+              3,
+              3,
+              13
+            ]
+          ]
+        },
+        {
+          "object_index": 2,
+          "factors": [
+            7,
+            5,
+            6,
+            2
+          ],
+          "distinct_utterances": [
+            [
+              14,
+              3,
+              12,
+              14
+            ],
+            [
+              14,
+              3,
+              14,
+              4
+            ],
+            [
+              14,
+              3,
+              14,
+              7
+            ],
+            [
+              14,
+              3,
+              14,
+              12
+            ]
+          ]
+        },
+        {
+          "object_index": 3,
+          "factors": [
+            6,
+            2,
+            3,
+            7
+          ],
+          "distinct_utterances": [
+            [
+              1,
+              12,
+              10,
+              12
+            ],
+            [
+              1,
+              12,
+              12,
+              10
+            ]
+          ]
+        },
+        {
+          "object_index": 4,
+          "factors": [
+            7,
+            7,
+            7,
+            1
+          ],
+          "distinct_utterances": [
+            [
+              13,
+              14,
+              12,
+              3
+            ],
+            [
+              13,
+              14,
+              12,
+              8
+            ],
+            [
+              13,
+              14,
+              12,
+              14
+            ],
+            [
+              13,
+              14,
+              12,
+              15
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "zipf_diagnostics": {
+    "M1_REINFORCE": {
+      "zipf_slope": 0.4642,
+      "zipf_r2": 0.8378,
+      "length_frequency_spearman": -0.1163,
+      "mean_content_length": 3.798,
+      "vocab_usage": 1.0
+    },
+    "M2_Gumbel": {
+      "zipf_slope": 0.1719,
+      "zipf_r2": 0.9747,
+      "length_frequency_spearman": -0.078,
+      "mean_content_length": 3.861,
+      "vocab_usage": 1.0
+    },
+    "M5_Pop_N4_Reset": {
+      "zipf_slope": 0.2113,
+      "zipf_r2": 0.8277,
+      "length_frequency_spearman": -0.0457,
+      "mean_content_length": 3.894,
+      "vocab_usage": 1.0
+    },
+    "M6_IteratedLearning": {
+      "zipf_slope": 0.4134,
+      "zipf_r2": 0.7876,
+      "length_frequency_spearman": -0.1159,
+      "mean_content_length": 3.813,
+      "vocab_usage": 1.0
+    },
+    "M6_IL_REINFORCE_B192": {
+      "zipf_slope": 0.492,
+      "zipf_r2": 0.8515,
+      "length_frequency_spearman": 0.0,
+      "mean_content_length": 4.0,
+      "vocab_usage": 0.7333
+    }
+  },
+  "cross_seed_alignment": {
+    "M2_Gumbel": {
+      "num_seeds": 4,
+      "raw_token_agreement": 0.065,
+      "hungarian_aligned_token_agreement": 0.1067,
+      "message_space_rsa_spearman": 0.0365
+    },
+    "M6_IteratedLearning": {
+      "num_seeds": 4,
+      "raw_token_agreement": 0.0684,
+      "hungarian_aligned_token_agreement": 0.1159,
+      "message_space_rsa_spearman": 0.0538
+    }
+  }
+}
