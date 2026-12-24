@@ -29,6 +29,7 @@ checkpoints/
 logs/
 *.log
 results/**/cache_*.json
+results/featured_weights/
 
 # Testing & linting caches
 .pytest_cache/

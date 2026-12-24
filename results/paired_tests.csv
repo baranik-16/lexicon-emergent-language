@@ -1,0 +1,10 @@
+benchmark,reference_method,compared_method,mean_diff_ref_minus_comp,wilcoxon_statistic,p_value_raw,p_value_holm,significant_at_0_05
+TierA_Symbolic,gumbel,reinforce,0.0202,0.0,0.001953,0.007812,True
+TierA_Symbolic,gumbel,M5_Pop_N4_Reset,0.0065,0.0,0.001953,0.007812,True
+TierA_Symbolic,gumbel,M6_IteratedLearning,0.0093,0.0,0.001953,0.007812,True
+TierA_Symbolic,gumbel,M6_IL_REINFORCE_B192,0.0299,0.0,0.001953,0.007812,True
+TierB_CUB200,M6_Iterated_B280,M1_REINFORCE,0.1604,0.0,0.0625,0.1875,False
+TierB_CUB200,M6_Iterated_B280,M2_Gumbel,0.0628,0.0,0.0625,0.1875,False
+TierB_CUB200,M6_Iterated_B280,M5_Pop_N4_Reset,0.0879,0.0,0.0625,0.1875,False
+Game2_Gridworld,M3_IPPO_1W,M3_MAPPO_1W,0.0024,1.5,0.25,0.5,False
+Game2_Gridworld,M3_IPPO_1W,M3_MAPPO_1W_InitialComm,0.0188,1.5,0.25,0.5,False

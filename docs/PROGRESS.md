@@ -12,9 +12,9 @@
 - [x] **Phase 4: Referential Game — REINFORCE and Gumbel-Softmax** — Implemented Speaker/Listener GRU architectures + learned baselines, M1 (`REINFORCE`) and M2 (`Gumbel-Softmax ST`), 10-seed Tier A evaluation (`96.12%` vs `98.66%` held-out test accuracy; `TopSim` `0.1766` vs `0.1912`; `12.2%–12.3%` cross-play private dialects), periodic UI snapshots, figures, and `results/tierA_core.csv` (`faf068b`).
 - [x] **Phase 5: Guide-and-Navigate — MAPPO, IPPO and Attention Comms** — Implemented M3 (`IPPO` & `MAPPO` with GAE + FiLM conditioning) and M4 (`TarMAC` discrete signature-key attention for 2 & 3 walkers), 5-seed evaluations across 7 conditions (`98.1%–100%` 1W, `98.9%` 2W TarMAC, `80.0%` 3W TarMAC; dropping to `14%–26%` under channel zero/shuffle ablations; `TopSim` up to `0.6032` in `InitialComm`), saved `results/game2.csv`, ablation/curve figures, and `results/game2_replays.json` (`a90c597`).
 - [x] **Phase 6: Populations and Iterated Learning** — Implemented M5 (`Population Training` $N \in \{1,2,4,8\}$ + periodic partner resets) and M6 (`Neural Iterated Learning` across $G=8$ generations & bottlenecks $B \in \{64,192,512,1500\}$), computed intra-community (`97.5%–98.1%`) vs inter-community (`12.2%–13.1%`) cross-play & UMAP dialect maps, demonstrated the inverted-U cultural bottleneck (`reinforce_B192` lifting `TopSim` to `0.2789` and `BosDis` to `0.2653` at `96.39%` test accuracy), and saved `results/populations/` + `results/iterated/` (`b51f0a9`).
-- [x] **Phase 7: Real Images (Tier B — CUB-200-2011)** — Ran 5-seed evaluations of `M1`, `M2`, `M5`, and `M6` on frozen ResNet-50 CUB-200-2011 photographs across disjoint species (`140/30/30`): `M6 Iterated Learning` achieved **`69.18%` (`[68.7%, 69.9%]`)** zero-shot unseen-species accuracy (`91.7%` of the `75.44%` continuous ResNet-50 ceiling, beating `M2 Gumbel` `62.90%`, `M5 Pop+Reset` `60.38%` with `60.45%` community cross-play, and `M1 REINFORCE` `53.14%`), with `Visual Embedding TopSim` (`0.218–0.331`) exceeding noisy `7-Factor TopSim` (`0.166–0.221`) and Position 0 tracking `has_bill_shape` (`NMI = 0.5316`).
-- [ ] **Phase 8: Tuning, Ablations and Model Selection** *(next)*
-- [ ] **Phase 9: Language Analysis and Interpretability**
+- [x] **Phase 7: Real Images (Tier B — CUB-200-2011)** — Ran 5-seed evaluations of `M1`, `M2`, `M5`, and `M6` on frozen ResNet-50 CUB-200-2011 photographs across disjoint species (`140/30/30`): `M6 Iterated Learning` achieved **`69.18%` (`[68.7%, 69.9%]`)** zero-shot unseen-species accuracy (`91.7%` of the `75.44%` continuous ResNet-50 ceiling, beating `M2 Gumbel` `62.90%`, `M5 Pop+Reset` `60.38%` with `60.45%` community cross-play, and `M1 REINFORCE` `53.14%`), with `Visual Embedding TopSim` (`0.218–0.331`) exceeding noisy `7-Factor TopSim` (`0.166–0.221`) and Position 0 tracking `has_bill_shape` (`NMI = 0.5316`) (`e847691`).
+- [x] **Phase 8: Tuning, Ablations and Model Selection** — Completed 30-trial validation-only Optuna TPE + MedianPruner studies per method (`120` trials total), all 9 controlled ablation sweeps (`results/ablations/`), 10-seed locked Tier A evaluations (`M2_Gumbel` `99.28%`, `M5_Pop_N4_Reset` `98.64%` with `98.65%` cross-play, `M6_IteratedLearning` `98.35%` with `TopSim = 0.2907` & `BosDis = 0.3079`), bootstrap 95% CIs, IQM, paired Wilcoxon-Holm tests, and `reports/model_selection.md` (`M6 Iterated Learning` selected Overall Best Method & Best Compositionality; `M5 Population+Resets` selected Best Interoperability).
+- [ ] **Phase 9: Language Analysis and Interpretability** *(next)*
 - [ ] **Phase 10: Demo Pack and FastAPI Service**
 - [ ] **Phase 11: Frontend Design System and Dark Mode Wipe**
 - [ ] **Phase 12: Frontend Screens**
@@ -46,9 +46,14 @@
 - **Phase 7 (5 seeds, Tier B CUB-200-2011 Unseen Bird Species, $C=8$):**
   - `M6_Iterated_B280`: **`69.18%` (`95% CI [68.70%, 69.88%]`)** zero-shot unseen-species accuracy (`Emb TopSim = 0.3122`, `Factor TopSim = 0.1661`, `NMI(Pos 0; bill_shape) = 0.5316`).
   - `M2_Gumbel`: `62.90%` (`[61.87%, 63.89%]`, `Emb TopSim = 0.2180`); `M5_Pop_N4_Reset`: `60.38%` (`60.45%` intra-community cross-play, `Emb TopSim = 0.2852`); `M1_REINFORCE`: `53.14%` (`Emb TopSim = 0.3314`, `Factor TopSim = 0.2206`).
+- **Phase 8 (120 Optuna Trials + 9 Ablation Sweeps + 10-Seed Tuned Final Leaderboard):**
+  - **Pre-Registered Selection Verdict (`reports/model_selection.md`):**
+    - **Tier A Overall & Best Compositionality:** **`M6_IteratedLearning`** (`test_acc = 98.35% [98.06%, 98.63%]`, within `<1%` equivalence of `M2_Gumbel` `99.28%`, winning via `TopSim = 0.2907`, `BosDis = 0.3079`, `Composite = 0.2189`).
+    - **Tier A Best Interoperability:** **`M5_Pop_N4_Reset`** (`test_acc = 98.64%`, `Cross-Play = 98.65%`).
+    - **Tier B Unseen Bird Species Overall Winner:** **`M6_Iterated_B280`** (`69.18% [68.70%, 69.87%]`, unanimous 5/5 seed dominance over all competitors).
 
 ## Open Issues
 - None.
 
 ## Exact Next Step
-- Execute **Phase 8**: run validation-only Optuna TPE studies (with MedianPruner, SQLite storage git-ignored) across methods, run fast controlled ablation sweeps ($V, L, (F, V_{\text{val}}), C, \text{hidden}, N, \text{resets}, \text{entropy}$), execute locked 10-seed evaluation with bootstrap 95% CIs, IQM, and paired Wilcoxon-Holm tests, apply the pre-registered selection rule, and write `results/leaderboard.csv` + `reports/model_selection.md`.
+- Execute **Phase 9**: build deep symbol-to-attribute interpretability mapping (MI legends, synonymy/homonymy diagnostics, Zipf rank-frequency & brevity law analysis, cross-seed structural alignment, and compositional template $R^2$ / residual explanation), save figures to `results/analysis/`, and write `reports/language_analysis.md`.

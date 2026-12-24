@@ -1,0 +1,60 @@
+{
+  "M1_REINFORCE": {
+    "method": "M1_REINFORCE",
+    "total_trials": 30,
+    "completed_trials": 12,
+    "pruned_trials": 18,
+    "best_val_objective": 0.9684,
+    "best_params": {
+      "lr": 0.0007002005389196496,
+      "hidden_dim": 256,
+      "speaker_entropy_coef": 0.03451427196340612,
+      "listener_entropy_coef": 0.001088065394839731,
+      "length_penalty": 0.007416321775614704
+    }
+  },
+  "M2_Gumbel": {
+    "method": "M2_Gumbel",
+    "total_trials": 30,
+    "completed_trials": 13,
+    "pruned_trials": 17,
+    "best_val_objective": 0.9971,
+    "best_params": {
+      "lr": 0.0006568622970318499,
+      "hidden_dim": 256,
+      "speaker_entropy_coef": 0.016939199192807525,
+      "listener_entropy_coef": 0.0011857662601989299,
+      "length_penalty": 0.007682905137267337,
+      "gumbel_tau_start": 1.3890563769112314,
+      "gumbel_tau_end": 0.8927362646925028
+    }
+  },
+  "M5_Pop_N4_Reset": {
+    "method": "M5_Pop_N4_Reset",
+    "total_trials": 30,
+    "completed_trials": 30,
+    "pruned_trials": 0,
+    "best_val_objective": 0.9828,
+    "best_params": {
+      "lr": 0.0008850043059556899,
+      "hidden_dim": 192,
+      "speaker_entropy_coef": 0.019134242099469803,
+      "reset_interval_epochs": 12,
+      "gumbel_tau_end": 0.905914082422094
+    }
+  },
+  "M6_IteratedLearning": {
+    "method": "M6_IteratedLearning",
+    "total_trials": 30,
+    "completed_trials": 30,
+    "pruned_trials": 0,
+    "best_val_objective": 0.9917,
+    "best_params": {
+      "bottleneck_size": 320,
+      "hidden_dim": 192,
+      "speaker_interaction_lr": 0.0010309058988850538,
+      "listener_interaction_lr": 0.0017710866382578518,
+      "imitation_steps": 260
+    }
+  }
+}
